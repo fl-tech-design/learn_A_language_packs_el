@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_must/audio_eprepe_na_t5_f.mp3",
         "audio/el/verbs/el_audio_to_must/audio_eprepe_na_t6_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_doylepso_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_matheis_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_fygei_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_perimenoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_voithisete_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_meinoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_doylepso_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_matheis_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_fygei_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_perimenoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_voithisete_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_meinoyn_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_must/audio_prepei_na_t5_f.mp3",
         "audio/el/verbs/el_audio_to_must/audio_prepei_na_t6_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_doylepso_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_matheis_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_fygei_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_perimenoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_voithisete_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_meinoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_doylepso_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_matheis_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_fygei_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_perimenoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_voithisete_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_meinoyn_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_must/audio_tha_prepei_na_t5_f.mp3",
         "audio/el/verbs/el_audio_to_must/audio_tha_prepei_na_t6_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_doylepso_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_matheis_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_fygei_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_perimenoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_voithisete_m.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_meinoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_doylepso_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_matheis_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_fygei_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_perimenoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_voithisete_f.mp3",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_meinoyn_f.mp3"
+      ]
+    }
   }
 }

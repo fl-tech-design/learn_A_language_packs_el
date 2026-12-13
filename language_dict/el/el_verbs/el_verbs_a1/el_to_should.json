@@ -56,7 +56,25 @@
         "audio/el/verbs/el_audio_to_should/audio_eseis_eprepe_na_f.mp3",
         "audio/el/verbs/el_audio_to_should/audio_aytoiaytesayta_eprepe_na_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "",
+        "",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_perimenoyme_m.mp3",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_meinoyn_m.mp3"
+      ],
+      "female": [
+        "",
+        "",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_perimenoyme_f.mp3",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_meinoyn_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -116,7 +134,25 @@
         "audio/el/verbs/el_audio_to_should/audio_eseis_prepei_na_f.mp3",
         "audio/el/verbs/el_audio_to_should/audio_aytoiaytesayta_prepei_na_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "",
+        "",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_perimenoyme_m.mp3",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_meinoyn_m.mp3"
+      ],
+      "female": [
+        "",
+        "",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_perimenoyme_f.mp3",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_prepei_na_meinoyn_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -176,6 +212,24 @@
         "audio/el/verbs/el_audio_to_should/audio_eseis_tha_prepei_na_f.mp3",
         "audio/el/verbs/el_audio_to_should/audio_aytoiaytesayta_tha_prepei_na_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "",
+        "",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_perimenoyme_m.mp3",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_meinoyn_m.mp3"
+      ],
+      "female": [
+        "",
+        "",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_perimenoyme_f.mp3",
+        "",
+        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_meinoyn_f.mp3"
+      ]
+    }
   }
 }
