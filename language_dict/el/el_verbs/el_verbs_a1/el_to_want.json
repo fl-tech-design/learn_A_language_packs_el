@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_want/audio_eseis_thelate_f.mp3",
         "audio/el/verbs/el_audio_to_want/audio_aytoiaytesayta_ithelan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_want/ex_ithela_ena_pagoto_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_itheles_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_ithele_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_thelame_ena_dialeimma_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_thelate_ena_snak_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_ithelan_ena_poto_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_want/ex_ithela_ena_pagoto_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_itheles_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_ithele_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_thelame_ena_dialeimma_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_thelate_ena_snak_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_ithelan_ena_poto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_want/audio_eseis_thelete_f.mp3",
         "audio/el/verbs/el_audio_to_want/audio_aytoiaytesayta_theloyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_want/ex_thelo_ena_pagoto_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_theleis_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_thelei_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_theloyme_ena_dialeimma_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_thelete_ena_snak_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_theloyn_ena_poto_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_want/ex_thelo_ena_pagoto_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_theleis_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_thelei_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_theloyme_ena_dialeimma_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_thelete_ena_snak_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_theloyn_ena_poto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_want/audio_eseis_tha_thelete_f.mp3",
         "audio/el/verbs/el_audio_to_want/audio_aytoiaytesayta_tha_theloyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_want/ex_tha_thelo_ena_pagoto_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_theleis_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_thelei_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_theloyme_ena_dialeimma_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_thelete_ena_snak_m.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_theloyn_ena_poto_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_want/ex_tha_thelo_ena_pagoto_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_theleis_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_thelei_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_theloyme_ena_dialeimma_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_thelete_ena_snak_f.mp3",
+        "audio/el/verbs/el_audio_to_want/ex_tha_theloyn_ena_poto_f.mp3"
+      ]
+    }
   }
 }

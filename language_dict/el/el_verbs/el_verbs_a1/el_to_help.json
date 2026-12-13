@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_help/audio_eseis_voithisate_f.mp3",
         "audio/el/verbs/el_audio_to_help/audio_aytoiaytesayta_voithisan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_help/ex_voithisa_ton_filo_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithises_tin_adelfi_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithise_ton_geitona_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithisame_ton_daskalo_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithisate_tin_omada_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithisan_ton_mathiti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_help/ex_voithisa_ton_filo_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithises_tin_adelfi_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithise_ton_geitona_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithisame_ton_daskalo_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithisate_tin_omada_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithisan_ton_mathiti_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_help/audio_eseis_voithate_f.mp3",
         "audio/el/verbs/el_audio_to_help/audio_aytoiaytesayta_voithane_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_help/ex_voithao_ton_filo_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithas_tin_adelfi_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithaei_ton_geitona_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithame_ton_daskalo_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithate_tin_omada_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithane_ton_mathiti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_help/ex_voithao_ton_filo_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithas_tin_adelfi_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithaei_ton_geitona_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithame_ton_daskalo_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithate_tin_omada_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_voithane_ton_mathiti_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_help/audio_eseis_tha_voithisete_f.mp3",
         "audio/el/verbs/el_audio_to_help/audio_aytoiaytesayta_tha_voithisoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithiso_ton_filo_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithiseis_tin_adelfi_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithisei_ton_geitona_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithisoyme_ton_daskalo_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithisete_tin_omada_m.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithisoyn_ton_mathiti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithiso_ton_filo_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithiseis_tin_adelfi_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithisei_ton_geitona_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithisoyme_ton_daskalo_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithisete_tin_omada_f.mp3",
+        "audio/el/verbs/el_audio_to_help/ex_tha_voithisoyn_ton_mathiti_f.mp3"
+      ]
+    }
   }
 }

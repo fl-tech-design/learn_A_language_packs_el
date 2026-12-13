@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_understand/audio_eseis_katalavainate_f.mp3",
         "audio/el/verbs/el_audio_to_understand/audio_aytoiaytesayta_katalavainan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaina_tin_erotisi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaines_to_provlima_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaine_tin_katastasi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainame_to_schedio_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainate_tin_askisi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainan_toys_kanones_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaina_tin_erotisi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaines_to_provlima_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaine_tin_katastasi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainame_to_schedio_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainate_tin_askisi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainan_toys_kanones_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_understand/audio_eseis_katalavainete_f.mp3",
         "audio/el/verbs/el_audio_to_understand/audio_aytoiaytesayta_katalavainoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaino_tin_erotisi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaineis_to_provlima_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainei_tin_katastasi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainoyme_to_schedio_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainete_tin_askisi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainoyn_toys_kanones_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaino_tin_erotisi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavaineis_to_provlima_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainei_tin_katastasi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainoyme_to_schedio_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainete_tin_askisi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_katalavainoyn_toys_kanones_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_understand/audio_eseis_tha_katalavete_f.mp3",
         "audio/el/verbs/el_audio_to_understand/audio_aytoiaytesayta_tha_katalavoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavo_tin_erotisi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalaveis_to_provlima_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavei_tin_katastasi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavoyme_to_schedio_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavete_tin_askisi_m.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavoyn_toys_kanones_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavo_tin_erotisi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalaveis_to_provlima_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavei_tin_katastasi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavoyme_to_schedio_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavete_tin_askisi_f.mp3",
+        "audio/el/verbs/el_audio_to_understand/ex_tha_katalavoyn_toys_kanones_f.mp3"
+      ]
+    }
   }
 }

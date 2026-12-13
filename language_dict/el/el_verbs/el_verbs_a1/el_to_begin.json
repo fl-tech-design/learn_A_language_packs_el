@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_begin/audio_eseis_xekinisate_f.mp3",
         "audio/el/verbs/el_audio_to_begin/audio_aytoiaytesayta_xekinisan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_begin/ex_xekinisa_to_ergo_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinises_ti_synantisi_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinise_ton_agona_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinisame_to_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinisate_to_paichnidi_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinisan_ti_synaylia_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_begin/ex_xekinisa_to_ergo_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinises_ti_synantisi_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinise_ton_agona_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinisame_to_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinisate_to_paichnidi_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinisan_ti_synaylia_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_begin/audio_eseis_xekinate_f.mp3",
         "audio/el/verbs/el_audio_to_begin/audio_aytoiaytesayta_xekinoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_begin/ex_xekino_to_ergo_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinas_ti_synantisi_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekina_ton_agona_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekiname_to_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinate_to_paichnidi_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinoyn_ti_synaylia_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_begin/ex_xekino_to_ergo_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinas_ti_synantisi_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekina_ton_agona_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekiname_to_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinate_to_paichnidi_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_xekinoyn_ti_synaylia_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_begin/audio_eseis_tha_xekinisete_f.mp3",
         "audio/el/verbs/el_audio_to_begin/audio_aytoiaytesayta_tha_xekinisoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekiniso_to_ergo_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekiniseis_ti_synantisi_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekinisei_ton_agona_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekinisoyme_to_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekinisete_to_paichnidi_m.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekinisoyn_ti_synaylia_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekiniso_to_ergo_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekiniseis_ti_synantisi_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekinisei_ton_agona_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekinisoyme_to_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekinisete_to_paichnidi_f.mp3",
+        "audio/el/verbs/el_audio_to_begin/ex_tha_xekinisoyn_ti_synaylia_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_read/audio_diavazate_f.mp3",
         "audio/el/verbs/el_audio_to_read/audio_diavazan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_read/ex_diavaza_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazes_ena_periodiko_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavaze_mia_efimerida_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazame_mia_istoria_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazate_ena_poiima_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazan_ena_gramma_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_read/ex_diavaza_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazes_ena_periodiko_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavaze_mia_efimerida_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazame_mia_istoria_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazate_ena_poiima_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazan_ena_gramma_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_read/audio_diavazete_f.mp3",
         "audio/el/verbs/el_audio_to_read/audio_diavazoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_read/ex_diavazo_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazeis_ena_periodiko_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazei_mia_efimerida_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazoyme_mia_istoria_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazete_ena_poiima_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazoyn_ena_gramma_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_read/ex_diavazo_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazeis_ena_periodiko_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazei_mia_efimerida_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazoyme_mia_istoria_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazete_ena_poiima_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_diavazoyn_ena_gramma_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_read/audio_tha_diavasete_f.mp3",
         "audio/el/verbs/el_audio_to_read/audio_tha_diavasoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavaso_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavaseis_ena_periodiko_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavasei_mia_efimerida_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavasoyme_mia_istoria_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavasete_ena_poiima_m.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavasoyn_ena_gramma_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavaso_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavaseis_ena_periodiko_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavasei_mia_efimerida_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavasoyme_mia_istoria_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavasete_ena_poiima_f.mp3",
+        "audio/el/verbs/el_audio_to_read/ex_tha_diavasoyn_ena_gramma_f.mp3"
+      ]
+    }
   }
 }

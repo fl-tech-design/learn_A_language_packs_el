@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_like/audio_eseis_agapoysate_f.mp3",
         "audio/el/verbs/el_audio_to_like/audio_aytoiaytesayta_agapoysan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_like/ex_ego_agapoysa_ti_sokolata_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_esy_agapoyses_to_pagoto_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytos_agapoyse_tin_pitsa_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_emeis_agapoysame_tin_tainia_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_eseis_agapoysate_to_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytoi_agapoysan_ti_moysiki_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_like/ex_ego_agapoysa_ti_sokolata_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_esy_agapoyses_to_pagoto_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytos_agapoyse_tin_pitsa_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_emeis_agapoysame_tin_tainia_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_eseis_agapoysate_to_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytoi_agapoysan_ti_moysiki_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_like/audio_eseis_agapate_f.mp3",
         "audio/el/verbs/el_audio_to_like/audio_aytoiaytesayta_agapoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_like/ex_ego_agapo_ti_sokolata_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_esy_agapas_to_pagoto_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytos_agapa_tin_pitsa_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_emeis_agapame_tin_tainia_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_eseis_agapate_to_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytoi_agapoyn_ti_moysiki_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_like/ex_ego_agapo_ti_sokolata_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_esy_agapas_to_pagoto_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytos_agapa_tin_pitsa_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_emeis_agapame_tin_tainia_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_eseis_agapate_to_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytoi_agapoyn_ti_moysiki_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_like/audio_eseis_tha_agapate_f.mp3",
         "audio/el/verbs/el_audio_to_like/audio_aytoiaytesayta_tha_agapoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_like/ex_ego_tha_agapo_ti_sokolata_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_esy_tha_agapas_to_pagoto_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytos_tha_agapa_tin_pitsa_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_emeis_tha_agapame_tin_tainia_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_eseis_tha_agapate_to_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytoi_tha_agapoyn_ti_moysiki_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_like/ex_ego_tha_agapo_ti_sokolata_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_esy_tha_agapas_to_pagoto_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytos_tha_agapa_tin_pitsa_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_emeis_tha_agapame_tin_tainia_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_eseis_tha_agapate_to_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_like/ex_aytoi_tha_agapoyn_ti_moysiki_f.mp3"
+      ]
+    }
   }
 }

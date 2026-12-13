@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_buy/audio_eseis_agorasate_f.mp3",
         "audio/el/verbs/el_audio_to_buy/audio_aytoiaytesayta_agorasan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_buy/ex_agorasa_psomi_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorases_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorase_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorasame_fagito_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorasate_roycha_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorasan_ena_spiti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_buy/ex_agorasa_psomi_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorases_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorase_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorasame_fagito_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorasate_roycha_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorasan_ena_spiti_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_buy/audio_eseis_agorazete_f.mp3",
         "audio/el/verbs/el_audio_to_buy/audio_aytoiaytesayta_agorazoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_buy/ex_agorazo_psomi_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazeis_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazei_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazoyme_fagito_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazete_roycha_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazoyn_ena_spiti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_buy/ex_agorazo_psomi_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazeis_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazei_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazoyme_fagito_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazete_roycha_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_agorazoyn_ena_spiti_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_buy/audio_eseis_tha_agorasete_f.mp3",
         "audio/el/verbs/el_audio_to_buy/audio_aytoiaytesayta_tha_agorasoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agoraso_psomi_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agoraseis_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agorasei_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agorasoyme_fagito_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agorasete_roycha_m.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agorasoyn_ena_spiti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agoraso_psomi_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agoraseis_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agorasei_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agorasoyme_fagito_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agorasete_roycha_f.mp3",
+        "audio/el/verbs/el_audio_to_buy/ex_tha_agorasoyn_ena_spiti_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_eat/audio_eseis_fagate_f.mp3",
         "audio/el/verbs/el_audio_to_eat/audio_aytoiaytesayta_efagan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_eat/ex_efaga_proino_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_efages_mesimeriano_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_efage_vradino_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_fagame_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_fagate_pitsa_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_efagan_soysi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_eat/ex_efaga_proino_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_efages_mesimeriano_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_efage_vradino_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_fagame_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_fagate_pitsa_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_efagan_soysi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_eat/audio_eseis_trote_f.mp3",
         "audio/el/verbs/el_audio_to_eat/audio_aytoiaytesayta_trone_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_eat/ex_troo_proino_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tros_mesimeriano_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_troei_vradino_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_trome_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_trote_pitsa_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_trone_soysi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_eat/ex_troo_proino_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tros_mesimeriano_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_troei_vradino_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_trome_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_trote_pitsa_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_trone_soysi_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_eat/audio_eseis_tha_fate_f.mp3",
         "audio/el/verbs/el_audio_to_eat/audio_aytoiaytesayta_tha_fane_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fao_proino_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fas_mesimeriano_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_faei_vradino_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fame_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fate_pitsa_m.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fane_soysi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fao_proino_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fas_mesimeriano_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_faei_vradino_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fame_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fate_pitsa_f.mp3",
+        "audio/el/verbs/el_audio_to_eat/ex_tha_fane_soysi_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_see/audio_eseis_vlepate_f.mp3",
         "audio/el/verbs/el_audio_to_see/audio_aytoiaytesayta_evlepan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_see/ex_ego_evlepa_mia_tainia_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_esy_evlepes_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytos_evlepe_enan_skylo_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_emeis_vlepame_ena_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_eseis_vlepate_ena_dentro_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytoi_evlepan_ena_poyli_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_see/ex_ego_evlepa_mia_tainia_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_esy_evlepes_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytos_evlepe_enan_skylo_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_emeis_vlepame_ena_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_eseis_vlepate_ena_dentro_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytoi_evlepan_ena_poyli_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_see/audio_eseis_vlepete_f.mp3",
         "audio/el/verbs/el_audio_to_see/audio_aytoiaytesayta_vlepoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_see/ex_ego_vlepo_mia_tainia_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_esy_vlepeis_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytos_vlepei_enan_skylo_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_emeis_vlepoyme_ena_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_eseis_vlepete_ena_dentro_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytoi_vlepoyn_ena_poyli_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_see/ex_ego_vlepo_mia_tainia_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_esy_vlepeis_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytos_vlepei_enan_skylo_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_emeis_vlepoyme_ena_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_eseis_vlepete_ena_dentro_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytoi_vlepoyn_ena_poyli_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_see/audio_eseis_tha_deite_f.mp3",
         "audio/el/verbs/el_audio_to_see/audio_aytoiaytesayta_tha_doyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_see/ex_ego_tha_do_mia_tainia_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_esy_tha_deis_ena_aytokinito_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytos_tha_dei_enan_skylo_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_emeis_tha_doyme_ena_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_eseis_tha_deite_ena_dentro_m.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytoi_tha_doyn_ena_poyli_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_see/ex_ego_tha_do_mia_tainia_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_esy_tha_deis_ena_aytokinito_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytos_tha_dei_enan_skylo_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_emeis_tha_doyme_ena_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_eseis_tha_deite_ena_dentro_f.mp3",
+        "audio/el/verbs/el_audio_to_see/ex_aytoi_tha_doyn_ena_poyli_f.mp3"
+      ]
+    }
   }
 }

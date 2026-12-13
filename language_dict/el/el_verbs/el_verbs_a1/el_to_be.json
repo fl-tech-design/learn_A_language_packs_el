@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_be/audio_eseis_isastan_f.mp3",
         "audio/el/verbs/el_audio_to_be/audio_aytoiaytesayta_itan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_be/ex_imoyn_sto_parko_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_isoyn_koyrasmenos_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_itan_eytychismenos_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_imastan_sto_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_isastan_argoporimenoi_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_itan_filikoi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_be/ex_imoyn_sto_parko_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_isoyn_koyrasmenos_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_itan_eytychismenos_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_imastan_sto_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_isastan_argoporimenoi_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_itan_filikoi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_be/audio_eseis_eiste_f.mp3",
         "audio/el/verbs/el_audio_to_be/audio_aytoiaytesayta_einai_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_be/ex_eimai_koyrasmenos_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_eisai_filikos_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_einai_eytychismenos_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_eimaste_sto_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_eiste_argoporimenoi_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_einai_filikoi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_be/ex_eimai_koyrasmenos_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_eisai_filikos_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_einai_eytychismenos_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_eimaste_sto_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_eiste_argoporimenoi_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_einai_filikoi_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_be/audio_eseis_tha_eiste_f.mp3",
         "audio/el/verbs/el_audio_to_be/audio_aytoiaytesayta_tha_einai_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_be/ex_tha_eimai_ekei_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_eisai_eytychismenos_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_einai_edo_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_eimaste_ekei_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_argisete_m.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_einai_etoimoi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_be/ex_tha_eimai_ekei_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_eisai_eytychismenos_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_einai_edo_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_eimaste_ekei_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_argisete_f.mp3",
+        "audio/el/verbs/el_audio_to_be/ex_tha_einai_etoimoi_f.mp3"
+      ]
+    }
   }
 }

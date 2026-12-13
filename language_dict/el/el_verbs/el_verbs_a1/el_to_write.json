@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_write/audio_eseis_grafate_f.mp3",
         "audio/el/verbs/el_audio_to_write/audio_aytoiaytesayta_egrafan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_write/ex_egrafa_ena_gramma_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_egrafes_mia_istoria_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_egrafe_ena_poiima_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafame_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafate_mia_simeiosi_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_egrafan_mia_anafora_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_write/ex_egrafa_ena_gramma_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_egrafes_mia_istoria_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_egrafe_ena_poiima_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafame_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafate_mia_simeiosi_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_egrafan_mia_anafora_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_write/audio_eseis_grafete_f.mp3",
         "audio/el/verbs/el_audio_to_write/audio_aytoiaytesayta_grafoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_write/ex_grafo_ena_gramma_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafeis_mia_istoria_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafei_ena_poiima_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafoyme_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafete_mia_simeiosi_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafoyn_mia_anafora_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_write/ex_grafo_ena_gramma_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafeis_mia_istoria_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafei_ena_poiima_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafoyme_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafete_mia_simeiosi_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_grafoyn_mia_anafora_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_write/audio_eseis_tha_grapsete_f.mp3",
         "audio/el/verbs/el_audio_to_write/audio_aytoiaytesayta_tha_grapsoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapso_ena_gramma_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapseis_mia_istoria_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapsei_ena_poiima_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapsoyme_ena_vivlio_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapsete_mia_simeiosi_m.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapsoyn_mia_anafora_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapso_ena_gramma_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapseis_mia_istoria_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapsei_ena_poiima_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapsoyme_ena_vivlio_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapsete_mia_simeiosi_f.mp3",
+        "audio/el/verbs/el_audio_to_write/ex_tha_grapsoyn_mia_anafora_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_need/audio_chreiazosastan_f.mp3",
         "audio/el/verbs/el_audio_to_need/audio_chreiazontan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_need/ex_chreiazomoyn_voitheia_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazosoyn_chrono_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazotan_chrimata_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazomastan_ypostirixi_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazosastan_symvoyles_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazontan_isychia_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_need/ex_chreiazomoyn_voitheia_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazosoyn_chrono_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazotan_chrimata_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazomastan_ypostirixi_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazosastan_symvoyles_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazontan_isychia_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_need/audio_chreiazeste_f.mp3",
         "audio/el/verbs/el_audio_to_need/audio_chreiazontai_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_need/ex_chreiazomai_voitheia_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazesai_chrono_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazetai_chrimata_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazomaste_ypostirixi_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazeste_symvoyles_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazontai_isychia_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_need/ex_chreiazomai_voitheia_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazesai_chrono_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazetai_chrimata_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazomaste_ypostirixi_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazeste_symvoyles_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_chreiazontai_isychia_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_need/audio_tha_chreiasteite_f.mp3",
         "audio/el/verbs/el_audio_to_need/audio_tha_chreiastoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiasto_voitheia_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiasteis_chrono_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiastei_chrimata_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiastoyme_ypostirixi_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiasteite_symvoyles_m.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiastoyn_isychia_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiasto_voitheia_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiasteis_chrono_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiastei_chrimata_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiastoyme_ypostirixi_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiasteite_symvoyles_f.mp3",
+        "audio/el/verbs/el_audio_to_need/ex_tha_chreiastoyn_isychia_f.mp3"
+      ]
+    }
   }
 }

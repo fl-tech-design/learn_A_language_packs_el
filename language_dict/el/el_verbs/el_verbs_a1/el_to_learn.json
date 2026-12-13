@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_learn/audio_eseis_mathainate_f.mp3",
         "audio/el/verbs/el_audio_to_learn/audio_aytoiaytesayta_mathainan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_learn/ex_ego_mathaina_germanika_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_esy_mathaines_grigora_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytos_mathaine_agglika_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_emeis_mathainame_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_eseis_mathainate_polla_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytoi_mathainan_ispanika_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_learn/ex_ego_mathaina_germanika_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_esy_mathaines_grigora_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytos_mathaine_agglika_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_emeis_mathainame_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_eseis_mathainate_polla_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytoi_mathainan_ispanika_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_learn/audio_eseis_mathainete_f.mp3",
         "audio/el/verbs/el_audio_to_learn/audio_aytoiaytesayta_mathainoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_learn/ex_ego_mathaino_germanika_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_esy_mathaineis_grigora_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytos_mathainei_agglika_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_emeis_mathainoyme_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_eseis_mathainete_polla_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytoi_mathainoyn_ispanika_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_learn/ex_ego_mathaino_germanika_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_esy_mathaineis_grigora_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytos_mathainei_agglika_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_emeis_mathainoyme_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_eseis_mathainete_polla_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytoi_mathainoyn_ispanika_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_learn/audio_eseis_tha_mathete_f.mp3",
         "audio/el/verbs/el_audio_to_learn/audio_aytoiaytesayta_tha_mathoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_learn/ex_ego_tha_matho_germanika_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_esy_tha_matheis_grigora_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytos_tha_mathei_agglika_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_emeis_tha_mathoyme_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_eseis_tha_mathete_polla_m.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytoi_tha_mathoyn_ispanika_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_learn/ex_ego_tha_matho_germanika_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_esy_tha_matheis_grigora_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytos_tha_mathei_agglika_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_emeis_tha_mathoyme_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_eseis_tha_mathete_polla_f.mp3",
+        "audio/el/verbs/el_audio_to_learn/ex_aytoi_tha_mathoyn_ispanika_f.mp3"
+      ]
+    }
   }
 }

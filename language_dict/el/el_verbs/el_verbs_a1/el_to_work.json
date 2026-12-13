@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_work/audio_eseis_doyleyate_f.mp3",
         "audio/el/verbs/el_audio_to_work/audio_aytoiaytesayta_doyleyan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_work/ex_doyleya_se_ena_grafeio_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyes_sklira_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleye_se_ena_ergostasio_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyame_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyate_mechri_arga_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyan_se_ena_ergo_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_work/ex_doyleya_se_ena_grafeio_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyes_sklira_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleye_se_ena_ergostasio_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyame_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyate_mechri_arga_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyan_se_ena_ergo_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_work/audio_eseis_doyleyete_f.mp3",
         "audio/el/verbs/el_audio_to_work/audio_aytoiaytesayta_doyleyoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_work/ex_doyleyo_se_ena_grafeio_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyeis_sklira_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyei_se_ena_ergostasio_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyoyme_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyete_mechri_arga_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyoyn_se_ena_ergo_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_work/ex_doyleyo_se_ena_grafeio_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyeis_sklira_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyei_se_ena_ergostasio_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyoyme_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyete_mechri_arga_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_doyleyoyn_se_ena_ergo_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_work/audio_eseis_tha_doylepsete_f.mp3",
         "audio/el/verbs/el_audio_to_work/audio_aytoiaytesayta_tha_doylepsoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepso_se_ena_grafeio_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepseis_sklira_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepsei_se_ena_ergostasio_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepsoyme_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepsete_mechri_arga_m.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepsoyn_se_ena_ergo_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepso_se_ena_grafeio_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepseis_sklira_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepsei_se_ena_ergostasio_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepsoyme_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepsete_mechri_arga_f.mp3",
+        "audio/el/verbs/el_audio_to_work/ex_tha_doylepsoyn_se_ena_ergo_f.mp3"
+      ]
+    }
   }
 }

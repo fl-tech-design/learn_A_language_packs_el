@@ -59,20 +59,20 @@
     ],
     "examples_audio": {
       "male": [
-        "",
-        "",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_perimenoyme_m.mp3",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_meinoyn_m.mp3"
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_matho_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_voithiseis_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_akoysei_prosektika_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_perimenoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_rotisete_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_meinoyn_m.mp3"
       ],
       "female": [
-        "",
-        "",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_perimenoyme_f.mp3",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_eprepe_na_meinoyn_f.mp3"
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_matho_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_voithiseis_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_akoysei_prosektika_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_perimenoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_rotisete_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_eprepe_na_meinoyn_f.mp3"
       ]
     }
   },
@@ -137,20 +137,20 @@
     ],
     "examples_audio": {
       "male": [
-        "",
-        "",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_prepei_na_perimenoyme_m.mp3",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_prepei_na_meinoyn_m.mp3"
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_matho_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_voithiseis_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_akoysei_prosektika_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_perimenoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_rotisete_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_meinoyn_m.mp3"
       ],
       "female": [
-        "",
-        "",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_prepei_na_perimenoyme_f.mp3",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_prepei_na_meinoyn_f.mp3"
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_matho_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_voithiseis_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_akoysei_prosektika_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_perimenoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_rotisete_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_prepei_na_meinoyn_f.mp3"
       ]
     }
   },
@@ -215,20 +215,20 @@
     ],
     "examples_audio": {
       "male": [
-        "",
-        "",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_perimenoyme_m.mp3",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_meinoyn_m.mp3"
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_matho_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_voithiseis_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_akoysei_prosektika_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_perimenoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_rotisete_m.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_meinoyn_m.mp3"
       ],
       "female": [
-        "",
-        "",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_perimenoyme_f.mp3",
-        "",
-        "audio/el/verbs/el_audio_to_must/ex_tha_prepei_na_meinoyn_f.mp3"
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_matho_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_voithiseis_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_akoysei_prosektika_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_perimenoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_rotisete_f.mp3",
+        "audio/el/verbs/el_audio_to_should/ex_tha_prepei_na_meinoyn_f.mp3"
       ]
     }
   }

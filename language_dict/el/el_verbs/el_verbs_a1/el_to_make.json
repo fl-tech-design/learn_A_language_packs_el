@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_make/audio_eseis_kanate_f.mp3",
         "audio/el/verbs/el_audio_to_make/audio_aytoiaytesayta_ekanan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_make/ex_ego_eftiaxa_ena_keik_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_esy_eftiaxes_kafe_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytos_etoimase_to_vradino_fagito_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_emeis_kaname_ena_schedio_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_eseis_kanate_ena_lathos_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytoi_gyrisan_mia_tainia_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_make/ex_ego_eftiaxa_ena_keik_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_esy_eftiaxes_kafe_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytos_etoimase_to_vradino_fagito_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_emeis_kaname_ena_schedio_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_eseis_kanate_ena_lathos_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytoi_gyrisan_mia_tainia_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_make/audio_eseis_kanete_f.mp3",
         "audio/el/verbs/el_audio_to_make/audio_aytoiaytesayta_kanoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_make/ex_ego_ftiachno_kafe_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_esy_etoimazeis_to_vradino_fagito_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytos_kanei_ena_schedio_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_emeis_gyrizoyme_mia_tainia_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_eseis_kanete_ena_lathos_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytoi_ftiachnoyn_kafe_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_make/ex_ego_ftiachno_kafe_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_esy_etoimazeis_to_vradino_fagito_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytos_kanei_ena_schedio_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_emeis_gyrizoyme_mia_tainia_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_eseis_kanete_ena_lathos_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytoi_ftiachnoyn_kafe_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_make/audio_eseis_tha_kanete_f.mp3",
         "audio/el/verbs/el_audio_to_make/audio_aytoiaytesayta_tha_kanoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_make/ex_ego_tha_ftiaxo_ena_keik_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_esy_tha_ftiaxeis_kafe_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytos_tha_etoimasei_to_vradino_fagito_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_emeis_tha_kanoyme_ena_schedio_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_eseis_tha_kanete_ena_lathos_m.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytoi_tha_gyrisoyn_mia_tainia_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_make/ex_ego_tha_ftiaxo_ena_keik_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_esy_tha_ftiaxeis_kafe_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytos_tha_etoimasei_to_vradino_fagito_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_emeis_tha_kanoyme_ena_schedio_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_eseis_tha_kanete_ena_lathos_f.mp3",
+        "audio/el/verbs/el_audio_to_make/ex_aytoi_tha_gyrisoyn_mia_tainia_f.mp3"
+      ]
+    }
   }
 }

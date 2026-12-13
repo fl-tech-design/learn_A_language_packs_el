@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_come/audio_eseis_irthate_f.mp3",
         "audio/el/verbs/el_audio_to_come/audio_aytoiaytesayta_irthan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_come/ex_irtha_sto_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthes_arga_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthe_sto_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthame_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthate_noris_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthan_sti_synantisi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_come/ex_irtha_sto_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthes_arga_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthe_sto_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthame_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthate_noris_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_irthan_sti_synantisi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_come/audio_eseis_ercheste_f.mp3",
         "audio/el/verbs/el_audio_to_come/audio_aytoiaytesayta_erchontai_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_come/ex_erchomai_sto_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_erchesai_arga_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_erchetai_sto_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_erchomaste_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_ercheste_noris_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_erchontai_sti_synantisi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_come/ex_erchomai_sto_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_erchesai_arga_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_erchetai_sto_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_erchomaste_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_ercheste_noris_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_erchontai_sti_synantisi_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_come/audio_eseis_tha_erthete_f.mp3",
         "audio/el/verbs/el_audio_to_come/audio_aytoiaytesayta_tha_erthoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_come/ex_tha_ertho_sto_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_ertheis_arga_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_erthei_sto_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_erthoyme_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_erthete_noris_m.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_erthoyn_sti_synantisi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_come/ex_tha_ertho_sto_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_ertheis_arga_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_erthei_sto_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_erthoyme_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_erthete_noris_f.mp3",
+        "audio/el/verbs/el_audio_to_come/ex_tha_erthoyn_sti_synantisi_f.mp3"
+      ]
+    }
   }
 }

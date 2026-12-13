@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_open/audio_anoixate_f.mp3",
         "audio/el/verbs/el_audio_to_open/audio_anoixan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_open/ex_anoixa_tin_porta_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixes_to_parathyro_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixe_to_koyti_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixame_to_paketo_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixate_tis_portes_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixan_ta_parathyra_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_open/ex_anoixa_tin_porta_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixes_to_parathyro_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixe_to_koyti_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixame_to_paketo_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixate_tis_portes_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoixan_ta_parathyra_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_open/audio_anoigete_f.mp3",
         "audio/el/verbs/el_audio_to_open/audio_anoigoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_open/ex_anoigo_tin_porta_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigeis_to_parathyro_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigei_to_koyti_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigoyme_to_paketo_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigete_tis_portes_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigoyn_ta_parathyra_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_open/ex_anoigo_tin_porta_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigeis_to_parathyro_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigei_to_koyti_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigoyme_to_paketo_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigete_tis_portes_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_anoigoyn_ta_parathyra_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_open/audio_tha_anoixete_f.mp3",
         "audio/el/verbs/el_audio_to_open/audio_tha_anoixoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixo_tin_porta_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixeis_to_parathyro_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixei_to_koyti_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixoyme_to_paketo_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixete_tis_portes_m.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixoyn_ta_parathyra_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixo_tin_porta_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixeis_to_parathyro_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixei_to_koyti_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixoyme_to_paketo_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixete_tis_portes_f.mp3",
+        "audio/el/verbs/el_audio_to_open/ex_tha_anoixoyn_ta_parathyra_f.mp3"
+      ]
+    }
   }
 }

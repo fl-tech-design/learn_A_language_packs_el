@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_sell/audio_eseis_poylisate_f.mp3",
         "audio/el/verbs/el_audio_to_sell/audio_aytoiaytesayta_poylisan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_sell/ex_poylisa_to_aytokinito_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylises_to_kinito_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylise_to_podilato_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylisame_to_spiti_mas_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylisate_ta_epipla_sas_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylisan_to_aytokinito_toys_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_sell/ex_poylisa_to_aytokinito_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylises_to_kinito_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylise_to_podilato_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylisame_to_spiti_mas_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylisate_ta_epipla_sas_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylisan_to_aytokinito_toys_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_sell/audio_eseis_poylate_f.mp3",
         "audio/el/verbs/el_audio_to_sell/audio_aytoiaytesayta_poylane_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_sell/ex_poylo_to_aytokinito_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylas_to_kinito_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylaei_to_podilato_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylame_to_spiti_mas_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylate_ta_epipla_sas_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylane_to_aytokinito_toys_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_sell/ex_poylo_to_aytokinito_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylas_to_kinito_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylaei_to_podilato_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylame_to_spiti_mas_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylate_ta_epipla_sas_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_poylane_to_aytokinito_toys_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_sell/audio_eseis_tha_poylisete_f.mp3",
         "audio/el/verbs/el_audio_to_sell/audio_aytoiaytesayta_tha_poylisoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poyliso_to_aytokinito_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poyliseis_to_kinito_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poylisei_to_podilato_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poylisoyme_to_spiti_mas_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poylisete_ta_epipla_sas_m.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poylisoyn_to_aytokinito_toys_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poyliso_to_aytokinito_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poyliseis_to_kinito_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poylisei_to_podilato_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poylisoyme_to_spiti_mas_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poylisete_ta_epipla_sas_f.mp3",
+        "audio/el/verbs/el_audio_to_sell/ex_tha_poylisoyn_to_aytokinito_toys_f.mp3"
+      ]
+    }
   }
 }

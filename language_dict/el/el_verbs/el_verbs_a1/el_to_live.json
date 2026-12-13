@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_live/audio_eseis_katoikoysate_f.mp3",
         "audio/el/verbs/el_audio_to_live/audio_aytoiaytesayta_katoikoysan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_live/ex_ego_katoikoysa_sto_verolino_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_esy_katoikoyses_se_ena_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytos_katoikoyse_se_ena_diamerisma_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_emeis_katoikoysame_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_eseis_katoikoysate_stin_poli_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytoi_katoikoysan_se_ena_chorio_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_live/ex_ego_katoikoysa_sto_verolino_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_esy_katoikoyses_se_ena_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytos_katoikoyse_se_ena_diamerisma_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_emeis_katoikoysame_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_eseis_katoikoysate_stin_poli_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytoi_katoikoysan_se_ena_chorio_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_live/audio_eseis_katoikeite_f.mp3",
         "audio/el/verbs/el_audio_to_live/audio_aytoiaytesayta_katoikoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_live/ex_ego_katoiko_sto_verolino_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_esy_katoikeis_se_ena_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytos_katoikei_se_ena_diamerisma_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_emeis_katoikoyme_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_eseis_katoikeite_stin_poli_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytoi_katoikoyn_se_ena_chorio_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_live/ex_ego_katoiko_sto_verolino_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_esy_katoikeis_se_ena_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytos_katoikei_se_ena_diamerisma_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_emeis_katoikoyme_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_eseis_katoikeite_stin_poli_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytoi_katoikoyn_se_ena_chorio_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_live/audio_eseis_tha_katoikeite_f.mp3",
         "audio/el/verbs/el_audio_to_live/audio_aytoiaytesayta_tha_katoikoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_live/ex_ego_tha_katoiko_sto_verolino_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_esy_tha_katoikeis_se_ena_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytos_tha_katoikei_se_ena_diamerisma_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_emeis_tha_katoikoyme_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_eseis_tha_katoikeite_stin_poli_m.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytoi_tha_katoikoyn_se_ena_chorio_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_live/ex_ego_tha_katoiko_sto_verolino_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_esy_tha_katoikeis_se_ena_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytos_tha_katoikei_se_ena_diamerisma_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_emeis_tha_katoikoyme_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_eseis_tha_katoikeite_stin_poli_f.mp3",
+        "audio/el/verbs/el_audio_to_live/ex_aytoi_tha_katoikoyn_se_ena_chorio_f.mp3"
+      ]
+    }
   }
 }

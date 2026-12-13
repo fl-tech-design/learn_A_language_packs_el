@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_speak/audio_eseis_miloysate_f.mp3",
         "audio/el/verbs/el_audio_to_speak/audio_aytoiaytesayta_miloysan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_speak/ex_miloysa_germanika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloyses_agglika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloyse_gallika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloysame_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloysate_ispanika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloysan_italika_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_speak/ex_miloysa_germanika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloyses_agglika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloyse_gallika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloysame_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloysate_ispanika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_miloysan_italika_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_speak/audio_eseis_milate_f.mp3",
         "audio/el/verbs/el_audio_to_speak/audio_aytoiaytesayta_milane_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_speak/ex_milao_germanika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milas_agglika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milaei_gallika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milame_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milate_ispanika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milane_italika_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_speak/ex_milao_germanika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milas_agglika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milaei_gallika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milame_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milate_ispanika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_milane_italika_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_speak/audio_eseis_tha_milisete_f.mp3",
         "audio/el/verbs/el_audio_to_speak/audio_aytoiaytesayta_tha_milisoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_speak/ex_tha_miliso_germanika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_miliseis_agglika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_milisei_gallika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_milisoyme_mazi_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_milisete_ispanika_m.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_milisoyn_italika_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_speak/ex_tha_miliso_germanika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_miliseis_agglika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_milisei_gallika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_milisoyme_mazi_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_milisete_ispanika_f.mp3",
+        "audio/el/verbs/el_audio_to_speak/ex_tha_milisoyn_italika_f.mp3"
+      ]
+    }
   }
 }

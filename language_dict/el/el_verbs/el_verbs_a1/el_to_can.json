@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_can/audio_eseis_mporoysate_f.mp3",
         "audio/el/verbs/el_audio_to_can/audio_aytoiaytesayta_mporoysan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_can/ex_mporoysa_na_kolympiso_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoyses_na_chorepseis_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoyse_na_tragoydisei_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoysame_na_paixoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoysate_na_trexete_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoysan_na_gelasoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_can/ex_mporoysa_na_kolympiso_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoyses_na_chorepseis_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoyse_na_tragoydisei_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoysame_na_paixoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoysate_na_trexete_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoysan_na_gelasoyn_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_can/audio_eseis_mporeite_f.mp3",
         "audio/el/verbs/el_audio_to_can/audio_aytoiaytesayta_mporoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_can/ex_mporo_na_kolympiso_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporeis_na_chorepseis_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporei_na_tragoydisei_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoyme_na_paixoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporeite_na_trexete_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoyn_na_gelasoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_can/ex_mporo_na_kolympiso_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporeis_na_chorepseis_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporei_na_tragoydisei_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoyme_na_paixoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporeite_na_trexete_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_mporoyn_na_gelasoyn_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_can/audio_eseis_tha_mporeite_f.mp3",
         "audio/el/verbs/el_audio_to_can/audio_aytoiaytesayta_tha_mporoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporo_na_kolympiso_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporeis_na_chorepseis_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporei_na_tragoydisei_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporoyme_na_paixoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporeite_na_trexete_m.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporoyn_na_gelasoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporo_na_kolympiso_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporeis_na_chorepseis_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporei_na_tragoydisei_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporoyme_na_paixoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporeite_na_trexete_f.mp3",
+        "audio/el/verbs/el_audio_to_can/ex_tha_mporoyn_na_gelasoyn_f.mp3"
+      ]
+    }
   }
 }

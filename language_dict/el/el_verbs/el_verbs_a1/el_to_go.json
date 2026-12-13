@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_go/audio_eseis_pigate_f.mp3",
         "audio/el/verbs/el_audio_to_go/audio_aytoiaytesayta_pigan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_go/ex_piga_sto_parko_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_piges_sto_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pige_sto_scholeio_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigame_gia_psonia_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigate_ston_kinimatografo_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigan_sto_parti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_go/ex_piga_sto_parko_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_piges_sto_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pige_sto_scholeio_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigame_gia_psonia_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigate_ston_kinimatografo_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigan_sto_parti_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_go/audio_eseis_pigainete_f.mp3",
         "audio/el/verbs/el_audio_to_go/audio_aytoiaytesayta_pigainoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_go/ex_pigaino_sto_scholeio_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigaineis_sto_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigainei_sti_doyleia_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigainoyme_gia_psonia_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigainete_ston_kinimatografo_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigainoyn_sto_parti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_go/ex_pigaino_sto_scholeio_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigaineis_sto_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigainei_sti_doyleia_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigainoyme_gia_psonia_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigainete_ston_kinimatografo_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_pigainoyn_sto_parti_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_go/audio_eseis_tha_pate_f.mp3",
         "audio/el/verbs/el_audio_to_go/audio_aytoiaytesayta_tha_pane_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_go/ex_tha_pao_sto_scholeio_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_pas_sto_spiti_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_paei_sti_doyleia_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_pame_gia_psonia_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_pate_ston_kinimatografo_m.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_pane_sto_parti_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_go/ex_tha_pao_sto_scholeio_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_pas_sto_spiti_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_paei_sti_doyleia_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_pame_gia_psonia_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_pate_ston_kinimatografo_f.mp3",
+        "audio/el/verbs/el_audio_to_go/ex_tha_pane_sto_parti_f.mp3"
+      ]
+    }
   }
 }

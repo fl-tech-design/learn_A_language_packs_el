@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_end/audio_eseis_teleiosate_f.mp3",
         "audio/el/verbs/el_audio_to_end/audio_aytoiaytesayta_teleiosan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_end/ex_teleiosa_ti_syskepsi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleioses_ti_syzitisi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleiose_tin_parastasi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleiosame_to_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleiosate_to_paichnidi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleiosan_tin_ekdilosi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_end/ex_teleiosa_ti_syskepsi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleioses_ti_syzitisi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleiose_tin_parastasi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleiosame_to_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleiosate_to_paichnidi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleiosan_tin_ekdilosi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_end/audio_eseis_teleionete_f.mp3",
         "audio/el/verbs/el_audio_to_end/audio_aytoiaytesayta_teleionoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_end/ex_teleiono_ti_syskepsi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleioneis_ti_syzitisi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleionei_tin_parastasi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleionoyme_to_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleionete_to_paichnidi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleionoyn_tin_ekdilosi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_end/ex_teleiono_ti_syskepsi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleioneis_ti_syzitisi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleionei_tin_parastasi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleionoyme_to_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleionete_to_paichnidi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_teleionoyn_tin_ekdilosi_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_end/audio_eseis_tha_teleiosete_f.mp3",
         "audio/el/verbs/el_audio_to_end/audio_aytoiaytesayta_tha_teleiosoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleioso_ti_syskepsi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleioseis_ti_syzitisi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleiosei_tin_parastasi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleiosoyme_to_parti_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleiosete_to_paichnidi_m.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleiosoyn_tin_ekdilosi_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleioso_ti_syskepsi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleioseis_ti_syzitisi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleiosei_tin_parastasi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleiosoyme_to_parti_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleiosete_to_paichnidi_f.mp3",
+        "audio/el/verbs/el_audio_to_end/ex_tha_teleiosoyn_tin_ekdilosi_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_be_allowed_to/audio_sas_epitrepotan_f.mp3",
         "audio/el/verbs/el_audio_to_be_allowed_to/audio_toys_epitrepotan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_moy_epitrepotan_na_fygo_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_soy_epitrepotan_na_meineis_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_toy_epitrepotan_na_paixei_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_mas_epitrepotan_na_fygoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_sas_epitrepotan_na_milisete_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_toys_epitrepotan_na_gelasoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_moy_epitrepotan_na_fygo_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_soy_epitrepotan_na_meineis_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_toy_epitrepotan_na_paixei_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_mas_epitrepotan_na_fygoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_sas_epitrepotan_na_milisete_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_toys_epitrepotan_na_gelasoyn_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_be_allowed_to/audio_sas_epitrepetai_f.mp3",
         "audio/el/verbs/el_audio_to_be_allowed_to/audio_toys_epitrepetai_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_moy_epitrepetai_na_fygo_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_soy_epitrepetai_na_meineis_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_toy_epitrepetai_na_paixei_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_mas_epitrepetai_na_fygoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_sas_epitrepetai_na_milisete_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_toys_epitrepetai_na_gelasoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_moy_epitrepetai_na_fygo_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_soy_epitrepetai_na_meineis_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_toy_epitrepetai_na_paixei_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_mas_epitrepetai_na_fygoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_sas_epitrepetai_na_milisete_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_toys_epitrepetai_na_gelasoyn_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_be_allowed_to/audio_tha_sas_epitrepetai_f.mp3",
         "audio/el/verbs/el_audio_to_be_allowed_to/audio_tha_toys_epitrepetai_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_moy_epitrepetai_na_fygo_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_soy_epitrepetai_na_meineis_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_toy_epitrepetai_na_paixei_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_mas_epitrepetai_na_fygoyme_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_sas_epitrepetai_na_milisete_m.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_toys_epitrepetai_na_gelasoyn_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_moy_epitrepetai_na_fygo_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_soy_epitrepetai_na_meineis_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_toy_epitrepetai_na_paixei_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_mas_epitrepetai_na_fygoyme_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_sas_epitrepetai_na_milisete_f.mp3",
+        "audio/el/verbs/el_audio_to_be_allowed_to/ex_tha_toys_epitrepetai_na_gelasoyn_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_find/audio_eseis_vrikate_f.mp3",
         "audio/el/verbs/el_audio_to_find/audio_aytoiaytesayta_vrikan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_find/ex_vrika_to_kleidi_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrikes_to_kinito_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrike_to_portofoli_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrikame_ti_lysi_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrikate_ta_kleidia_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrikan_ti_gata_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_find/ex_vrika_to_kleidi_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrikes_to_kinito_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrike_to_portofoli_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrikame_ti_lysi_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrikate_ta_kleidia_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vrikan_ti_gata_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_find/audio_eseis_vriskete_f.mp3",
         "audio/el/verbs/el_audio_to_find/audio_aytoiaytesayta_vriskoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_find/ex_den_vrisko_to_kleidi_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskeis_to_kinito_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskei_to_portofoli_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskoyme_ti_lysi_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskete_ta_kleidia_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskoyn_ti_gata_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_find/ex_den_vrisko_to_kleidi_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskeis_to_kinito_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskei_to_portofoli_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskoyme_ti_lysi_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskete_ta_kleidia_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_vriskoyn_ti_gata_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_find/audio_eseis_tha_vreite_f.mp3",
         "audio/el/verbs/el_audio_to_find/audio_aytoiaytesayta_tha_vroyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_find/ex_tha_vro_to_kleidi_moy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vreis_to_kinito_soy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vrei_to_portofoli_toy_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vroyme_ti_lysi_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vreite_ta_kleidia_m.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vroyn_ti_gata_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_find/ex_tha_vro_to_kleidi_moy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vreis_to_kinito_soy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vrei_to_portofoli_toy_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vroyme_ti_lysi_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vreite_ta_kleidia_f.mp3",
+        "audio/el/verbs/el_audio_to_find/ex_tha_vroyn_ti_gata_f.mp3"
+      ]
+    }
   }
 }

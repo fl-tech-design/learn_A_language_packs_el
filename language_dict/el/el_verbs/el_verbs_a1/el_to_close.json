@@ -58,7 +58,25 @@
         "audio/el/verbs/el_audio_to_close/audio_eseis_kleisate_f.mp3",
         "audio/el/verbs/el_audio_to_close/audio_aytoiaytesayta_ekleisan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_close/ex_ekleisa_tin_porta_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_ekleises_to_parathyro_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_ekleise_to_koyti_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleisame_to_paketo_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleisate_tis_portes_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_ekleisan_ta_parathyra_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_close/ex_ekleisa_tin_porta_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_ekleises_to_parathyro_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_ekleise_to_koyti_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleisame_to_paketo_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleisate_tis_portes_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_ekleisan_ta_parathyra_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/el/verbs/el_audio_to_close/audio_eseis_kleinete_f.mp3",
         "audio/el/verbs/el_audio_to_close/audio_aytoiaytesayta_kleinoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_close/ex_kleino_tin_porta_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleineis_to_parathyro_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleinei_to_koyti_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleinoyme_to_paketo_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleinete_tis_portes_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleinoyn_ta_parathyra_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_close/ex_kleino_tin_porta_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleineis_to_parathyro_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleinei_to_koyti_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleinoyme_to_paketo_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleinete_tis_portes_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_kleinoyn_ta_parathyra_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/el/verbs/el_audio_to_close/audio_eseis_tha_kleisete_f.mp3",
         "audio/el/verbs/el_audio_to_close/audio_aytoiaytesayta_tha_kleisoyn_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleiso_tin_porta_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleiseis_to_parathyro_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleisei_to_koyti_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleisoyme_to_paketo_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleisete_tis_portes_m.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleisoyn_ta_parathyra_m.mp3"
+      ],
+      "female": [
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleiso_tin_porta_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleiseis_to_parathyro_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleisei_to_koyti_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleisoyme_to_paketo_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleisete_tis_portes_f.mp3",
+        "audio/el/verbs/el_audio_to_close/ex_tha_kleisoyn_ta_parathyra_f.mp3"
+      ]
+    }
   }
 }
