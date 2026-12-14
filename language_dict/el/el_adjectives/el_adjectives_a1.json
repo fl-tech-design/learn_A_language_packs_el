@@ -13,6 +13,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_megalos_m.mp3",
             "female": "audio/el/adjectives/el_audio_megalos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_megalos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_megalos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_megalos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_megalos_ex2_f.mp3"
+            ]
         }
     },
     "μικρός": {
@@ -29,6 +39,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_mikros_m.mp3",
             "female": "audio/el/adjectives/el_audio_mikros_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_mikros_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_mikros_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_mikros_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_mikros_ex2_f.mp3"
+            ]
         }
     },
     "μακρύς": {
@@ -45,6 +65,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_makrys_m.mp3",
             "female": "audio/el/adjectives/el_audio_makrys_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_makrys_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_makrys_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_makrys_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_makrys_ex2_f.mp3"
+            ]
         }
     },
     "κοντός": {
@@ -61,6 +91,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_kontos_m.mp3",
             "female": "audio/el/adjectives/el_audio_kontos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_kontos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_kontos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_kontos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_kontos_ex2_f.mp3"
+            ]
         }
     },
     "ψηλός": {
@@ -78,6 +118,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_psilos_m.mp3",
             "female": "audio/el/adjectives/el_audio_psilos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_psilos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_psilos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_psilos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_psilos_ex2_f.mp3"
+            ]
         }
     },
     "χαμηλός": {
@@ -94,6 +144,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_chamilos_m.mp3",
             "female": "audio/el/adjectives/el_audio_chamilos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_chamilos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_chamilos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_chamilos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_chamilos_ex2_f.mp3"
+            ]
         }
     },
     "βαθύς": {
@@ -110,6 +170,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_vathys_m.mp3",
             "female": "audio/el/adjectives/el_audio_vathys_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_vathys_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_vathys_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_vathys_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_vathys_ex2_f.mp3"
+            ]
         }
     },
     "φαρδύς": {
@@ -127,6 +197,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_fardys_m.mp3",
             "female": "audio/el/adjectives/el_audio_fardys_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_fardys_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_fardys_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_fardys_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_fardys_ex2_f.mp3"
+            ]
         }
     },
     "στενός": {
@@ -144,6 +224,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_stenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_stenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_stenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_stenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_stenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_stenos_ex2_f.mp3"
+            ]
         }
     },
     "χοντρός": {
@@ -160,6 +250,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_chontros_m.mp3",
             "female": "audio/el/adjectives/el_audio_chontros_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_chontros_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_chontros_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_chontros_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_chontros_ex2_f.mp3"
+            ]
         }
     },
     "λεπτός": {
@@ -176,6 +276,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_leptos_m.mp3",
             "female": "audio/el/adjectives/el_audio_leptos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_leptos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_leptos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_leptos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_leptos_ex2_f.mp3"
+            ]
         }
     },
     "μακρινός": {
@@ -193,6 +303,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_makrinos_m.mp3",
             "female": "audio/el/adjectives/el_audio_makrinos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_makrinos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_makrinos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_makrinos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_makrinos_ex2_f.mp3"
+            ]
         }
     },
     "εφαρμοστός": {
@@ -208,6 +328,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_efarmostos_m.mp3",
             "female": "audio/el/adjectives/el_audio_efarmostos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_efarmostos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_efarmostos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_efarmostos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_efarmostos_ex2_f.mp3"
+            ]
         }
     },
     "ελαφρύς": {
@@ -224,6 +354,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_elafrys_m.mp3",
             "female": "audio/el/adjectives/el_audio_elafrys_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_elafrys_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_elafrys_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_elafrys_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_elafrys_ex2_f.mp3"
+            ]
         }
     },
     "βαρύς": {
@@ -240,6 +380,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_varys_m.mp3",
             "female": "audio/el/adjectives/el_audio_varys_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_varys_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_varys_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_varys_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_varys_ex2_f.mp3"
+            ]
         }
     },
     "καλός": {
@@ -256,6 +406,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_kalos_m.mp3",
             "female": "audio/el/adjectives/el_audio_kalos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_kalos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_kalos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_kalos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_kalos_ex2_f.mp3"
+            ]
         }
     },
     "κακός": {
@@ -272,6 +432,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_kakos_m.mp3",
             "female": "audio/el/adjectives/el_audio_kakos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_kakos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_kakos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_kakos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_kakos_ex2_f.mp3"
+            ]
         }
     },
     "φθηνός": {
@@ -288,6 +458,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_fthinos_m.mp3",
             "female": "audio/el/adjectives/el_audio_fthinos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_fthinos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_fthinos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_fthinos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_fthinos_ex2_f.mp3"
+            ]
         }
     },
     "ακριβός": {
@@ -304,6 +484,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_akrivos_m.mp3",
             "female": "audio/el/adjectives/el_audio_akrivos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_akrivos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_akrivos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_akrivos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_akrivos_ex2_f.mp3"
+            ]
         }
     },
     "εύκολος": {
@@ -320,6 +510,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_eykolos_m.mp3",
             "female": "audio/el/adjectives/el_audio_eykolos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_eykolos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_eykolos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_eykolos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_eykolos_ex2_f.mp3"
+            ]
         }
     },
     "δύσκολος": {
@@ -336,6 +536,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_dyskolos_m.mp3",
             "female": "audio/el/adjectives/el_audio_dyskolos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_dyskolos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_dyskolos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_dyskolos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_dyskolos_ex2_f.mp3"
+            ]
         }
     },
     "σημαντικός": {
@@ -352,6 +562,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_simantikos_m.mp3",
             "female": "audio/el/adjectives/el_audio_simantikos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_simantikos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_simantikos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_simantikos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_simantikos_ex2_f.mp3"
+            ]
         }
     },
     "σωστός": {
@@ -366,6 +586,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_sostos_m.mp3",
             "female": "audio/el/adjectives/el_audio_sostos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_sostos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_sostos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_sostos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_sostos_ex2_f.mp3"
+            ]
         }
     },
     "λανθασμένος": {
@@ -381,6 +611,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_lanthasmenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_lanthasmenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_lanthasmenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_lanthasmenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_lanthasmenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_lanthasmenos_ex2_f.mp3"
+            ]
         }
     },
     "όμορφος": {
@@ -397,6 +637,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_omorfos_m.mp3",
             "female": "audio/el/adjectives/el_audio_omorfos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_omorfos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_omorfos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_omorfos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_omorfos_ex2_f.mp3"
+            ]
         }
     },
     "άσχημος": {
@@ -413,6 +663,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_aschimos_m.mp3",
             "female": "audio/el/adjectives/el_audio_aschimos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_aschimos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_aschimos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_aschimos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_aschimos_ex2_f.mp3"
+            ]
         }
     },
     "ενδιαφέρον": {
@@ -430,6 +690,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_endiaferon_m.mp3",
             "female": "audio/el/adjectives/el_audio_endiaferon_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_endiaferon_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_endiaferon_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_endiaferon_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_endiaferon_ex2_f.mp3"
+            ]
         }
     },
     "βαρετός": {
@@ -446,6 +716,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_varetos_m.mp3",
             "female": "audio/el/adjectives/el_audio_varetos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_varetos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_varetos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_varetos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_varetos_ex2_f.mp3"
+            ]
         }
     },
     "άνετος": {
@@ -462,6 +742,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_anetos_m.mp3",
             "female": "audio/el/adjectives/el_audio_anetos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_anetos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_anetos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_anetos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_anetos_ex2_f.mp3"
+            ]
         }
     },
     "πρακτικός": {
@@ -478,6 +768,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_praktikos_m.mp3",
             "female": "audio/el/adjectives/el_audio_praktikos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_praktikos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_praktikos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_praktikos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_praktikos_ex2_f.mp3"
+            ]
         }
     },
     "γέρος": {
@@ -495,6 +795,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_geros_m.mp3",
             "female": "audio/el/adjectives/el_audio_geros_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_geros_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_geros_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_geros_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_geros_ex2_f.mp3"
+            ]
         }
     },
     "νέος": {
@@ -511,6 +821,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_neos_m.mp3",
             "female": "audio/el/adjectives/el_audio_neos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_neos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_neos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_neos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_neos_ex2_f.mp3"
+            ]
         }
     },
     "καινούριος": {
@@ -527,6 +847,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_kainoyrios_m.mp3",
             "female": "audio/el/adjectives/el_audio_kainoyrios_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_kainoyrios_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_kainoyrios_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_kainoyrios_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_kainoyrios_ex2_f.mp3"
+            ]
         }
     },
     "έτοιμος": {
@@ -541,6 +871,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_etoimos_m.mp3",
             "female": "audio/el/adjectives/el_audio_etoimos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_etoimos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_etoimos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_etoimos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_etoimos_ex2_f.mp3"
+            ]
         }
     },
     "χαλασμένος": {
@@ -555,6 +895,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_chalasmenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_chalasmenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_chalasmenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_chalasmenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_chalasmenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_chalasmenos_ex2_f.mp3"
+            ]
         }
     },
     "ανοιχτός": {
@@ -569,6 +919,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_anoichtos_m.mp3",
             "female": "audio/el/adjectives/el_audio_anoichtos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_anoichtos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_anoichtos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_anoichtos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_anoichtos_ex2_f.mp3"
+            ]
         }
     },
     "κλειστός": {
@@ -583,6 +943,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_kleistos_m.mp3",
             "female": "audio/el/adjectives/el_audio_kleistos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_kleistos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_kleistos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_kleistos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_kleistos_ex2_f.mp3"
+            ]
         }
     },
     "ελεύθερος": {
@@ -599,6 +969,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_eleytheros_m.mp3",
             "female": "audio/el/adjectives/el_audio_eleytheros_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_eleytheros_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_eleytheros_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_eleytheros_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_eleytheros_ex2_f.mp3"
+            ]
         }
     },
     "πιασμένος": {
@@ -614,6 +994,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_piasmenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_piasmenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_piasmenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_piasmenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_piasmenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_piasmenos_ex2_f.mp3"
+            ]
         }
     },
     "γεμάτος": {
@@ -630,6 +1020,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_gematos_m.mp3",
             "female": "audio/el/adjectives/el_audio_gematos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_gematos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_gematos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_gematos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_gematos_ex2_f.mp3"
+            ]
         }
     },
     "άδειος": {
@@ -646,6 +1046,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_adeios_m.mp3",
             "female": "audio/el/adjectives/el_audio_adeios_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_adeios_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_adeios_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_adeios_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_adeios_ex2_f.mp3"
+            ]
         }
     },
     "καθαρός": {
@@ -662,6 +1072,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_katharos_m.mp3",
             "female": "audio/el/adjectives/el_audio_katharos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_katharos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_katharos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_katharos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_katharos_ex2_f.mp3"
+            ]
         }
     },
     "βρώμικος": {
@@ -678,6 +1098,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_vromikos_m.mp3",
             "female": "audio/el/adjectives/el_audio_vromikos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_vromikos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_vromikos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_vromikos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_vromikos_ex2_f.mp3"
+            ]
         }
     },
     "παντρεμένος": {
@@ -692,6 +1122,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_pantremenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_pantremenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_pantremenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_pantremenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_pantremenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_pantremenos_ex2_f.mp3"
+            ]
         }
     },
     "ανύπαντρος": {
@@ -706,6 +1146,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_anypantros_m.mp3",
             "female": "audio/el/adjectives/el_audio_anypantros_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_anypantros_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_anypantros_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_anypantros_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_anypantros_ex2_f.mp3"
+            ]
         }
     },
     "ζεστός": {
@@ -722,6 +1172,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_zestos_m.mp3",
             "female": "audio/el/adjectives/el_audio_zestos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_zestos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_zestos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_zestos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_zestos_ex2_f.mp3"
+            ]
         }
     },
     "κρύος": {
@@ -738,6 +1198,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_kryos_m.mp3",
             "female": "audio/el/adjectives/el_audio_kryos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_kryos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_kryos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_kryos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_kryos_ex2_f.mp3"
+            ]
         }
     },
     "καυτός": {
@@ -755,6 +1225,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_kaytos_m.mp3",
             "female": "audio/el/adjectives/el_audio_kaytos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_kaytos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_kaytos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_kaytos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_kaytos_ex2_f.mp3"
+            ]
         }
     },
     "δροσερός": {
@@ -771,6 +1251,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_droseros_m.mp3",
             "female": "audio/el/adjectives/el_audio_droseros_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_droseros_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_droseros_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_droseros_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_droseros_ex2_f.mp3"
+            ]
         }
     },
     "βρεγμένος": {
@@ -785,6 +1275,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_vregmenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_vregmenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_vregmenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_vregmenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_vregmenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_vregmenos_ex2_f.mp3"
+            ]
         }
     },
     "στεγνός": {
@@ -801,6 +1301,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_stegnos_m.mp3",
             "female": "audio/el/adjectives/el_audio_stegnos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_stegnos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_stegnos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_stegnos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_stegnos_ex2_f.mp3"
+            ]
         }
     },
     "φωτεινός": {
@@ -817,6 +1327,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_foteinos_m.mp3",
             "female": "audio/el/adjectives/el_audio_foteinos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_foteinos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_foteinos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_foteinos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_foteinos_ex2_f.mp3"
+            ]
         }
     },
     "σκοτεινός": {
@@ -833,6 +1353,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_skoteinos_m.mp3",
             "female": "audio/el/adjectives/el_audio_skoteinos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_skoteinos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_skoteinos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_skoteinos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_skoteinos_ex2_f.mp3"
+            ]
         }
     },
     "δυνατός": {
@@ -850,6 +1380,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_dynatos_m.mp3",
             "female": "audio/el/adjectives/el_audio_dynatos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_dynatos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_dynatos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_dynatos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_dynatos_ex2_f.mp3"
+            ]
         }
     },
     "ήσυχος": {
@@ -866,6 +1406,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_isychos_m.mp3",
             "female": "audio/el/adjectives/el_audio_isychos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_isychos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_isychos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_isychos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_isychos_ex2_f.mp3"
+            ]
         }
     },
     "υγιής": {
@@ -883,6 +1433,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_ygiis_m.mp3",
             "female": "audio/el/adjectives/el_audio_ygiis_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_ygiis_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_ygiis_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_ygiis_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_ygiis_ex2_f.mp3"
+            ]
         }
     },
     "άρρωστος": {
@@ -899,6 +1459,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_arrostos_m.mp3",
             "female": "audio/el/adjectives/el_audio_arrostos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_arrostos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_arrostos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_arrostos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_arrostos_ex2_f.mp3"
+            ]
         }
     },
     "πεινασμένος": {
@@ -914,6 +1484,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_peinasmenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_peinasmenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_peinasmenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_peinasmenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_peinasmenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_peinasmenos_ex2_f.mp3"
+            ]
         }
     },
     "διψασμένος": {
@@ -928,6 +1508,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_dipsasmenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_dipsasmenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_dipsasmenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_dipsasmenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_dipsasmenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_dipsasmenos_ex2_f.mp3"
+            ]
         }
     },
     "κουρασμένος": {
@@ -942,6 +1532,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_koyrasmenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_koyrasmenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_koyrasmenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_koyrasmenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_koyrasmenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_koyrasmenos_ex2_f.mp3"
+            ]
         }
     },
     "όψιμος": {
@@ -959,6 +1559,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_opsimos_m.mp3",
             "female": "audio/el/adjectives/el_audio_opsimos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_opsimos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_opsimos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_opsimos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_opsimos_ex2_f.mp3"
+            ]
         }
     },
     "πρώιμος": {
@@ -976,6 +1586,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_proimos_m.mp3",
             "female": "audio/el/adjectives/el_audio_proimos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_proimos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_proimos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_proimos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_proimos_ex2_f.mp3"
+            ]
         }
     },
     "γρήγορος": {
@@ -992,6 +1612,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_grigoros_m.mp3",
             "female": "audio/el/adjectives/el_audio_grigoros_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_grigoros_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_grigoros_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_grigoros_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_grigoros_ex2_f.mp3"
+            ]
         }
     },
     "αργός": {
@@ -1008,6 +1638,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_argos_m.mp3",
             "female": "audio/el/adjectives/el_audio_argos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_argos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_argos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_argos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_argos_ex2_f.mp3"
+            ]
         }
     },
     "φιλικός": {
@@ -1024,6 +1664,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_filikos_m.mp3",
             "female": "audio/el/adjectives/el_audio_filikos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_filikos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_filikos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_filikos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_filikos_ex2_f.mp3"
+            ]
         }
     },
     "συμπαθητικός": {
@@ -1040,6 +1690,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_sympathitikos_m.mp3",
             "female": "audio/el/adjectives/el_audio_sympathitikos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_sympathitikos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_sympathitikos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_sympathitikos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_sympathitikos_ex2_f.mp3"
+            ]
         }
     },
     "αστείος": {
@@ -1056,6 +1716,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_asteios_m.mp3",
             "female": "audio/el/adjectives/el_audio_asteios_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_asteios_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_asteios_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_asteios_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_asteios_ex2_f.mp3"
+            ]
         }
     },
     "λυπημένος": {
@@ -1070,6 +1740,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_lypimenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_lypimenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_lypimenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_lypimenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_lypimenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_lypimenos_ex2_f.mp3"
+            ]
         }
     },
     "ευτυχισμένος": {
@@ -1084,6 +1764,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_eytychismenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_eytychismenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_eytychismenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_eytychismenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_eytychismenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_eytychismenos_ex2_f.mp3"
+            ]
         }
     },
     "θυμωμένος": {
@@ -1099,6 +1789,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_thymomenos_m.mp3",
             "female": "audio/el/adjectives/el_audio_thymomenos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_thymomenos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_thymomenos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_thymomenos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_thymomenos_ex2_f.mp3"
+            ]
         }
     },
     "ήρεμος": {
@@ -1115,6 +1815,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_iremos_m.mp3",
             "female": "audio/el/adjectives/el_audio_iremos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_iremos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_iremos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_iremos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_iremos_ex2_f.mp3"
+            ]
         }
     },
     "νόστιμος": {
@@ -1130,6 +1840,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_nostimos_m.mp3",
             "female": "audio/el/adjectives/el_audio_nostimos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_nostimos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_nostimos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_nostimos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_nostimos_ex2_f.mp3"
+            ]
         }
     },
     "γλυκός": {
@@ -1146,6 +1866,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_glykos_m.mp3",
             "female": "audio/el/adjectives/el_audio_glykos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_glykos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_glykos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_glykos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_glykos_ex2_f.mp3"
+            ]
         }
     },
     "αλμυρός": {
@@ -1161,6 +1891,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_almyros_m.mp3",
             "female": "audio/el/adjectives/el_audio_almyros_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_almyros_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_almyros_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_almyros_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_almyros_ex2_f.mp3"
+            ]
         }
     },
     "ξινός": {
@@ -1177,6 +1917,16 @@
         "audio": {
             "male": "audio/el/adjectives/el_audio_xinos_m.mp3",
             "female": "audio/el/adjectives/el_audio_xinos_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/el/adjectives/el_audio_xinos_ex1_m.mp3",
+                "audio/el/adjectives/el_audio_xinos_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/el/adjectives/el_audio_xinos_ex1_f.mp3",
+                "audio/el/adjectives/el_audio_xinos_ex2_f.mp3"
+            ]
         }
     }
 }
