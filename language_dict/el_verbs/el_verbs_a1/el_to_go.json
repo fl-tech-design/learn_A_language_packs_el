@@ -2,6 +2,16 @@
   "infinitive": "πηγαίνω",
   "ipa": "piˈʝeno",
   "conjugation_type": "irregular",
+  "collocations": [
+    "πηγαίνω σπίτι",
+    "πηγαίνω για ψώνια"
+  ],
+  "synonyms": [
+    "φεύγω"
+  ],
+  "antonyms": [
+    "έρχομαι"
+  ],
   "past": {
     "translations": [
       "εγώ πήγα",

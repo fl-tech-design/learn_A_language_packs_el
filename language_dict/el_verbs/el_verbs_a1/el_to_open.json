@@ -2,6 +2,17 @@
   "infinitive": "ανοίγω",
   "ipa": "aˈniɣo",
   "conjugation_type": "irregular",
+  "collocations": [
+    "ανοίγω την πόρτα",
+    "ανοίγω το παράθυρο"
+  ],
+  "word_family": [
+    "ανοιχτός",
+    "το άνοιγμα"
+  ],
+  "antonyms": [
+    "κλείνω"
+  ],
   "past": {
     "translations": [
       "άνοιξα",

@@ -2,6 +2,17 @@
   "infinitive": "πουλώ",
   "ipa": "puˈlo",
   "conjugation_type": "regular",
+  "collocations": [
+    "πουλώ ένα αυτοκίνητο",
+    "πουλώ ένα σπίτι"
+  ],
+  "word_family": [
+    "η πώληση",
+    "ο πωλητής"
+  ],
+  "antonyms": [
+    "αγοράζω"
+  ],
   "past": {
     "translations": [
       "εγώ πούλησα",

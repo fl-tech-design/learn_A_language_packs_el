@@ -480,6 +480,10 @@
         "Το διαμέρισμα είναι μικρό.",
         "Ψάχνω ένα διαμέρισμα."
       ],
+      "collocations": [
+        "νοικιάζω ένα διαμέρισμα",
+        "μένω σε ένα διαμέρισμα"
+      ],
       "audio": {
         "male": "audio/el/nouns/el_noun_to_diamerisma_m.mp3",
         "female": "audio/el/nouns/el_noun_to_diamerisma_f.mp3"
@@ -541,6 +545,10 @@
       "examples": [
         "Το δωμάτιό μου είναι μεγάλο.",
         "Το δωμάτιο έχει ένα παράθυρο."
+      ],
+      "collocations": [
+        "κλείνω ένα δωμάτιο",
+        "τακτοποιώ το δωμάτιο"
       ],
       "audio": {
         "male": "audio/el/nouns/el_noun_to_domatio_m.mp3",
@@ -1191,6 +1199,10 @@
         "Ο καφές είναι ζεστός.",
         "Θα ήθελα έναν καφέ, παρακαλώ."
       ],
+      "collocations": [
+        "πίνω καφέ",
+        "φτιάχνω καφέ"
+      ],
       "audio": {
         "male": "audio/el/nouns/el_noun_o_kafes_m.mp3",
         "female": "audio/el/nouns/el_noun_o_kafes_f.mp3"
@@ -1575,6 +1587,10 @@
         "Η δουλειά μου αρέσει.",
         "Πηγαίνω στη δουλειά."
       ],
+      "collocations": [
+        "πηγαίνω στη δουλειά",
+        "ψάχνω για δουλειά"
+      ],
       "audio": {
         "male": "audio/el/nouns/el_noun_i_doyleia_m.mp3",
         "female": "audio/el/nouns/el_noun_i_doyleia_f.mp3"
@@ -1668,6 +1684,10 @@
         "Έχω ένα ραντεβού στις 10.",
         "Το ραντεβού είναι σημαντικό."
       ],
+      "collocations": [
+        "έχω ένα ραντεβού",
+        "κλείνω ένα ραντεβού"
+      ],
       "audio": {
         "male": "audio/el/nouns/el_noun_to_rantevoy_m.mp3",
         "female": "audio/el/nouns/el_noun_to_rantevoy_f.mp3"
@@ -1698,6 +1718,10 @@
       "examples": [
         "Κάνουμε ένα διάλειμμα.",
         "Το διάλειμμα είναι στις 12."
+      ],
+      "collocations": [
+        "κάνω ένα διάλειμμα",
+        "έχω διάλειμμα"
       ],
       "audio": {
         "male": "audio/el/nouns/el_noun_to_dialeimma_m.mp3",
@@ -1791,6 +1815,10 @@
       "examples": [
         "Γράφω ένα email.",
         "Έλαβα ένα email."
+      ],
+      "collocations": [
+        "γράφω ένα email",
+        "στέλνω ένα email"
       ],
       "audio": {
         "male": "audio/el/nouns/el_noun_to_email_m.mp3",
@@ -2041,6 +2069,10 @@
         "Ο αθλητισμός είναι υγιεινός.",
         "Κάνω αθλητισμό κάθε μέρα."
       ],
+      "collocations": [
+        "κάνω αθλητισμό",
+        "ασχολούμαι με τον αθλητισμό"
+      ],
       "audio": {
         "male": "audio/el/nouns/el_noun_o_athlitismos_m.mp3",
         "female": "audio/el/nouns/el_noun_o_athlitismos_f.mp3"
@@ -2067,6 +2099,10 @@
       "examples": [
         "Ο κινηματογράφος είναι καινούργιος.",
         "Πηγαίνουμε στον κινηματογράφο."
+      ],
+      "collocations": [
+        "πηγαίνω στον κινηματογράφο",
+        "βλέπω μια ταινία στον κινηματογράφο"
       ],
       "audio": {
         "male": "audio/el/nouns/el_noun_o_kinimatografos_m.mp3",
@@ -2099,6 +2135,10 @@
       "examples": [
         "Η μουσική είναι δυνατή.",
         "Μου αρέσει να ακούω μουσική."
+      ],
+      "collocations": [
+        "ακούω μουσική",
+        "παίζω μουσική"
       ],
       "audio": {
         "male": "audio/el/nouns/el_noun_i_moysiki_m.mp3",

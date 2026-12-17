@@ -2,6 +2,17 @@
   "infinitive": "κλείνω",
   "ipa": "ˈklino",
   "conjugation_type": "regular",
+  "collocations": [
+    "κλείνω την πόρτα",
+    "κλείνω το παράθυρο"
+  ],
+  "word_family": [
+    "κλειστός",
+    "το κλείσιμο"
+  ],
+  "antonyms": [
+    "ανοίγω"
+  ],
   "past": {
     "translations": [
       "εγώ έκλεισα",

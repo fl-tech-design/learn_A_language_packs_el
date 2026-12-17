@@ -2,6 +2,17 @@
   "infinitive": "μιλάω",
   "ipa": "miˈlao",
   "conjugation_type": "regular",
+  "collocations": [
+    "μιλάω αγγλικά",
+    "μιλάω στο τηλέφωνο"
+  ],
+  "word_family": [
+    "η μιλιά",
+    "ο μιλητής"
+  ],
+  "synonyms": [
+    "κουβεντιάζω"
+  ],
   "past": {
     "translations": [
       "εγώ μιλούσα",

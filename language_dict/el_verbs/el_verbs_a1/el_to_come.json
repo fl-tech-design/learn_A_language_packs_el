@@ -2,6 +2,16 @@
   "infinitive": "έρχομαι",
   "ipa": "ˈerxome",
   "conjugation_type": "irregular",
+  "collocations": [
+    "έρχομαι σπίτι",
+    "έρχομαι αργά"
+  ],
+  "synonyms": [
+    "φτάνω"
+  ],
+  "antonyms": [
+    "πηγαίνω"
+  ],
   "past": {
     "translations": [
       "εγώ ήρθα",

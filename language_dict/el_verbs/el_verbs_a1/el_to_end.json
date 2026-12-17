@@ -2,6 +2,20 @@
   "infinitive": "τελειώνω",
   "ipa": "teˈʎono",
   "conjugation_type": "regular",
+  "collocations": [
+    "τελειώνω καλά",
+    "τελειώνω άσχημα"
+  ],
+  "word_family": [
+    "το τέλος",
+    "η τελείωση"
+  ],
+  "synonyms": [
+    "ολοκληρώνω"
+  ],
+  "antonyms": [
+    "ξεκινώ"
+  ],
   "past": {
     "translations": [
       "εγώ τελείωσα",

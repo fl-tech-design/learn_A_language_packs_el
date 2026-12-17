@@ -2,6 +2,16 @@
   "infinitive": "ξεκινώ",
   "ipa": "kseciˈno",
   "conjugation_type": "regular",
+  "collocations": [
+    "ξεκινώ τη δουλειά",
+    "ξεκινώ μια συζήτηση"
+  ],
+  "synonyms": [
+    "αρχίζω"
+  ],
+  "antonyms": [
+    "τελειώνω"
+  ],
   "past": {
     "translations": [
       "εγώ ξεκίνησα",

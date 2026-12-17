@@ -2,6 +2,17 @@
   "infinitive": "αγοράζω",
   "ipa": "aɣoˈrazo",
   "conjugation_type": "regular",
+  "collocations": [
+    "αγοράζω ένα αυτοκίνητο",
+    "αγοράζω ψωμί"
+  ],
+  "word_family": [
+    "ο αγοραστής",
+    "η αγορά"
+  ],
+  "antonyms": [
+    "πουλώ"
+  ],
   "past": {
     "translations": [
       "εγώ αγόρασα",
