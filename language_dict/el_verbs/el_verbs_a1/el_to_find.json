@@ -1,6 +1,11 @@
 {
   "infinitive": "βρίσκω",
   "ipa": "ˈvrisko",
+  "tags": {
+    "topic": "description",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

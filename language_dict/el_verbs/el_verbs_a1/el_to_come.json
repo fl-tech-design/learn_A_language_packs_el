@@ -1,6 +1,11 @@
 {
   "infinitive": "έρχομαι",
   "ipa": "ˈerxome",
+  "tags": {
+    "topic": "transport",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "έρχομαι σπίτι",

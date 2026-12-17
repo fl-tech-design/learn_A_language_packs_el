@@ -2,6 +2,11 @@
     "μεγάλος": {
         "word": "μεγάλος",
         "ipa": "meˈɣalos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_01",
         "group": "size",
         "examples": [
@@ -32,6 +37,11 @@
     "μικρός": {
         "word": "μικρός",
         "ipa": "miˈkros",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_02",
         "group": "size",
         "examples": [
@@ -62,6 +72,11 @@
     "μακρύς": {
         "word": "μακρύς",
         "ipa": "maˈkris",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_03",
         "group": "size",
         "examples": [
@@ -89,6 +104,11 @@
     "κοντός": {
         "word": "κοντός",
         "ipa": "konˈdos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_04",
         "group": "size",
         "examples": [
@@ -116,6 +136,11 @@
     "ψηλός": {
         "word": "ψηλός",
         "ipa": "psiˈlos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "size_05",
         "group": "size",
         "examples": [
@@ -144,6 +169,11 @@
     "χαμηλός": {
         "word": "χαμηλός",
         "ipa": "xamiˈlos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_06",
         "group": "size",
         "examples": [
@@ -171,6 +201,11 @@
     "βαθύς": {
         "word": "βαθύς",
         "ipa": "vaˈθis",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_07",
         "group": "size",
         "examples": [
@@ -198,6 +233,11 @@
     "φαρδύς": {
         "word": "φαρδύς",
         "ipa": "farˈðis",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_08",
         "group": "size",
         "examples": [
@@ -226,6 +266,11 @@
     "στενός": {
         "word": "στενός",
         "ipa": "steˈnos",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "size_09",
         "group": "size",
         "examples": [
@@ -257,6 +302,11 @@
     "χοντρός": {
         "word": "χοντρός",
         "ipa": "xonˈdros",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_10",
         "group": "size",
         "examples": [
@@ -284,6 +334,11 @@
     "λεπτός": {
         "word": "λεπτός",
         "ipa": "leˈptos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_11",
         "group": "size",
         "examples": [
@@ -311,6 +366,11 @@
     "μακρινός": {
         "word": "μακρινός",
         "ipa": "makriˈnos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_12",
         "group": "size",
         "examples": [
@@ -339,6 +399,11 @@
     "εφαρμοστός": {
         "word": "εφαρμοστός",
         "ipa": "efarmoˈstos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_13",
         "group": "size",
         "examples": [
@@ -365,6 +430,11 @@
     "ελαφρύς": {
         "word": "ελαφρύς",
         "ipa": "elaˈfris",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_14",
         "group": "size",
         "examples": [
@@ -392,6 +462,11 @@
     "βαρύς": {
         "word": "βαρύς",
         "ipa": "vaˈris",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_15",
         "group": "size",
         "examples": [
@@ -419,6 +494,11 @@
     "καλός": {
         "word": "καλός",
         "ipa": "kaˈlos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_01",
         "group": "quality",
         "examples": [
@@ -449,6 +529,11 @@
     "κακός": {
         "word": "κακός",
         "ipa": "kaˈkos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_02",
         "group": "quality",
         "examples": [
@@ -479,6 +564,11 @@
     "φθηνός": {
         "word": "φθηνός",
         "ipa": "fθiˈnos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_03",
         "group": "quality",
         "examples": [
@@ -509,6 +599,11 @@
     "ακριβός": {
         "word": "ακριβός",
         "ipa": "akriˈvos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_04",
         "group": "quality",
         "examples": [
@@ -536,6 +631,11 @@
     "εύκολος": {
         "word": "εύκολος",
         "ipa": "ˈefkolos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_05",
         "group": "quality",
         "examples": [
@@ -566,6 +666,11 @@
     "δύσκολος": {
         "word": "δύσκολος",
         "ipa": "ˈðiskolos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "quality_06",
         "group": "quality",
         "examples": [
@@ -596,6 +701,11 @@
     "σημαντικός": {
         "word": "σημαντικός",
         "ipa": "simandiˈkos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_07",
         "group": "quality",
         "examples": [
@@ -623,6 +733,11 @@
     "σωστός": {
         "word": "σωστός",
         "ipa": "soˈstos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_08",
         "group": "quality",
         "examples": [
@@ -651,6 +766,11 @@
     "λανθασμένος": {
         "word": "λανθασμένος",
         "ipa": "lanθazˈmenos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_09",
         "group": "quality",
         "examples": [
@@ -677,6 +797,11 @@
     "όμορφος": {
         "word": "όμορφος",
         "ipa": "ˈomorfos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_10",
         "group": "quality",
         "examples": [
@@ -707,6 +832,11 @@
     "άσχημος": {
         "word": "άσχημος",
         "ipa": "ˈasçimos",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "quality_11",
         "group": "quality",
         "examples": [
@@ -734,6 +864,11 @@
     "ενδιαφέρον": {
         "word": "ενδιαφέρον",
         "ipa": "enðiˈaferon",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "quality_12",
         "group": "quality",
         "examples": [
@@ -765,6 +900,11 @@
     "βαρετός": {
         "word": "βαρετός",
         "ipa": "vareˈtos",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "quality_13",
         "group": "quality",
         "examples": [
@@ -792,6 +932,11 @@
     "άνετος": {
         "word": "άνετος",
         "ipa": "ˈanetos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_14",
         "group": "quality",
         "examples": [
@@ -822,6 +967,11 @@
     "πρακτικός": {
         "word": "πρακτικός",
         "ipa": "praktiˈkos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_15",
         "group": "quality",
         "examples": [
@@ -852,6 +1002,11 @@
     "γέρος": {
         "word": "γέρος",
         "ipa": "ˈʝeros",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_01",
         "group": "state",
         "examples": [
@@ -880,6 +1035,11 @@
     "νέος": {
         "word": "νέος",
         "ipa": "ˈneos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_02",
         "group": "state",
         "examples": [
@@ -907,6 +1067,11 @@
     "καινούριος": {
         "word": "καινούριος",
         "ipa": "ceˈnurʝos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_03",
         "group": "state",
         "examples": [
@@ -934,6 +1099,11 @@
     "έτοιμος": {
         "word": "έτοιμος",
         "ipa": "ˈetimos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_04",
         "group": "state",
         "examples": [
@@ -959,6 +1129,11 @@
     "χαλασμένος": {
         "word": "χαλασμένος",
         "ipa": "xalazˈmenos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_05",
         "group": "state",
         "examples": [
@@ -987,6 +1162,11 @@
     "ανοιχτός": {
         "word": "ανοιχτός",
         "ipa": "aniˈxtos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_06",
         "group": "state",
         "examples": [
@@ -1012,6 +1192,11 @@
     "κλειστός": {
         "word": "κλειστός",
         "ipa": "kliˈstos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_07",
         "group": "state",
         "examples": [
@@ -1037,6 +1222,11 @@
     "ελεύθερος": {
         "word": "ελεύθερος",
         "ipa": "eˈlefθeros",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_08",
         "group": "state",
         "examples": [
@@ -1064,6 +1254,11 @@
     "πιασμένος": {
         "word": "πιασμένος",
         "ipa": "pçaˈzmenos",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "state_09",
         "group": "state",
         "examples": [
@@ -1090,6 +1285,11 @@
     "γεμάτος": {
         "word": "γεμάτος",
         "ipa": "ʝeˈmatos",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_10",
         "group": "state",
         "examples": [
@@ -1117,6 +1317,11 @@
     "άδειος": {
         "word": "άδειος",
         "ipa": "ˈaðios",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_11",
         "group": "state",
         "examples": [
@@ -1144,6 +1349,11 @@
     "καθαρός": {
         "word": "καθαρός",
         "ipa": "kaθaˈros",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_12",
         "group": "state",
         "examples": [
@@ -1171,6 +1381,11 @@
     "βρώμικος": {
         "word": "βρώμικος",
         "ipa": "ˈvromikos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_13",
         "group": "state",
         "examples": [
@@ -1198,6 +1413,11 @@
     "παντρεμένος": {
         "word": "παντρεμένος",
         "ipa": "pandreˈmenos",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_14",
         "group": "state",
         "examples": [
@@ -1223,6 +1443,11 @@
     "ανύπαντρος": {
         "word": "ανύπαντρος",
         "ipa": "aˈnipandros",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_15",
         "group": "state",
         "examples": [
@@ -1248,6 +1473,11 @@
     "ζεστός": {
         "word": "ζεστός",
         "ipa": "zeˈstos",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_01",
         "group": "senses",
         "examples": [
@@ -1275,6 +1505,11 @@
     "κρύος": {
         "word": "κρύος",
         "ipa": "ˈkrios",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_02",
         "group": "senses",
         "examples": [
@@ -1302,6 +1537,11 @@
     "καυτός": {
         "word": "καυτός",
         "ipa": "kafˈtos",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_03",
         "group": "senses",
         "examples": [
@@ -1330,6 +1570,11 @@
     "δροσερός": {
         "word": "δροσερός",
         "ipa": "ðroseˈros",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_04",
         "group": "senses",
         "examples": [
@@ -1357,6 +1602,11 @@
     "βρεγμένος": {
         "word": "βρεγμένος",
         "ipa": "vreɣˈmenos",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_05",
         "group": "senses",
         "examples": [
@@ -1382,6 +1632,11 @@
     "στεγνός": {
         "word": "στεγνός",
         "ipa": "steɣˈnos",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_06",
         "group": "senses",
         "examples": [
@@ -1409,6 +1664,11 @@
     "φωτεινός": {
         "word": "φωτεινός",
         "ipa": "fotiˈnos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_07",
         "group": "senses",
         "examples": [
@@ -1436,6 +1696,11 @@
     "σκοτεινός": {
         "word": "σκοτεινός",
         "ipa": "skotiˈnos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_08",
         "group": "senses",
         "examples": [
@@ -1463,6 +1728,11 @@
     "δυνατός": {
         "word": "δυνατός",
         "ipa": "ðinaˈtos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_09",
         "group": "senses",
         "examples": [
@@ -1491,6 +1761,11 @@
     "ήσυχος": {
         "word": "ήσυχος",
         "ipa": "ˈisixos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_10",
         "group": "senses",
         "examples": [
@@ -1518,6 +1793,11 @@
     "υγιής": {
         "word": "υγιής",
         "ipa": "iʝiˈis",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_11",
         "group": "senses",
         "examples": [
@@ -1546,6 +1826,11 @@
     "άρρωστος": {
         "word": "άρρωστος",
         "ipa": "ˈarostos",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_12",
         "group": "senses",
         "examples": [
@@ -1573,6 +1858,11 @@
     "πεινασμένος": {
         "word": "πεινασμένος",
         "ipa": "pinazˈmenos",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_13",
         "group": "senses",
         "examples": [
@@ -1599,6 +1889,11 @@
     "διψασμένος": {
         "word": "διψασμένος",
         "ipa": "ðipsazˈmenos",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_14",
         "group": "senses",
         "examples": [
@@ -1624,6 +1919,11 @@
     "κουρασμένος": {
         "word": "κουρασμένος",
         "ipa": "kurazˈmenos",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_15",
         "group": "senses",
         "examples": [
@@ -1649,6 +1949,11 @@
     "όψιμος": {
         "word": "όψιμος",
         "ipa": "ˈopsimos",
+        "tags": {
+            "topic": "time",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_01",
         "group": "feelings",
         "examples": [
@@ -1677,6 +1982,11 @@
     "πρώιμος": {
         "word": "πρώιμος",
         "ipa": "ˈproimos",
+        "tags": {
+            "topic": "time",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_02",
         "group": "feelings",
         "examples": [
@@ -1705,6 +2015,11 @@
     "γρήγορος": {
         "word": "γρήγορος",
         "ipa": "ˈɣriɣoros",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_03",
         "group": "feelings",
         "examples": [
@@ -1732,6 +2047,11 @@
     "αργός": {
         "word": "αργός",
         "ipa": "arˈɣos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_04",
         "group": "feelings",
         "examples": [
@@ -1759,6 +2079,11 @@
     "φιλικός": {
         "word": "φιλικός",
         "ipa": "filiˈkos",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_05",
         "group": "feelings",
         "examples": [
@@ -1789,6 +2114,11 @@
     "συμπαθητικός": {
         "word": "συμπαθητικός",
         "ipa": "simbaθitiˈkos",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_06",
         "group": "feelings",
         "examples": [
@@ -1819,6 +2149,11 @@
     "αστείος": {
         "word": "αστείος",
         "ipa": "aˈstios",
+        "tags": {
+            "topic": "feelings",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_07",
         "group": "feelings",
         "examples": [
@@ -1849,6 +2184,11 @@
     "λυπημένος": {
         "word": "λυπημένος",
         "ipa": "lipiˈmenos",
+        "tags": {
+            "topic": "feelings",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_08",
         "group": "feelings",
         "examples": [
@@ -1874,6 +2214,11 @@
     "ευτυχισμένος": {
         "word": "ευτυχισμένος",
         "ipa": "eftiçiˈzmenos",
+        "tags": {
+            "topic": "feelings",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_09",
         "group": "feelings",
         "examples": [
@@ -1902,6 +2247,11 @@
     "θυμωμένος": {
         "word": "θυμωμένος",
         "ipa": "θimoˈmenos",
+        "tags": {
+            "topic": "feelings",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_10",
         "group": "feelings",
         "examples": [
@@ -1928,6 +2278,11 @@
     "ήρεμος": {
         "word": "ήρεμος",
         "ipa": "ˈiremos",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_11",
         "group": "feelings",
         "examples": [
@@ -1955,6 +2310,11 @@
     "νόστιμος": {
         "word": "νόστιμος",
         "ipa": "ˈnostimos",
+        "tags": {
+            "topic": "food",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_12",
         "group": "feelings",
         "examples": [
@@ -1984,6 +2344,11 @@
     "γλυκός": {
         "word": "γλυκός",
         "ipa": "ɣliˈkos",
+        "tags": {
+            "topic": "food",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_13",
         "group": "feelings",
         "examples": [
@@ -2011,6 +2376,11 @@
     "αλμυρός": {
         "word": "αλμυρός",
         "ipa": "almiˈros",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_14",
         "group": "feelings",
         "examples": [
@@ -2037,6 +2407,11 @@
     "ξινός": {
         "word": "ξινός",
         "ipa": "ksiˈnos",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_15",
         "group": "feelings",
         "examples": [

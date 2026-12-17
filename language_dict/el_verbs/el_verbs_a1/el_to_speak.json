@@ -1,6 +1,11 @@
 {
   "infinitive": "μιλάω",
   "ipa": "miˈlao",
+  "tags": {
+    "topic": "people",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "μιλάω αγγλικά",

@@ -8,6 +8,11 @@
       "group": "numbers",
       "word": "μηδέν",
       "ipa": "miˈðen",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Έχω μηδέν λάθη.",
         "Η θερμοκρασία είναι μηδέν βαθμοί."
@@ -32,6 +37,11 @@
       "group": "numbers",
       "word": "ένα",
       "ipa": "ˈena",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "πριν από ουσιαστικό: ένας/μία/ένα",
       "examples": [
         "Ένα, δύο, τρία!",
@@ -57,6 +67,11 @@
       "group": "numbers",
       "word": "δύο",
       "ipa": "ˈðio",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Έχω δύο παιδιά.",
         "Δύο καφέδες, παρακαλώ."
@@ -81,6 +96,11 @@
       "group": "numbers",
       "word": "τρία",
       "ipa": "ˈtria",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Είμαστε τρία άτομα.",
         "Μένω στο δωμάτιο τρία."
@@ -105,6 +125,11 @@
       "group": "numbers",
       "word": "τέσσερα",
       "ipa": "ˈtesera",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το τραπέζι έχει τέσσερα πόδια.",
         "Έρχομαι στις τέσσερις."
@@ -129,6 +154,11 @@
       "group": "numbers",
       "word": "πέντε",
       "ipa": "ˈpende",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Δουλεύω πέντε μέρες την εβδομάδα.",
         "Κοστίζει πέντε ευρώ."
@@ -153,6 +183,11 @@
       "group": "numbers",
       "word": "έξι",
       "ipa": "ˈeksi",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το παιδί μου είναι έξι χρονών.",
         "Σηκώνομαι στις έξι."
@@ -177,6 +212,11 @@
       "group": "numbers",
       "word": "επτά",
       "ipa": "eˈpta",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η εβδομάδα έχει επτά μέρες.",
         "Σηκώνομαι στις επτά."
@@ -201,6 +241,11 @@
       "group": "numbers",
       "word": "οκτώ",
       "ipa": "oˈkto",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το μάθημα αρχίζει στις οκτώ.",
         "Δουλεύω οκτώ ώρες."
@@ -225,6 +270,11 @@
       "group": "numbers",
       "word": "εννέα",
       "ipa": "eˈnea",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το μαγαζί ανοίγει στις εννέα.",
         "Στις εννέα είναι πολύ αργά."
@@ -249,6 +299,11 @@
       "group": "numbers",
       "word": "δέκα",
       "ipa": "ˈðeka",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Μετράω μέχρι το δέκα.",
         "Δέκα λεπτά, παρακαλώ."
@@ -273,6 +328,11 @@
       "group": "numbers",
       "word": "έντεκα",
       "ipa": "ˈendeka",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Είναι έντεκα η ώρα.",
         "Έντεκα παιδιά είναι εδώ."
@@ -297,6 +357,11 @@
       "group": "numbers",
       "word": "δώδεκα",
       "ipa": "ˈðoðeka",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο χρόνος έχει δώδεκα μήνες.",
         "Είναι δώδεκα η ώρα."
@@ -321,6 +386,11 @@
       "group": "numbers",
       "word": "δεκατρία",
       "ipa": "ðekaˈtria",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ο γιος μου είναι δεκατρία χρονών.",
         "Είμαστε δεκατρία άτομα."
@@ -345,6 +415,11 @@
       "group": "numbers",
       "word": "είκοσι",
       "ipa": "ˈikosi",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Κοστίζει είκοσι ευρώ.",
         "Είμαι είκοσι χρονών."
@@ -369,6 +444,11 @@
       "group": "numbers",
       "word": "τριάντα",
       "ipa": "triˈada",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ο μήνας έχει τριάντα μέρες.",
         "Χρειάζομαι τριάντα λεπτά."
@@ -393,6 +473,11 @@
       "group": "numbers",
       "word": "εκατό",
       "ipa": "ekaˈto",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Κοστίζει εκατό ευρώ.",
         "Μετράω μέχρι το εκατό."
@@ -417,6 +502,11 @@
       "group": "numbers",
       "word": "χίλια",
       "ipa": "ˈçiʎa",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Κοστίζει χίλια ευρώ.",
         "Χίλια ευχαριστώ!"
@@ -441,6 +531,11 @@
       "group": "numbers",
       "word": "πρώτος",
       "ipa": "ˈprotos",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "τακτικό, κλίνεται",
       "examples": [
         "Είναι η πρώτη μου μέρα.",
@@ -466,6 +561,11 @@
       "group": "numbers",
       "word": "δεύτερος",
       "ipa": "ˈðefteros",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "τακτικό, κλίνεται",
       "examples": [
         "Μένω στον δεύτερο όροφο.",
@@ -491,6 +591,11 @@
       "group": "time",
       "word": "Τι ώρα είναι;",
       "ipa": "ti ˈora ˈine",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Τι ώρα είναι;",
         "Τι ώρα είναι τώρα;"
@@ -515,6 +620,11 @@
       "group": "time",
       "word": "οκτώ η ώρα",
       "ipa": "oˈkto i ˈora",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Είναι οκτώ η ώρα.",
         "Το τρένο έρχεται στις οκτώ η ώρα."
@@ -539,6 +649,11 @@
       "group": "time",
       "word": "οκτώ και μισή",
       "ipa": "oˈkto ce miˈsi",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "= 8:30",
       "examples": [
         "Είναι οκτώ και μισή.",
@@ -564,6 +679,11 @@
       "group": "time",
       "word": "οκτώ και τέταρτο",
       "ipa": "oˈkto ce ˈtetarto",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "= 8:15",
       "examples": [
         "Είναι οκτώ και τέταρτο.",
@@ -589,6 +709,11 @@
       "group": "time",
       "word": "εννέα παρά τέταρτο",
       "ipa": "eˈnea paˈra ˈtetarto",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "= 8:45",
       "examples": [
         "Είναι εννέα παρά τέταρτο.",
@@ -614,6 +739,11 @@
       "group": "time",
       "word": "οκτώ ακριβώς",
       "ipa": "oˈkto akriˈvos",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "ακριβώς 8:00",
       "examples": [
         "Το ραντεβού είναι στις οκτώ ακριβώς.",
@@ -639,6 +769,11 @@
       "group": "time",
       "word": "λίγο μετά τις οκτώ",
       "ipa": "ˈliɣo meˈta tis oˈkto",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "περίπου 8:05",
       "examples": [
         "Είναι λίγο μετά τις οκτώ.",
@@ -664,6 +799,11 @@
       "group": "time",
       "word": "λίγο πριν τις οκτώ",
       "ipa": "ˈliɣo prin tis oˈkto",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "περίπου 7:55",
       "examples": [
         "Είναι λίγο πριν τις οκτώ.",
@@ -689,6 +829,11 @@
       "group": "time",
       "word": "μεσημέρι",
       "ipa": "mesiˈmeri",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Είναι μεσημέρι.",
         "Τρώμε το μεσημέρι."
@@ -713,6 +858,11 @@
       "group": "time",
       "word": "μεσάνυχτα",
       "ipa": "meˈsanixta",
+      "tags": {
+        "topic": "time",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Είναι μεσάνυχτα.",
         "Το τρένο φεύγει τα μεσάνυχτα."
@@ -737,6 +887,11 @@
       "group": "time",
       "word": "το πρωί",
       "ipa": "proˈi",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "νωρίς το πρωί",
       "examples": [
         "Σηκώνομαι στις επτά το πρωί.",
@@ -762,6 +917,11 @@
       "group": "time",
       "word": "το πρωί",
       "ipa": "proˈi",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "πρωινές ώρες",
       "examples": [
         "Το μάθημα είναι το πρωί.",
@@ -787,6 +947,11 @@
       "group": "time",
       "word": "το μεσημέρι",
       "ipa": "to mesiˈmeri",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Τρώμε το μεσημέρι.",
         "Το μεσημέρι ο δρόμος είναι γεμάτος."
@@ -811,6 +976,11 @@
       "group": "time",
       "word": "το απόγευμα",
       "ipa": "to aˈpoʝevma",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το απόγευμα έχω χρόνο.",
         "Μαθαίνω γερμανικά το απόγευμα."
@@ -835,6 +1005,11 @@
       "group": "time",
       "word": "το βράδυ",
       "ipa": "to ˈvraði",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "νωρίς το βράδυ",
       "examples": [
         "Το βράδυ βλέπω τηλεόραση.",
@@ -860,6 +1035,11 @@
       "group": "time",
       "word": "τη νύχτα",
       "ipa": "ti ˈnixta",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "αργά τη νύχτα",
       "examples": [
         "Τη νύχτα είναι ήσυχα.",
@@ -885,6 +1065,11 @@
       "group": "time",
       "word": "νωρίς",
       "ipa": "noˈris",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Σηκώνομαι νωρίς.",
         "Το πρωί είναι ακόμα νωρίς."
@@ -909,6 +1094,11 @@
       "group": "time",
       "word": "αργά",
       "ipa": "arˈɣa",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Είναι ήδη αργά.",
         "Γυρίζω σπίτι αργά."
@@ -933,6 +1123,11 @@
       "group": "days",
       "word": "Δευτέρα",
       "ipa": "ðefˈtera",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Σήμερα είναι Δευτέρα.",
         "Τη Δευτέρα έχω ραντεβού."
@@ -957,6 +1152,11 @@
       "group": "days",
       "word": "Τρίτη",
       "ipa": "ˈtriti",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Αύριο είναι Τρίτη.",
         "Την Τρίτη δουλεύω."
@@ -981,6 +1181,11 @@
       "group": "days",
       "word": "Τετάρτη",
       "ipa": "teˈtarti",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Σήμερα είναι Τετάρτη.",
         "Την Τετάρτη έχει μάθημα."
@@ -1005,6 +1210,11 @@
       "group": "days",
       "word": "Πέμπτη",
       "ipa": "ˈpembti",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το ραντεβού είναι την Πέμπτη.",
         "Την Πέμπτη πάω για κολύμπι."
@@ -1029,6 +1239,11 @@
       "group": "days",
       "word": "Παρασκευή",
       "ipa": "paraskeˈvi",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Την Παρασκευή τελειώνω τη δουλειά.",
         "Η Παρασκευή είναι η αγαπημένη μου μέρα."
@@ -1053,6 +1268,11 @@
       "group": "days",
       "word": "Σάββατο",
       "ipa": "ˈsavato",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το Σάββατο κάνω ψώνια.",
         "Τα Σάββατα κοιμάμαι μέχρι αργά."
@@ -1077,6 +1297,11 @@
       "group": "days",
       "word": "Κυριακή",
       "ipa": "ciriaˈci",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Την Κυριακή επισκέπτομαι την οικογένειά μου.",
         "Τις Κυριακές είναι όλα κλειστά."
@@ -1101,6 +1326,11 @@
       "group": "days",
       "word": "το σαββατοκύριακο",
       "ipa": "to savatociˈriaco",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το σαββατοκύριακο είμαι ελεύθερος.",
         "Καλό σαββατοκύριακο!"
@@ -1125,6 +1355,11 @@
       "group": "days",
       "word": "η καθημερινή",
       "ipa": "i kaθimeriˈni",
+      "tags": {
+        "topic": "time",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τις καθημερινές δουλεύω.",
         "Τις καθημερινές έχει φασαρία εδώ."
@@ -1149,6 +1384,11 @@
       "group": "days",
       "word": "η αργία",
       "ipa": "i arˈʝia",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Σήμερα είναι αργία.",
         "Την αργία είμαι ελεύθερος."
@@ -1173,6 +1413,11 @@
       "group": "days",
       "word": "η καθημερινότητα",
       "ipa": "i kaθimeriˈnotita",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Στην καθημερινότητα έχω λίγο χρόνο.",
         "Η καθημερινότητα μερικές φορές είναι αγχωτική."
@@ -1197,6 +1442,11 @@
       "group": "months",
       "word": "Ιανουάριος",
       "ipa": "ianuˈarios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Ιανουάριο κάνει κρύο.",
         "Τα γενέθλιά μου είναι τον Ιανουάριο."
@@ -1221,6 +1471,11 @@
       "group": "months",
       "word": "Φεβρουάριος",
       "ipa": "fevruˈarios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Φεβρουάριο έχει καρναβάλι.",
         "Ο Φεβρουάριος έχει 28 μέρες."
@@ -1245,6 +1500,11 @@
       "group": "months",
       "word": "Μάρτιος",
       "ipa": "ˈmartios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Μάρτιο αρχίζει η άνοιξη.",
         "Το μάθημά μου αρχίζει τον Μάρτιο."
@@ -1269,6 +1529,11 @@
       "group": "months",
       "word": "Απρίλιος",
       "ipa": "aˈprilios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Απρίλιο βρέχει συχνά.",
         "Πρωταπριλιά!"
@@ -1293,6 +1558,11 @@
       "group": "months",
       "word": "Μάιος",
       "ipa": "ˈmaios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Μάιο είναι ωραία.",
         "Ο Μάιος έχει 31 μέρες."
@@ -1317,6 +1587,11 @@
       "group": "months",
       "word": "Ιούνιος",
       "ipa": "iˈunios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Ιούνιο έρχεται το καλοκαίρι.",
         "Οι διακοπές μου είναι τον Ιούνιο."
@@ -1341,6 +1616,11 @@
       "group": "months",
       "word": "Ιούλιος",
       "ipa": "iˈulios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Ιούλιο κάνει ζέστη.",
         "Οι διακοπές είναι τον Ιούλιο."
@@ -1365,6 +1645,11 @@
       "group": "months",
       "word": "Αύγουστος",
       "ipa": "ˈavɣustos",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Αύγουστο πάμε στη θάλασσα.",
         "Ο Αύγουστος είναι ζεστός."
@@ -1389,6 +1674,11 @@
       "group": "months",
       "word": "Σεπτέμβριος",
       "ipa": "sepˈtemvrios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Σεπτέμβριο αρχίζει το σχολείο.",
         "Το φθινόπωρο αρχίζει τον Σεπτέμβριο."
@@ -1413,6 +1703,11 @@
       "group": "months",
       "word": "Οκτώβριος",
       "ipa": "okˈtovrios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Οκτώβριο γίνεται το Oktoberfest.",
         "Τα φύλλα πέφτουν τον Οκτώβριο."
@@ -1437,6 +1732,11 @@
       "group": "months",
       "word": "Νοέμβριος",
       "ipa": "noˈemvrios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Νοέμβριο είναι γκρίζα.",
         "Ο Νοέμβριος είναι κρύος."
@@ -1461,6 +1761,11 @@
       "group": "months",
       "word": "Δεκέμβριος",
       "ipa": "ðeˈcemvrios",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Τον Δεκέμβριο είναι Χριστούγεννα.",
         "Ο Δεκέμβριος είναι ο αγαπημένος μου μήνας."
@@ -1485,6 +1790,11 @@
       "group": "seasons",
       "word": "η άνοιξη",
       "ipa": "i ˈaniksi",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η άνοιξη ήρθε.",
         "Την άνοιξη ανθίζουν τα λουλούδια."
@@ -1509,6 +1819,11 @@
       "group": "seasons",
       "word": "το καλοκαίρι",
       "ipa": "to kaloˈceri",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το καλοκαίρι είναι ζεστό.",
         "Το καλοκαίρι πάμε για μπάνιο."
@@ -1533,6 +1848,11 @@
       "group": "seasons",
       "word": "το φθινόπωρο",
       "ipa": "to fθiˈnoporo",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το φθινόπωρο είναι πολύχρωμο.",
         "Το φθινόπωρο βρέχει συχνά."
@@ -1557,6 +1877,11 @@
       "group": "seasons",
       "word": "ο χειμώνας",
       "ipa": "o çiˈmonas",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο χειμώνας είναι κρύος.",
         "Τον χειμώνα χιονίζει."
@@ -1581,6 +1906,11 @@
       "group": "seasons",
       "word": "την άνοιξη",
       "ipa": "tin ˈaniksi",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "αιτιατική χρόνου",
       "examples": [
         "Την άνοιξη κάνει ζέστη.",
@@ -1606,6 +1936,11 @@
       "group": "seasons",
       "word": "το καλοκαίρι",
       "ipa": "to kaloˈceri",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "αιτιατική χρόνου",
       "examples": [
         "Το καλοκαίρι πάμε στη θάλασσα.",
@@ -1631,6 +1966,11 @@
       "group": "seasons",
       "word": "το φθινόπωρο",
       "ipa": "to fθiˈnoporo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "αιτιατική χρόνου",
       "examples": [
         "Το φθινόπωρο τα φύλλα είναι πολύχρωμα.",
@@ -1656,6 +1996,11 @@
       "group": "seasons",
       "word": "τον χειμώνα",
       "ipa": "ton çiˈmona",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "αιτιατική χρόνου",
       "examples": [
         "Τον χειμώνα νυχτώνει νωρίς.",
@@ -1681,6 +2026,11 @@
       "group": "colors",
       "word": "κόκκινος",
       "ipa": "ˈkocinos",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "επίθετο χρώματος, κλίνεται",
       "examples": [
         "Το τριαντάφυλλο είναι κόκκινο.",
@@ -1706,6 +2056,11 @@
       "group": "colors",
       "word": "μπλε",
       "ipa": "ble",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "επίθετο χρώματος, άκλιτο",
       "examples": [
         "Ο ουρανός είναι μπλε.",
@@ -1731,6 +2086,11 @@
       "group": "colors",
       "word": "κίτρινος",
       "ipa": "ˈcitrinos",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "επίθετο χρώματος, κλίνεται",
       "examples": [
         "Ο ήλιος είναι κίτρινος.",
@@ -1756,6 +2116,11 @@
       "group": "colors",
       "word": "πράσινος",
       "ipa": "ˈprasinos",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "επίθετο χρώματος, κλίνεται",
       "examples": [
         "Το γρασίδι είναι πράσινο.",
@@ -1781,6 +2146,11 @@
       "group": "colors",
       "word": "μαύρος",
       "ipa": "ˈmavros",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "επίθετο χρώματος, κλίνεται",
       "examples": [
         "Ο καφές είναι μαύρος.",
@@ -1806,6 +2176,11 @@
       "group": "colors",
       "word": "άσπρος",
       "ipa": "ˈaspros",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "επίθετο χρώματος, κλίνεται",
       "examples": [
         "Το χιόνι είναι άσπρο.",
@@ -1831,6 +2206,11 @@
       "group": "colors",
       "word": "γκρίζος",
       "ipa": "ˈgrizos",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "επίθετο χρώματος, κλίνεται",
       "examples": [
         "Ο ουρανός είναι γκρίζος.",
@@ -1856,6 +2236,11 @@
       "group": "colors",
       "word": "καφέ",
       "ipa": "kaˈfe",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "επίθετο χρώματος, άκλιτο",
       "examples": [
         "Το τραπέζι είναι καφέ.",
@@ -1881,6 +2266,11 @@
       "group": "colors",
       "word": "πορτοκαλί",
       "ipa": "portokaˈli",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "επίθετο χρώματος, άκλιτο",
       "examples": [
         "Το πορτοκάλι είναι πορτοκαλί.",
@@ -1906,6 +2296,11 @@
       "group": "colors",
       "word": "ροζ",
       "ipa": "roz",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "επίθετο χρώματος, άκλιτο",
       "examples": [
         "Το φόρεμα είναι ροζ.",
@@ -1931,6 +2326,11 @@
       "group": "colors",
       "word": "μοβ",
       "ipa": "mov",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "επίθετο χρώματος, άκλιτο",
       "examples": [
         "Το λουλούδι είναι μοβ.",
@@ -1956,6 +2356,11 @@
       "group": "colors",
       "word": "το χρώμα",
       "ipa": "to ˈxroma",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ποιο χρώμα σου αρέσει;",
         "Το μπλε είναι το αγαπημένο μου χρώμα."
@@ -1980,6 +2385,11 @@
       "group": "prepositions",
       "word": "σε",
       "ipa": "se",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "τόπος μέσα",
       "examples": [
         "Είμαι στο σχολείο.",
@@ -2005,6 +2415,11 @@
       "group": "prepositions",
       "word": "σε",
       "ipa": "se",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "τόπος σε κάθετη επιφάνεια",
       "examples": [
         "Η εικόνα κρέμεται στον τοίχο.",
@@ -2030,6 +2445,11 @@
       "group": "prepositions",
       "word": "σε",
       "ipa": "se",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "τόπος πάνω",
       "examples": [
         "Το βιβλίο είναι στο τραπέζι.",
@@ -2055,6 +2475,11 @@
       "group": "prepositions",
       "word": "κάτω από",
       "ipa": "ˈkato aˈpo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "τόπος κάτω",
       "examples": [
         "Η γάτα είναι κάτω από το τραπέζι.",
@@ -2080,6 +2505,11 @@
       "group": "prepositions",
       "word": "πάνω από",
       "ipa": "ˈpano aˈpo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "τόπος πάνω",
       "examples": [
         "Η λάμπα κρέμεται πάνω από το τραπέζι.",
@@ -2105,6 +2535,11 @@
       "group": "prepositions",
       "word": "μπροστά σε",
       "ipa": "broˈsta se",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "τόπος μπροστά",
       "examples": [
         "Στέκομαι μπροστά στην πόρτα.",
@@ -2130,6 +2565,11 @@
       "group": "prepositions",
       "word": "πίσω από",
       "ipa": "ˈpiso aˈpo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "τόπος πίσω",
       "examples": [
         "Ο κήπος είναι πίσω από το σπίτι.",
@@ -2155,6 +2595,11 @@
       "group": "prepositions",
       "word": "δίπλα σε",
       "ipa": "ˈðipla se",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "τόπος δίπλα",
       "examples": [
         "Το παγκάκι είναι δίπλα στο δέντρο.",
@@ -2180,6 +2625,11 @@
       "group": "prepositions",
       "word": "ανάμεσα σε",
       "ipa": "aˈnamesa se",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "τόπος ανάμεσα",
       "examples": [
         "Το βιβλίο είναι ανάμεσα στα CD.",
@@ -2205,6 +2655,11 @@
       "group": "prepositions",
       "word": "με",
       "ipa": "me",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "συνοδεία (αιτιατική)",
       "examples": [
         "Πηγαίνω σινεμά με τον φίλο μου.",
@@ -2230,6 +2685,11 @@
       "group": "prepositions",
       "word": "χωρίς",
       "ipa": "xoˈris",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "απουσία (αιτιατική)",
       "examples": [
         "Πίνω καφέ χωρίς ζάχαρη.",
@@ -2255,6 +2715,11 @@
       "group": "prepositions",
       "word": "σε",
       "ipa": "se",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "σε κάποιον / σε εταιρεία",
       "examples": [
         "Μένω στους γονείς μου.",
@@ -2280,6 +2745,11 @@
       "group": "prepositions",
       "word": "σε",
       "ipa": "se",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "κατεύθυνση",
       "examples": [
         "Πηγαίνω με τα πόδια.",
@@ -2305,6 +2775,11 @@
       "group": "prepositions",
       "word": "από",
       "ipa": "aˈpo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "προέλευση",
       "examples": [
         "Έρχομαι από τη δουλειά.",
@@ -2330,6 +2805,11 @@
       "group": "prepositions",
       "word": "σε / μετά",
       "ipa": "se / meˈta",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "σε (πόλεις/χώρες), μετά (χρόνος)",
       "examples": [
         "Ταξιδεύω στο Βερολίνο.",
@@ -2355,6 +2835,11 @@
       "group": "prepositions",
       "word": "από",
       "ipa": "aˈpo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "προέλευση",
       "examples": [
         "Είμαι από την Ισπανία.",
@@ -2380,6 +2865,11 @@
       "group": "prepositions",
       "word": "εδώ και",
       "ipa": "eˈðo ce",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "εδώ και + διάρκεια / από + στιγμή",
       "examples": [
         "Μαθαίνω γερμανικά εδώ και ένα χρόνο.",
@@ -2405,6 +2895,11 @@
       "group": "prepositions",
       "word": "για",
       "ipa": "ʝa",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "σκοπός / όφελος",
       "examples": [
         "Το δώρο είναι για σένα.",
@@ -2430,6 +2925,11 @@
       "group": "question_words",
       "word": "ποιος",
       "ipa": "ˈpços",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "πρόσωπα",
       "examples": [
         "Ποιος είναι αυτός;",
@@ -2455,6 +2955,11 @@
       "group": "question_words",
       "word": "τι",
       "ipa": "ti",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "πράγματα",
       "examples": [
         "Τι είναι αυτό;",
@@ -2480,6 +2985,11 @@
       "group": "question_words",
       "word": "πού",
       "ipa": "pu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "τόπος",
       "examples": [
         "Πού μένεις;",
@@ -2505,6 +3015,11 @@
       "group": "question_words",
       "word": "πότε",
       "ipa": "ˈpote",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "χρόνος",
       "examples": [
         "Πότε έρχεσαι;",
@@ -2530,6 +3045,11 @@
       "group": "question_words",
       "word": "πώς",
       "ipa": "pos",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "τρόπος",
       "examples": [
         "Πώς είσαι;",
@@ -2555,6 +3075,11 @@
       "group": "question_words",
       "word": "γιατί",
       "ipa": "ʝaˈti",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "αιτία",
       "examples": [
         "Γιατί μαθαίνεις γερμανικά;",
@@ -2580,6 +3105,11 @@
       "group": "question_words",
       "word": "από πού",
       "ipa": "aˈpo pu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "προέλευση",
       "examples": [
         "Από πού είσαι;",
@@ -2605,6 +3135,11 @@
       "group": "question_words",
       "word": "πού",
       "ipa": "pu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "προορισμός (με ρήμα κίνησης)",
       "examples": [
         "Πού πηγαίνεις;",
@@ -2630,6 +3165,11 @@
       "group": "question_words",
       "word": "πόσο",
       "ipa": "ˈposo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "ποσότητα (ενικός)",
       "examples": [
         "Πόσο κάνει;",
@@ -2655,6 +3195,11 @@
       "group": "question_words",
       "word": "πόσα",
       "ipa": "ˈposa",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "ποσότητα (πληθυντικός)",
       "examples": [
         "Πόσα παιδιά έχεις;",
@@ -2680,6 +3225,11 @@
       "group": "question_words",
       "word": "ποιος",
       "ipa": "ˈpços",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "επιλογή",
       "examples": [
         "Ποιο τρένο πάει στο Βερολίνο;",
@@ -2705,6 +3255,11 @@
       "group": "question_words",
       "word": "πόσο καιρό",
       "ipa": "ˈposo ceˈro",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "διάρκεια",
       "examples": [
         "Πόσο καιρό μαθαίνεις γερμανικά;",
@@ -2730,6 +3285,11 @@
       "group": "question_words",
       "word": "πόσο συχνά",
       "ipa": "ˈposo siˈxna",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "συχνότητα",
       "examples": [
         "Πόσο συχνά πηγαίνεις σινεμά;",
@@ -2755,6 +3315,11 @@
       "group": "question_words",
       "word": "πόσο χρονών",
       "ipa": "ˈposo xroˈnon",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "ηλικία",
       "examples": [
         "Πόσο χρονών είσαι;",
@@ -2780,6 +3345,11 @@
       "group": "possessives",
       "word": "μου",
       "ipa": "mu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "εγώ → μου (κλιτικό)",
       "examples": [
         "Αυτός είναι ο αδερφός μου.",
@@ -2805,6 +3375,11 @@
       "group": "possessives",
       "word": "σου",
       "ipa": "su",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "εσύ → σου",
       "examples": [
         "Είναι το βιβλίο σου;",
@@ -2830,6 +3405,11 @@
       "group": "possessives",
       "word": "του",
       "ipa": "tu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "αυτός → του",
       "examples": [
         "Αυτός είναι ο πατέρας του.",
@@ -2855,6 +3435,11 @@
       "group": "possessives",
       "word": "της",
       "ipa": "tis",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "αυτή → της",
       "examples": [
         "Αυτός είναι ο αδερφός της.",
@@ -2880,6 +3465,11 @@
       "group": "possessives",
       "word": "μας",
       "ipa": "mas",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "εμείς → μας",
       "examples": [
         "Αυτό είναι το σπίτι μας.",
@@ -2905,6 +3495,11 @@
       "group": "possessives",
       "word": "σας",
       "ipa": "sas",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "εσείς → σας",
       "examples": [
         "Είναι ο σκύλος σας;",
@@ -2930,6 +3525,11 @@
       "group": "possessives",
       "word": "τους",
       "ipa": "tus",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "αυτοί → τους",
       "examples": [
         "Αυτό είναι το σπίτι τους.",
@@ -2955,6 +3555,11 @@
       "group": "possessives",
       "word": "Σας",
       "ipa": "sas",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "Εσείς (επίσημο) → Σας",
       "examples": [
         "Είναι το παλτό Σας;",
@@ -2980,6 +3585,11 @@
       "group": "possessives",
       "word": "μου",
       "ipa": "mu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "εγώ → μου + θηλυκό ουσιαστικό",
       "examples": [
         "Η μητέρα μου είναι γιατρός.",
@@ -3005,6 +3615,11 @@
       "group": "possessives",
       "word": "σου",
       "ipa": "su",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "εσύ → σου + θηλυκό ουσιαστικό",
       "examples": [
         "Η τσάντα σου είναι όμορφη.",
@@ -3030,6 +3645,11 @@
       "group": "possessives",
       "word": "του",
       "ipa": "tu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "αυτός → του + θηλυκό ουσιαστικό",
       "examples": [
         "Η αδερφή του είναι συμπαθητική.",
@@ -3055,6 +3675,11 @@
       "group": "possessives",
       "word": "της",
       "ipa": "tis",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "αυτή → της + θηλυκό/πληθυντικό",
       "examples": [
         "Η κόρη της πηγαίνει στο σχολείο.",

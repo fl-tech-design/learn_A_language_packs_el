@@ -11,6 +11,11 @@
       "plural": "οι άντρες",
       "plural_type": "regular",
       "ipa": "ˈandras",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο άντρας είναι ψηλός.",
         "Ξέρω τον άντρα."
@@ -42,6 +47,11 @@
       "plural": "οι γυναίκες",
       "plural_type": "regular",
       "ipa": "ʝiˈneka",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η γυναίκα είναι δασκάλα.",
         "Η γυναίκα μένει εδώ."
@@ -73,6 +83,11 @@
       "plural": "τα παιδιά",
       "plural_type": "regular",
       "ipa": "peˈði",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το παιδί παίζει στον κήπο.",
         "Βλέπω ένα παιδί."
@@ -104,6 +119,11 @@
       "plural": "οι οικογένειες",
       "plural_type": "regular",
       "ipa": "ikoˈʝeɲa",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η οικογένειά μου είναι μεγάλη.",
         "Η οικογένεια μένει στο Βερολίνο."
@@ -135,6 +155,11 @@
       "plural": "οι φίλοι",
       "plural_type": "regular",
       "ipa": "ˈfilos",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Αυτός είναι ο φίλος μου.",
         "Ο φίλος μου κατάγεται από την Ισπανία."
@@ -166,6 +191,11 @@
       "plural": "οι φίλες",
       "plural_type": "regular",
       "ipa": "ˈfili",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η φίλη μου λέγεται Άννα.",
         "Συναντώ τη φίλη μου."
@@ -197,6 +227,11 @@
       "plural": "οι πατέρες",
       "plural_type": "regular",
       "ipa": "paˈteras",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο πατέρας μου δουλεύει πολύ.",
         "Ο πατέρας μαγειρεύει σήμερα."
@@ -228,6 +263,11 @@
       "plural": "οι μητέρες",
       "plural_type": "regular",
       "ipa": "miˈtera",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η μητέρα μου είναι γιατρός.",
         "Η μητέρα διαβάζει ένα βιβλίο."
@@ -259,6 +299,11 @@
       "plural": "οι αδελφοί",
       "plural_type": "regular",
       "ipa": "aðelˈfos",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο αδελφός μου είναι δέκα χρονών.",
         "Έχω έναν αδελφό."
@@ -290,6 +335,11 @@
       "plural": "οι αδελφές",
       "plural_type": "regular",
       "ipa": "aðelˈfi",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η αδελφή μου μένει στο Αμβούργο.",
         "Αγαπώ την αδελφή μου."
@@ -321,6 +371,11 @@
       "plural": "οι γιοι",
       "plural_type": "regular",
       "ipa": "ʝos",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ο γιος παίζει ποδόσφαιρο.",
         "Αυτός είναι ο γιος μου."
@@ -352,6 +407,11 @@
       "plural": "οι κόρες",
       "plural_type": "regular",
       "ipa": "ˈkori",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Η κόρη μου πηγαίνει στο σχολείο.",
         "Αυτή έχει μια κόρη."
@@ -383,6 +443,11 @@
       "plural": "τα αγόρια",
       "plural_type": "regular",
       "ipa": "aˈɣori",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το αγόρι είναι πολύ συμπαθητικό.",
         "Στο αγόρι αρέσει να παίζει."
@@ -414,6 +479,11 @@
       "plural": "τα κορίτσια",
       "plural_type": "regular",
       "ipa": "koˈritsi",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το κορίτσι τραγουδάει όμορφα.",
         "Ξέρω το κορίτσι."
@@ -445,6 +515,11 @@
       "plural": "οι γείτονες",
       "plural_type": "regular",
       "ipa": "ˈʝitonas",
+      "tags": {
+        "topic": "people",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ο γείτονάς μου είναι φιλικός.",
         "Ο γείτονας με βοηθάει."
@@ -476,6 +551,11 @@
       "plural": "τα διαμερίσματα",
       "plural_type": "regular",
       "ipa": "ðiaˈmerizma",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το διαμέρισμα είναι μικρό.",
         "Ψάχνω ένα διαμέρισμα."
@@ -511,6 +591,11 @@
       "plural": "τα σπίτια",
       "plural_type": "regular",
       "ipa": "ˈspiti",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το σπίτι είναι παλιό.",
         "Έχουμε ένα σπίτι."
@@ -542,6 +627,11 @@
       "plural": "τα δωμάτια",
       "plural_type": "regular",
       "ipa": "ðoˈmatio",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το δωμάτιό μου είναι μεγάλο.",
         "Το δωμάτιο έχει ένα παράθυρο."
@@ -577,6 +667,11 @@
       "plural": "οι κουζίνες",
       "plural_type": "regular",
       "ipa": "kuˈzina",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η κουζίνα είναι μοντέρνα.",
         "Μαγειρεύω στην κουζίνα."
@@ -608,6 +703,11 @@
       "plural": "τα μπάνια",
       "plural_type": "regular",
       "ipa": "ˈbaɲo",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το μπάνιο είναι καθαρό.",
         "Καθαρίζω το μπάνιο."
@@ -639,6 +739,11 @@
       "plural": "οι κρεβατοκάμαρες",
       "plural_type": "regular",
       "ipa": "krevatoˈkamara",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Η κρεβατοκάμαρα είναι πάνω.",
         "Κοιμάμαι στην κρεβατοκάμαρα."
@@ -670,6 +775,11 @@
       "plural": "τα σαλόνια",
       "plural_type": "regular",
       "ipa": "saˈloni",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Στο σαλόνι υπάρχει ένας καναπές.",
         "Καθόμαστε στο σαλόνι."
@@ -701,6 +811,11 @@
       "plural": "τα τραπέζια",
       "plural_type": "regular",
       "ipa": "traˈpezi",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το τραπέζι είναι μεγάλο.",
         "Το βιβλίο είναι πάνω στο τραπέζι."
@@ -732,6 +847,11 @@
       "plural": "οι καρέκλες",
       "plural_type": "regular",
       "ipa": "kaˈrekla",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η καρέκλα είναι άνετη.",
         "Κάθομαι στην καρέκλα."
@@ -763,6 +883,11 @@
       "plural": "τα κρεβάτια",
       "plural_type": "regular",
       "ipa": "kreˈvati",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το κρεβάτι είναι μαλακό.",
         "Πηγαίνω στο κρεβάτι."
@@ -794,6 +919,11 @@
       "plural": "οι ντουλάπες",
       "plural_type": "regular",
       "ipa": "duˈlapa",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Η ντουλάπα είναι καινούργια.",
         "Τα ρούχα είναι στην ντουλάπα."
@@ -825,6 +955,11 @@
       "plural": "οι καναπέδες",
       "plural_type": "regular",
       "ipa": "kanaˈpes",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ο καναπές είναι γκρι.",
         "Καθόμαστε στον καναπέ."
@@ -856,6 +991,11 @@
       "plural": "οι λάμπες",
       "plural_type": "regular",
       "ipa": "ˈlamba",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Η λάμπα είναι χαλασμένη.",
         "Η λάμπα είναι πάνω στο τραπέζι."
@@ -887,6 +1027,11 @@
       "plural": "οι πόρτες",
       "plural_type": "regular",
       "ipa": "ˈporta",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η πόρτα είναι ανοιχτή.",
         "Παρακαλώ, κλείσε την πόρτα."
@@ -918,6 +1063,11 @@
       "plural": "τα παράθυρα",
       "plural_type": "regular",
       "ipa": "paˈraθiro",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το παράθυρο είναι μεγάλο.",
         "Παρακαλώ, άνοιξε το παράθυρο."
@@ -949,6 +1099,11 @@
       "plural": "τα μπαλκόνια",
       "plural_type": "regular",
       "ipa": "balˈkoni",
+      "tags": {
+        "topic": "home",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Έχουμε ένα μπαλκόνι.",
         "Μου αρέσει να κάθομαι στο μπαλκόνι."
@@ -980,6 +1135,11 @@
       "plural": "οι κήποι",
       "plural_type": "regular",
       "ipa": "ˈcipos",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ο κήπος είναι όμορφος.",
         "Τα παιδιά παίζουν στον κήπο."
@@ -1011,6 +1171,11 @@
       "plural": "τα ενοίκια",
       "plural_type": "regular",
       "ipa": "eˈnico",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Το ενοίκιο είναι ακριβό.",
         "Πληρώνω το ενοίκιο στο τέλος του μήνα."
@@ -1042,6 +1207,11 @@
       "plural": "τα ψωμιά",
       "plural_type": "regular",
       "ipa": "psoˈmi",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το ψωμί είναι φρέσκο.",
         "Αγοράζω ψωμί από τον φούρνο."
@@ -1073,6 +1243,11 @@
       "plural": "τα τυριά",
       "plural_type": "regular",
       "ipa": "tiˈri",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το τυρί είναι νόστιμο.",
         "Τρώω ψωμί με τυρί."
@@ -1104,6 +1279,11 @@
       "plural": "τα μήλα",
       "plural_type": "regular",
       "ipa": "ˈmilo",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το μήλο είναι κόκκινο.",
         "Τρώω ένα μήλο κάθε μέρα."
@@ -1135,6 +1315,11 @@
       "plural": "οι μπανάνες",
       "plural_type": "regular",
       "ipa": "baˈnana",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η μπανάνα είναι κίτρινη.",
         "Αγοράζω τρεις μπανάνες."
@@ -1166,6 +1351,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "neˈro",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Το νερό είναι κρύο.",
@@ -1194,6 +1384,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "kaˈfes",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Ο καφές είναι ζεστός.",
@@ -1226,6 +1421,11 @@
       "plural": "τα τσάγια",
       "plural_type": "irregular",
       "ipa": "ˈtsai",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το τσάι είναι νόστιμο.",
         "Μου αρέσει να πίνω τσάι."
@@ -1257,6 +1457,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈɣala",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually no plural",
       "examples": [
         "Το γάλα είναι φρέσκο.",
@@ -1285,6 +1490,11 @@
       "plural": "τα αυγά",
       "plural_type": "regular",
       "ipa": "avˈɣo",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το αυγό είναι βραστό.",
         "Τρώω δύο αυγά για πρωινό."
@@ -1316,6 +1526,11 @@
       "plural": "τα ψάρια",
       "plural_type": "regular",
       "ipa": "ˈpsari",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το ψάρι είναι νόστιμο.",
         "Μου αρέσει να τρώω ψάρι."
@@ -1347,6 +1562,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈkreas",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Το κρέας είναι ακριβό.",
@@ -1375,6 +1595,11 @@
       "plural": "οι σαλάτες",
       "plural_type": "regular",
       "ipa": "saˈlata",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Η σαλάτα είναι φρέσκια.",
         "Παίρνω τη σαλάτα."
@@ -1406,6 +1631,11 @@
       "plural": "οι σούπες",
       "plural_type": "regular",
       "ipa": "ˈsupa",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Η σούπα είναι ζεστή.",
         "Η σούπα είναι νόστιμη."
@@ -1437,6 +1667,11 @@
       "plural": "τα γλυκά",
       "plural_type": "regular",
       "ipa": "ɣliˈko",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το γλυκό είναι γλυκό.",
         "Φτιάχνω ένα γλυκό."
@@ -1468,6 +1703,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "paɣoˈto",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Το παγωτό είναι κρύο.",
@@ -1496,6 +1736,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈfruta",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually plural",
       "examples": [
         "Τα φρούτα είναι φρέσκα.",
@@ -1524,6 +1769,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "laxaniˈka",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually plural",
       "examples": [
         "Τα λαχανικά είναι υγιεινά.",
@@ -1552,6 +1802,11 @@
       "plural": "οι χυμοί",
       "plural_type": "regular",
       "ipa": "çiˈmos",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ο χυμός είναι γλυκός.",
         "Πίνω έναν χυμό."
@@ -1583,6 +1838,11 @@
       "plural": "οι δουλειές",
       "plural_type": "regular",
       "ipa": "ðuˈʎa",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η δουλειά μου αρέσει.",
         "Πηγαίνω στη δουλειά."
@@ -1618,6 +1878,11 @@
       "plural": "τα επαγγέλματα",
       "plural_type": "regular",
       "ipa": "eˈpaŋɡelma",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ποιο είναι το επάγγελμά σου;",
         "Το επάγγελμά μου είναι δάσκαλος."
@@ -1649,6 +1914,11 @@
       "plural": "τα γραφεία",
       "plural_type": "regular",
       "ipa": "ɣraˈfio",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Το γραφείο είναι στον τρίτο όροφο.",
         "Δουλεύω στο γραφείο."
@@ -1680,6 +1950,11 @@
       "plural": "τα ραντεβού",
       "plural_type": "irregular",
       "ipa": "randeˈvu",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Έχω ένα ραντεβού στις 10.",
         "Το ραντεβού είναι σημαντικό."
@@ -1715,6 +1990,11 @@
       "plural": "τα διαλείμματα",
       "plural_type": "regular",
       "ipa": "ðiˈalima",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Κάνουμε ένα διάλειμμα.",
         "Το διάλειμμα είναι στις 12."
@@ -1750,6 +2030,11 @@
       "plural": "οι υπολογιστές",
       "plural_type": "regular",
       "ipa": "ipoloʝiˈstis",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο υπολογιστής είναι καινούργιος.",
         "Δουλεύω στον υπολογιστή."
@@ -1781,6 +2066,11 @@
       "plural": "τα τηλέφωνα",
       "plural_type": "regular",
       "ipa": "tiˈlefono",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το τηλέφωνο χτυπάει.",
         "Το τηλέφωνό μου είναι χαλασμένο."
@@ -1812,6 +2102,11 @@
       "plural": "τα email",
       "plural_type": "irregular",
       "ipa": "ˈimeil",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Γράφω ένα email.",
         "Έλαβα ένα email."
@@ -1847,6 +2142,11 @@
       "plural": "οι μέρες",
       "plural_type": "regular",
       "ipa": "ˈmera",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η μέρα είναι όμορφη.",
         "Έχω μια καλή μέρα."
@@ -1878,6 +2178,11 @@
       "plural": "οι εβδομάδες",
       "plural_type": "regular",
       "ipa": "evðoˈmaða",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η εβδομάδα είναι μεγάλη.",
         "Δουλεύω πέντε μέρες την εβδομάδα."
@@ -1909,6 +2214,11 @@
       "plural": "οι μήνες",
       "plural_type": "regular",
       "ipa": "ˈminas",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο μήνας τελειώνει σχεδόν.",
         "Πληρώνω το ενοίκιο κάθε μήνα."
@@ -1940,6 +2250,11 @@
       "plural": "τα έτη",
       "plural_type": "irregular",
       "ipa": "ˈetos",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το έτος έχει δώδεκα μήνες.",
         "Μαθαίνω γερμανικά εδώ και ένα χρόνο."
@@ -1971,6 +2286,11 @@
       "plural": "τα ρολόγια",
       "plural_type": "irregular",
       "ipa": "roˈloi",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το ρολόι είναι χαλασμένο.",
         "Τι ώρα είναι;"
@@ -2002,6 +2322,11 @@
       "plural": "τα πρωινά",
       "plural_type": "irregular",
       "ipa": "proˈi",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το πρωί είναι ήσυχο.",
         "Το πρωί πίνω καφέ."
@@ -2033,6 +2358,11 @@
       "plural": "τα βράδια",
       "plural_type": "regular",
       "ipa": "ˈvraði",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το βράδυ είναι όμορφο.",
         "Το βράδυ βλέπω τηλεόραση."
@@ -2064,6 +2394,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "aθlitiˈzmos",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Ο αθλητισμός είναι υγιεινός.",
@@ -2096,6 +2431,11 @@
       "plural": "οι κινηματογράφοι",
       "plural_type": "regular",
       "ipa": "cinimatoˈɣrafos",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο κινηματογράφος είναι καινούργιος.",
         "Πηγαίνουμε στον κινηματογράφο."
@@ -2131,6 +2471,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "musiˈci",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Η μουσική είναι δυνατή.",
@@ -2163,6 +2508,11 @@
       "plural": "τα πάρκα",
       "plural_type": "regular",
       "ipa": "ˈparko",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το πάρκο είναι μεγάλο.",
         "Πηγαίνουμε στο πάρκο."
@@ -2194,6 +2544,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ceˈros",
+      "tags": {
+        "topic": "weather",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Ο καιρός είναι καλός.",
@@ -2222,6 +2577,11 @@
       "plural": "τα βιβλία",
       "plural_type": "regular",
       "ipa": "viˈvlio",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το βιβλίο είναι ενδιαφέρον.",
         "Διαβάζω ένα βιβλίο."
@@ -2253,6 +2613,11 @@
       "plural": "οι ταινίες",
       "plural_type": "regular",
       "ipa": "teˈnia",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η ταινία είναι καλή.",
         "Βλέπω μια ταινία."
@@ -2284,6 +2649,11 @@
       "plural": "τα παιχνίδια",
       "plural_type": "regular",
       "ipa": "peˈxniði",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το παιχνίδι είναι διασκεδαστικό.",
         "Παίζουμε ένα παιχνίδι."
@@ -2315,6 +2685,11 @@
       "plural": "οι μπάλες",
       "plural_type": "regular",
       "ipa": "ˈbala",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η μπάλα είναι στρογγυλή.",
         "Τα παιδιά παίζουν με την μπάλα."
@@ -2346,6 +2721,11 @@
       "plural": "τα ποδήλατα",
       "plural_type": "regular",
       "ipa": "poˈðilato",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το ποδήλατο είναι καινούργιο.",
         "Πηγαίνω με το ποδήλατο."
@@ -2377,6 +2757,11 @@
       "plural": "οι λίμνες",
       "plural_type": "regular",
       "ipa": "ˈlimni",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Η λίμνη είναι βαθιά.",
         "Κολυμπάμε στη λίμνη."
@@ -2408,6 +2793,11 @@
       "plural": "τα βουνά",
       "plural_type": "regular",
       "ipa": "vuˈno",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Το βουνό είναι ψηλό.",
         "Περπατάμε στα βουνά."
@@ -2439,6 +2829,11 @@
       "plural": "οι πόλεις",
       "plural_type": "regular",
       "ipa": "ˈpoli",
+      "tags": {
+        "topic": "nature",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η πόλη είναι μεγάλη.",
         "Μένω σε μια μικρή πόλη."
@@ -2470,6 +2865,11 @@
       "plural": "οι χώρες",
       "plural_type": "regular",
       "ipa": "ˈxora",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Η χώρα είναι όμορφη.",
         "Κατάγομαι από μια ζεστή χώρα."
@@ -2501,6 +2901,11 @@
       "plural": "οι δρόμοι",
       "plural_type": "regular",
       "ipa": "ˈðromos",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ο δρόμος είναι μακρύς.",
         "Μένω σε αυτόν τον δρόμο."

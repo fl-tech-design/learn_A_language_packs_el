@@ -1,6 +1,11 @@
 {
   "infinitive": "μπορώ",
   "ipa": "boˈro",
+  "tags": {
+    "topic": "grammar",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [

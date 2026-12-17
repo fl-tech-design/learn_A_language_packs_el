@@ -1,6 +1,11 @@
 {
   "infinitive": "πουλώ",
   "ipa": "puˈlo",
+  "tags": {
+    "topic": "work",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "πουλώ ένα αυτοκίνητο",

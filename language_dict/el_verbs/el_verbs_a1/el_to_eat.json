@@ -1,6 +1,11 @@
 {
   "infinitive": "τρώω",
   "ipa": "ˈtroo",
+  "tags": {
+    "topic": "food",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

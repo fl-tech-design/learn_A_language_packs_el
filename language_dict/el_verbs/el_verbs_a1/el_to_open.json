@@ -1,6 +1,11 @@
 {
   "infinitive": "ανοίγω",
   "ipa": "aˈniɣo",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "ανοίγω την πόρτα",
