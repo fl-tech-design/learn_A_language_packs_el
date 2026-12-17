@@ -7,7 +7,9 @@
       "id": "people_01",
       "group": "people",
       "word": "ο άντρας",
+      "gender": "m",
       "plural": "οι άντρες",
+      "plural_type": "regular",
       "ipa": "ˈandras",
       "examples": [
         "Ο άντρας είναι ψηλός.",
@@ -36,7 +38,9 @@
       "id": "people_02",
       "group": "people",
       "word": "η γυναίκα",
+      "gender": "f",
       "plural": "οι γυναίκες",
+      "plural_type": "regular",
       "ipa": "ʝiˈneka",
       "examples": [
         "Η γυναίκα είναι δασκάλα.",
@@ -65,7 +69,9 @@
       "id": "people_03",
       "group": "people",
       "word": "το παιδί",
+      "gender": "n",
       "plural": "τα παιδιά",
+      "plural_type": "regular",
       "ipa": "peˈði",
       "examples": [
         "Το παιδί παίζει στον κήπο.",
@@ -94,7 +100,9 @@
       "id": "people_04",
       "group": "people",
       "word": "η οικογένεια",
+      "gender": "f",
       "plural": "οι οικογένειες",
+      "plural_type": "regular",
       "ipa": "ikoˈʝeɲa",
       "examples": [
         "Η οικογένειά μου είναι μεγάλη.",
@@ -123,7 +131,9 @@
       "id": "people_05",
       "group": "people",
       "word": "ο φίλος",
+      "gender": "m",
       "plural": "οι φίλοι",
+      "plural_type": "regular",
       "ipa": "ˈfilos",
       "examples": [
         "Αυτός είναι ο φίλος μου.",
@@ -152,7 +162,9 @@
       "id": "people_06",
       "group": "people",
       "word": "η φίλη",
+      "gender": "f",
       "plural": "οι φίλες",
+      "plural_type": "regular",
       "ipa": "ˈfili",
       "examples": [
         "Η φίλη μου λέγεται Άννα.",
@@ -181,7 +193,9 @@
       "id": "people_07",
       "group": "people",
       "word": "ο πατέρας",
+      "gender": "m",
       "plural": "οι πατέρες",
+      "plural_type": "regular",
       "ipa": "paˈteras",
       "examples": [
         "Ο πατέρας μου δουλεύει πολύ.",
@@ -210,7 +224,9 @@
       "id": "people_08",
       "group": "people",
       "word": "η μητέρα",
+      "gender": "f",
       "plural": "οι μητέρες",
+      "plural_type": "regular",
       "ipa": "miˈtera",
       "examples": [
         "Η μητέρα μου είναι γιατρός.",
@@ -239,7 +255,9 @@
       "id": "people_09",
       "group": "people",
       "word": "ο αδελφός",
+      "gender": "m",
       "plural": "οι αδελφοί",
+      "plural_type": "regular",
       "ipa": "aðelˈfos",
       "examples": [
         "Ο αδελφός μου είναι δέκα χρονών.",
@@ -268,7 +286,9 @@
       "id": "people_10",
       "group": "people",
       "word": "η αδελφή",
+      "gender": "f",
       "plural": "οι αδελφές",
+      "plural_type": "regular",
       "ipa": "aðelˈfi",
       "examples": [
         "Η αδελφή μου μένει στο Αμβούργο.",
@@ -297,7 +317,9 @@
       "id": "people_11",
       "group": "people",
       "word": "ο γιος",
+      "gender": "m",
       "plural": "οι γιοι",
+      "plural_type": "regular",
       "ipa": "ʝos",
       "examples": [
         "Ο γιος παίζει ποδόσφαιρο.",
@@ -326,7 +348,9 @@
       "id": "people_12",
       "group": "people",
       "word": "η κόρη",
+      "gender": "f",
       "plural": "οι κόρες",
+      "plural_type": "regular",
       "ipa": "ˈkori",
       "examples": [
         "Η κόρη μου πηγαίνει στο σχολείο.",
@@ -355,7 +379,9 @@
       "id": "people_13",
       "group": "people",
       "word": "το αγόρι",
+      "gender": "n",
       "plural": "τα αγόρια",
+      "plural_type": "regular",
       "ipa": "aˈɣori",
       "examples": [
         "Το αγόρι είναι πολύ συμπαθητικό.",
@@ -384,7 +410,9 @@
       "id": "people_14",
       "group": "people",
       "word": "το κορίτσι",
+      "gender": "n",
       "plural": "τα κορίτσια",
+      "plural_type": "regular",
       "ipa": "koˈritsi",
       "examples": [
         "Το κορίτσι τραγουδάει όμορφα.",
@@ -413,7 +441,9 @@
       "id": "people_15",
       "group": "people",
       "word": "ο γείτονας",
+      "gender": "m",
       "plural": "οι γείτονες",
+      "plural_type": "regular",
       "ipa": "ˈʝitonas",
       "examples": [
         "Ο γείτονάς μου είναι φιλικός.",
@@ -442,7 +472,9 @@
       "id": "home_01",
       "group": "home",
       "word": "το διαμέρισμα",
+      "gender": "n",
       "plural": "τα διαμερίσματα",
+      "plural_type": "regular",
       "ipa": "ðiaˈmerizma",
       "examples": [
         "Το διαμέρισμα είναι μικρό.",
@@ -471,7 +503,9 @@
       "id": "home_02",
       "group": "home",
       "word": "το σπίτι",
+      "gender": "n",
       "plural": "τα σπίτια",
+      "plural_type": "regular",
       "ipa": "ˈspiti",
       "examples": [
         "Το σπίτι είναι παλιό.",
@@ -500,7 +534,9 @@
       "id": "home_03",
       "group": "home",
       "word": "το δωμάτιο",
+      "gender": "n",
       "plural": "τα δωμάτια",
+      "plural_type": "regular",
       "ipa": "ðoˈmatio",
       "examples": [
         "Το δωμάτιό μου είναι μεγάλο.",
@@ -529,7 +565,9 @@
       "id": "home_04",
       "group": "home",
       "word": "η κουζίνα",
+      "gender": "f",
       "plural": "οι κουζίνες",
+      "plural_type": "regular",
       "ipa": "kuˈzina",
       "examples": [
         "Η κουζίνα είναι μοντέρνα.",
@@ -558,7 +596,9 @@
       "id": "home_05",
       "group": "home",
       "word": "το μπάνιο",
+      "gender": "n",
       "plural": "τα μπάνια",
+      "plural_type": "regular",
       "ipa": "ˈbaɲo",
       "examples": [
         "Το μπάνιο είναι καθαρό.",
@@ -587,7 +627,9 @@
       "id": "home_06",
       "group": "home",
       "word": "η κρεβατοκάμαρα",
+      "gender": "f",
       "plural": "οι κρεβατοκάμαρες",
+      "plural_type": "regular",
       "ipa": "krevatoˈkamara",
       "examples": [
         "Η κρεβατοκάμαρα είναι πάνω.",
@@ -616,7 +658,9 @@
       "id": "home_07",
       "group": "home",
       "word": "το σαλόνι",
+      "gender": "n",
       "plural": "τα σαλόνια",
+      "plural_type": "regular",
       "ipa": "saˈloni",
       "examples": [
         "Στο σαλόνι υπάρχει ένας καναπές.",
@@ -645,7 +689,9 @@
       "id": "home_08",
       "group": "home",
       "word": "το τραπέζι",
+      "gender": "n",
       "plural": "τα τραπέζια",
+      "plural_type": "regular",
       "ipa": "traˈpezi",
       "examples": [
         "Το τραπέζι είναι μεγάλο.",
@@ -674,7 +720,9 @@
       "id": "home_09",
       "group": "home",
       "word": "η καρέκλα",
+      "gender": "f",
       "plural": "οι καρέκλες",
+      "plural_type": "regular",
       "ipa": "kaˈrekla",
       "examples": [
         "Η καρέκλα είναι άνετη.",
@@ -703,7 +751,9 @@
       "id": "home_10",
       "group": "home",
       "word": "το κρεβάτι",
+      "gender": "n",
       "plural": "τα κρεβάτια",
+      "plural_type": "regular",
       "ipa": "kreˈvati",
       "examples": [
         "Το κρεβάτι είναι μαλακό.",
@@ -732,7 +782,9 @@
       "id": "home_11",
       "group": "home",
       "word": "η ντουλάπα",
+      "gender": "f",
       "plural": "οι ντουλάπες",
+      "plural_type": "regular",
       "ipa": "duˈlapa",
       "examples": [
         "Η ντουλάπα είναι καινούργια.",
@@ -761,7 +813,9 @@
       "id": "home_12",
       "group": "home",
       "word": "ο καναπές",
+      "gender": "m",
       "plural": "οι καναπέδες",
+      "plural_type": "regular",
       "ipa": "kanaˈpes",
       "examples": [
         "Ο καναπές είναι γκρι.",
@@ -790,7 +844,9 @@
       "id": "home_13",
       "group": "home",
       "word": "η λάμπα",
+      "gender": "f",
       "plural": "οι λάμπες",
+      "plural_type": "regular",
       "ipa": "ˈlamba",
       "examples": [
         "Η λάμπα είναι χαλασμένη.",
@@ -819,7 +875,9 @@
       "id": "home_14",
       "group": "home",
       "word": "η πόρτα",
+      "gender": "f",
       "plural": "οι πόρτες",
+      "plural_type": "regular",
       "ipa": "ˈporta",
       "examples": [
         "Η πόρτα είναι ανοιχτή.",
@@ -848,7 +906,9 @@
       "id": "home_15",
       "group": "home",
       "word": "το παράθυρο",
+      "gender": "n",
       "plural": "τα παράθυρα",
+      "plural_type": "regular",
       "ipa": "paˈraθiro",
       "examples": [
         "Το παράθυρο είναι μεγάλο.",
@@ -877,7 +937,9 @@
       "id": "home_16",
       "group": "home",
       "word": "το μπαλκόνι",
+      "gender": "n",
       "plural": "τα μπαλκόνια",
+      "plural_type": "regular",
       "ipa": "balˈkoni",
       "examples": [
         "Έχουμε ένα μπαλκόνι.",
@@ -906,7 +968,9 @@
       "id": "home_17",
       "group": "home",
       "word": "ο κήπος",
+      "gender": "m",
       "plural": "οι κήποι",
+      "plural_type": "regular",
       "ipa": "ˈcipos",
       "examples": [
         "Ο κήπος είναι όμορφος.",
@@ -935,7 +999,9 @@
       "id": "home_18",
       "group": "home",
       "word": "το ενοίκιο",
+      "gender": "n",
       "plural": "τα ενοίκια",
+      "plural_type": "regular",
       "ipa": "eˈnico",
       "examples": [
         "Το ενοίκιο είναι ακριβό.",
@@ -964,7 +1030,9 @@
       "id": "food_01",
       "group": "food",
       "word": "το ψωμί",
+      "gender": "n",
       "plural": "τα ψωμιά",
+      "plural_type": "regular",
       "ipa": "psoˈmi",
       "examples": [
         "Το ψωμί είναι φρέσκο.",
@@ -993,7 +1061,9 @@
       "id": "food_02",
       "group": "food",
       "word": "το τυρί",
+      "gender": "n",
       "plural": "τα τυριά",
+      "plural_type": "regular",
       "ipa": "tiˈri",
       "examples": [
         "Το τυρί είναι νόστιμο.",
@@ -1022,7 +1092,9 @@
       "id": "food_03",
       "group": "food",
       "word": "το μήλο",
+      "gender": "n",
       "plural": "τα μήλα",
+      "plural_type": "regular",
       "ipa": "ˈmilo",
       "examples": [
         "Το μήλο είναι κόκκινο.",
@@ -1051,7 +1123,9 @@
       "id": "food_04",
       "group": "food",
       "word": "η μπανάνα",
+      "gender": "f",
       "plural": "οι μπανάνες",
+      "plural_type": "regular",
       "ipa": "baˈnana",
       "examples": [
         "Η μπανάνα είναι κίτρινη.",
@@ -1080,7 +1154,9 @@
       "id": "food_05",
       "group": "food",
       "word": "το νερό",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "neˈro",
       "note": "usually singular",
       "examples": [
@@ -1106,7 +1182,9 @@
       "id": "food_06",
       "group": "food",
       "word": "ο καφές",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "kaˈfes",
       "note": "usually singular",
       "examples": [
@@ -1132,7 +1210,9 @@
       "id": "food_07",
       "group": "food",
       "word": "το τσάι",
+      "gender": "n",
       "plural": "τα τσάγια",
+      "plural_type": "irregular",
       "ipa": "ˈtsai",
       "examples": [
         "Το τσάι είναι νόστιμο.",
@@ -1161,7 +1241,9 @@
       "id": "food_08",
       "group": "food",
       "word": "το γάλα",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈɣala",
       "note": "usually no plural",
       "examples": [
@@ -1187,7 +1269,9 @@
       "id": "food_09",
       "group": "food",
       "word": "το αυγό",
+      "gender": "n",
       "plural": "τα αυγά",
+      "plural_type": "regular",
       "ipa": "avˈɣo",
       "examples": [
         "Το αυγό είναι βραστό.",
@@ -1216,7 +1300,9 @@
       "id": "food_10",
       "group": "food",
       "word": "το ψάρι",
+      "gender": "n",
       "plural": "τα ψάρια",
+      "plural_type": "regular",
       "ipa": "ˈpsari",
       "examples": [
         "Το ψάρι είναι νόστιμο.",
@@ -1245,7 +1331,9 @@
       "id": "food_11",
       "group": "food",
       "word": "το κρέας",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈkreas",
       "note": "usually singular",
       "examples": [
@@ -1271,7 +1359,9 @@
       "id": "food_12",
       "group": "food",
       "word": "η σαλάτα",
+      "gender": "f",
       "plural": "οι σαλάτες",
+      "plural_type": "regular",
       "ipa": "saˈlata",
       "examples": [
         "Η σαλάτα είναι φρέσκια.",
@@ -1300,7 +1390,9 @@
       "id": "food_13",
       "group": "food",
       "word": "η σούπα",
+      "gender": "f",
       "plural": "οι σούπες",
+      "plural_type": "regular",
       "ipa": "ˈsupa",
       "examples": [
         "Η σούπα είναι ζεστή.",
@@ -1329,7 +1421,9 @@
       "id": "food_14",
       "group": "food",
       "word": "το γλυκό",
+      "gender": "n",
       "plural": "τα γλυκά",
+      "plural_type": "regular",
       "ipa": "ɣliˈko",
       "examples": [
         "Το γλυκό είναι γλυκό.",
@@ -1358,7 +1452,9 @@
       "id": "food_15",
       "group": "food",
       "word": "το παγωτό",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "paɣoˈto",
       "note": "usually singular",
       "examples": [
@@ -1384,7 +1480,9 @@
       "id": "food_16",
       "group": "food",
       "word": "τα φρούτα",
+      "gender": "pl",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈfruta",
       "note": "usually plural",
       "examples": [
@@ -1410,7 +1508,9 @@
       "id": "food_17",
       "group": "food",
       "word": "τα λαχανικά",
+      "gender": "pl",
       "plural": null,
+      "plural_type": "none",
       "ipa": "laxaniˈka",
       "note": "usually plural",
       "examples": [
@@ -1436,7 +1536,9 @@
       "id": "food_18",
       "group": "food",
       "word": "ο χυμός",
+      "gender": "m",
       "plural": "οι χυμοί",
+      "plural_type": "regular",
       "ipa": "çiˈmos",
       "examples": [
         "Ο χυμός είναι γλυκός.",
@@ -1465,7 +1567,9 @@
       "id": "work_01",
       "group": "work",
       "word": "η δουλειά",
+      "gender": "f",
       "plural": "οι δουλειές",
+      "plural_type": "regular",
       "ipa": "ðuˈʎa",
       "examples": [
         "Η δουλειά μου αρέσει.",
@@ -1494,7 +1598,9 @@
       "id": "work_02",
       "group": "work",
       "word": "το επάγγελμα",
+      "gender": "n",
       "plural": "τα επαγγέλματα",
+      "plural_type": "regular",
       "ipa": "eˈpaŋɡelma",
       "examples": [
         "Ποιο είναι το επάγγελμά σου;",
@@ -1523,7 +1629,9 @@
       "id": "work_03",
       "group": "work",
       "word": "το γραφείο",
+      "gender": "n",
       "plural": "τα γραφεία",
+      "plural_type": "regular",
       "ipa": "ɣraˈfio",
       "examples": [
         "Το γραφείο είναι στον τρίτο όροφο.",
@@ -1552,7 +1660,9 @@
       "id": "work_04",
       "group": "work",
       "word": "το ραντεβού",
+      "gender": "n",
       "plural": "τα ραντεβού",
+      "plural_type": "irregular",
       "ipa": "randeˈvu",
       "examples": [
         "Έχω ένα ραντεβού στις 10.",
@@ -1581,7 +1691,9 @@
       "id": "work_05",
       "group": "work",
       "word": "το διάλειμμα",
+      "gender": "n",
       "plural": "τα διαλείμματα",
+      "plural_type": "regular",
       "ipa": "ðiˈalima",
       "examples": [
         "Κάνουμε ένα διάλειμμα.",
@@ -1610,7 +1722,9 @@
       "id": "work_06",
       "group": "work",
       "word": "ο υπολογιστής",
+      "gender": "m",
       "plural": "οι υπολογιστές",
+      "plural_type": "regular",
       "ipa": "ipoloʝiˈstis",
       "examples": [
         "Ο υπολογιστής είναι καινούργιος.",
@@ -1639,7 +1753,9 @@
       "id": "work_07",
       "group": "work",
       "word": "το τηλέφωνο",
+      "gender": "n",
       "plural": "τα τηλέφωνα",
+      "plural_type": "regular",
       "ipa": "tiˈlefono",
       "examples": [
         "Το τηλέφωνο χτυπάει.",
@@ -1668,7 +1784,9 @@
       "id": "work_08",
       "group": "work",
       "word": "το email",
+      "gender": "n",
       "plural": "τα email",
+      "plural_type": "irregular",
       "ipa": "ˈimeil",
       "examples": [
         "Γράφω ένα email.",
@@ -1697,7 +1815,9 @@
       "id": "work_09",
       "group": "work",
       "word": "η μέρα",
+      "gender": "f",
       "plural": "οι μέρες",
+      "plural_type": "regular",
       "ipa": "ˈmera",
       "examples": [
         "Η μέρα είναι όμορφη.",
@@ -1726,7 +1846,9 @@
       "id": "work_10",
       "group": "work",
       "word": "η εβδομάδα",
+      "gender": "f",
       "plural": "οι εβδομάδες",
+      "plural_type": "regular",
       "ipa": "evðoˈmaða",
       "examples": [
         "Η εβδομάδα είναι μεγάλη.",
@@ -1755,7 +1877,9 @@
       "id": "work_11",
       "group": "work",
       "word": "ο μήνας",
+      "gender": "m",
       "plural": "οι μήνες",
+      "plural_type": "regular",
       "ipa": "ˈminas",
       "examples": [
         "Ο μήνας τελειώνει σχεδόν.",
@@ -1784,7 +1908,9 @@
       "id": "work_12",
       "group": "work",
       "word": "το έτος",
+      "gender": "n",
       "plural": "τα έτη",
+      "plural_type": "irregular",
       "ipa": "ˈetos",
       "examples": [
         "Το έτος έχει δώδεκα μήνες.",
@@ -1813,7 +1939,9 @@
       "id": "work_13",
       "group": "work",
       "word": "το ρολόι",
+      "gender": "n",
       "plural": "τα ρολόγια",
+      "plural_type": "irregular",
       "ipa": "roˈloi",
       "examples": [
         "Το ρολόι είναι χαλασμένο.",
@@ -1842,7 +1970,9 @@
       "id": "work_14",
       "group": "work",
       "word": "το πρωί",
+      "gender": "n",
       "plural": "τα πρωινά",
+      "plural_type": "irregular",
       "ipa": "proˈi",
       "examples": [
         "Το πρωί είναι ήσυχο.",
@@ -1871,7 +2001,9 @@
       "id": "work_15",
       "group": "work",
       "word": "το βράδυ",
+      "gender": "n",
       "plural": "τα βράδια",
+      "plural_type": "regular",
       "ipa": "ˈvraði",
       "examples": [
         "Το βράδυ είναι όμορφο.",
@@ -1900,7 +2032,9 @@
       "id": "leisure_01",
       "group": "leisure",
       "word": "ο αθλητισμός",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "aθlitiˈzmos",
       "note": "usually singular",
       "examples": [
@@ -1926,7 +2060,9 @@
       "id": "leisure_02",
       "group": "leisure",
       "word": "ο κινηματογράφος",
+      "gender": "m",
       "plural": "οι κινηματογράφοι",
+      "plural_type": "regular",
       "ipa": "cinimatoˈɣrafos",
       "examples": [
         "Ο κινηματογράφος είναι καινούργιος.",
@@ -1955,7 +2091,9 @@
       "id": "leisure_03",
       "group": "leisure",
       "word": "η μουσική",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "musiˈci",
       "note": "usually singular",
       "examples": [
@@ -1981,7 +2119,9 @@
       "id": "leisure_04",
       "group": "leisure",
       "word": "το πάρκο",
+      "gender": "n",
       "plural": "τα πάρκα",
+      "plural_type": "regular",
       "ipa": "ˈparko",
       "examples": [
         "Το πάρκο είναι μεγάλο.",
@@ -2010,7 +2150,9 @@
       "id": "leisure_05",
       "group": "leisure",
       "word": "ο καιρός",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ceˈros",
       "note": "usually singular",
       "examples": [
@@ -2036,7 +2178,9 @@
       "id": "leisure_06",
       "group": "leisure",
       "word": "το βιβλίο",
+      "gender": "n",
       "plural": "τα βιβλία",
+      "plural_type": "regular",
       "ipa": "viˈvlio",
       "examples": [
         "Το βιβλίο είναι ενδιαφέρον.",
@@ -2065,7 +2209,9 @@
       "id": "leisure_07",
       "group": "leisure",
       "word": "η ταινία",
+      "gender": "f",
       "plural": "οι ταινίες",
+      "plural_type": "regular",
       "ipa": "teˈnia",
       "examples": [
         "Η ταινία είναι καλή.",
@@ -2094,7 +2240,9 @@
       "id": "leisure_08",
       "group": "leisure",
       "word": "το παιχνίδι",
+      "gender": "n",
       "plural": "τα παιχνίδια",
+      "plural_type": "regular",
       "ipa": "peˈxniði",
       "examples": [
         "Το παιχνίδι είναι διασκεδαστικό.",
@@ -2123,7 +2271,9 @@
       "id": "leisure_09",
       "group": "leisure",
       "word": "η μπάλα",
+      "gender": "f",
       "plural": "οι μπάλες",
+      "plural_type": "regular",
       "ipa": "ˈbala",
       "examples": [
         "Η μπάλα είναι στρογγυλή.",
@@ -2152,7 +2302,9 @@
       "id": "leisure_10",
       "group": "leisure",
       "word": "το ποδήλατο",
+      "gender": "n",
       "plural": "τα ποδήλατα",
+      "plural_type": "regular",
       "ipa": "poˈðilato",
       "examples": [
         "Το ποδήλατο είναι καινούργιο.",
@@ -2181,7 +2333,9 @@
       "id": "leisure_11",
       "group": "leisure",
       "word": "η λίμνη",
+      "gender": "f",
       "plural": "οι λίμνες",
+      "plural_type": "regular",
       "ipa": "ˈlimni",
       "examples": [
         "Η λίμνη είναι βαθιά.",
@@ -2210,7 +2364,9 @@
       "id": "leisure_12",
       "group": "leisure",
       "word": "το βουνό",
+      "gender": "n",
       "plural": "τα βουνά",
+      "plural_type": "regular",
       "ipa": "vuˈno",
       "examples": [
         "Το βουνό είναι ψηλό.",
@@ -2239,7 +2395,9 @@
       "id": "leisure_13",
       "group": "leisure",
       "word": "η πόλη",
+      "gender": "f",
       "plural": "οι πόλεις",
+      "plural_type": "regular",
       "ipa": "ˈpoli",
       "examples": [
         "Η πόλη είναι μεγάλη.",
@@ -2268,7 +2426,9 @@
       "id": "leisure_14",
       "group": "leisure",
       "word": "η χώρα",
+      "gender": "f",
       "plural": "οι χώρες",
+      "plural_type": "regular",
       "ipa": "ˈxora",
       "examples": [
         "Η χώρα είναι όμορφη.",
@@ -2297,7 +2457,9 @@
       "id": "leisure_15",
       "group": "leisure",
       "word": "ο δρόμος",
+      "gender": "m",
       "plural": "οι δρόμοι",
+      "plural_type": "regular",
       "ipa": "ˈðromos",
       "examples": [
         "Ο δρόμος είναι μακρύς.",
