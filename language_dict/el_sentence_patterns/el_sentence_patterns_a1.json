@@ -1,0 +1,107 @@
+{
+    "pack": "satzmuster_el_a1",
+    "language": "el",
+    "level": "A1",
+    "type": "sentence_patterns",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "wunsch_besitz",
+            "title": "Επιθυμίες και κατοχή",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "want_01",
+                    "pattern": "Θέλω {X}.",
+                    "example": "Θέλω έναν καφέ.",
+                    "variations": [
+                        "Θέλω ένα νερό.",
+                        "Θέλω ένα τσάι.",
+                        "Θέλω ένα σάντουιτς."
+                    ],
+                    "note": "Akkusativ: έναν (maskulin), ένα (neutrum); höflicher: 'Θα ήθελα ...'."
+                },
+                {
+                    "id": "have_01",
+                    "pattern": "Έχω {X}.",
+                    "example": "Έχω έναν σκύλο.",
+                    "variations": [
+                        "Έχω ένα αυτοκίνητο.",
+                        "Έχω μια ερώτηση.",
+                        "Έχω χρόνο."
+                    ],
+                    "note": "Akkusativ: έναν, ένα, μια; bei 'χρόνο' steht kein Artikel."
+                }
+            ]
+        },
+        {
+            "id": "fragen",
+            "title": "Ερωτήσεις",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "where_01",
+                    "pattern": "Πού είναι {X};",
+                    "example": "Πού είναι ο σταθμός;",
+                    "variations": [
+                        "Πού είναι η τουαλέτα;",
+                        "Πού είναι το ξενοδοχείο;",
+                        "Πού είναι το φαρμακείο;"
+                    ],
+                    "note": "Artikel: ο (maskulin), η (feminin), το (neutrum)."
+                },
+                {
+                    "id": "cost_01",
+                    "pattern": "Πόσο κάνει {X};",
+                    "example": "Πόσο κάνει το ψωμί;",
+                    "variations": [
+                        "Πόσο κάνει ένας καφές;",
+                        "Πόσο κάνει το εισιτήριο;",
+                        "Πόσο κάνει ένα δωμάτιο;"
+                    ],
+                    "note": "'κάνει' = kostet (umgangssprachlich), formeller: 'κοστίζει'."
+                }
+            ]
+        },
+        {
+            "id": "person",
+            "title": "Καταγωγή, κατοικία και επάγγελμα",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "from_01",
+                    "pattern": "Έρχομαι από {X}.",
+                    "example": "Έρχομαι από τη Γερμανία.",
+                    "variations": [
+                        "Έρχομαι από την Ισπανία.",
+                        "Έρχομαι από την Τουρκία.",
+                        "Έρχομαι από την Ελβετία."
+                    ],
+                    "note": "'από' + Akkusativ; Ländernamen mit Artikel: από τη Γερμανία, από την Ισπανία."
+                },
+                {
+                    "id": "live_01",
+                    "pattern": "Μένω σε {X}.",
+                    "example": "Μένω στο Βερολίνο.",
+                    "variations": [
+                        "Μένω στο Αμβούργο.",
+                        "Μένω σε μια μικρή πόλη.",
+                        "Μένω σε ένα χωριό."
+                    ],
+                    "note": "'σε' + Akkusativ; mit Artikel verschmilzt es: στο, στη, στην."
+                },
+                {
+                    "id": "work_01",
+                    "pattern": "Εργάζομαι ως {X}.",
+                    "example": "Εργάζομαι ως δάσκαλος.",
+                    "variations": [
+                        "Εργάζομαι ως γιατρός.",
+                        "Εργάζομαι ως μάγειρας.",
+                        "Εργάζομαι ως πωλητής."
+                    ],
+                    "note": "Nach 'ως' steht der Beruf ohne Artikel."
+                }
+            ]
+        }
+    ]
+}
