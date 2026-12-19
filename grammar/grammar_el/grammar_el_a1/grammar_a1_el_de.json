@@ -1,0 +1,2323 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "el",
+  "l2": "de"
+ },
+ "ui_languages": [
+  "el"
+ ],
+ "l1_variant": "el-GR",
+ "l2_variant": "de-CH",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Goethe-Zertifikat A1: Start Deutsch 1",
+   "telc Deutsch A1"
+  ]
+ },
+ "field_docs": {
+  "id": "Σταθερό αναγνωριστικό μπλοκ, μορφή gr_a1_<l2>_<area>_<nnn> (κλειδί προόδου)",
+  "level": "Επίπεδο CEFR, π.χ. A1",
+  "category": "Κωδικός κατηγορίας από το categories",
+  "order": "Σειρά ταξινόμησης μέσα στην κατηγορία, ανά 10",
+  "title": "Τίτλος για το UI, ανά γλώσσα UI",
+  "summary": "Μία πρόταση για τη λίστα, ανά γλώσσα UI",
+  "explanation": "Λεπτομερής εξήγηση, ανά γλώσσα UI",
+  "contrast": "Βασική διαφορά L1 - L2, ανά γλώσσα UI",
+  "examples": "Λίστα από {l1, l2, hint?}; hint ανά γλώσσα UI",
+  "pitfall": "{wrong, correct, why}; wrong/correct στη L2, why ανά γλώσσα UI",
+  "quick_check": "{task (γλώσσα UI), solution (L2), accepted (L2, προαιρετικό)}",
+  "prerequisites": "προαιρετικό, IDs μπλοκ που πρέπει να διαβαστούν πρώτα",
+  "exam_focus": "προαιρετικό, υπόδειξη εξέτασης, ανά γλώσσα UI",
+  "tags": "ελεύθερες λέξεις-κλειδιά για φίλτρο/αναζήτηση"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "el": "Αρχάριος"
+   },
+   "can_do": {
+    "el": "Να κατανοεί και να σχηματίζει απλές προτάσεις για τον εαυτό του και την καθημερινή ζωή."
+   },
+   "exams": [
+    "Goethe-Zertifikat A1: Start Deutsch 1",
+    "telc Deutsch A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Δομή πρότασης και σειρά λέξεων"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ερωτήσεις και άρνηση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 3,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ρήματα και χρόνοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 4,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ουσιαστικά και άρθρα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αντωνυμίες"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Επίθετα, επιρρήματα, σύγκριση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Προθέσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Σύνδεσμοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "sein_haben_werden",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "sein, haben, werden (είμαι, έχω, γίνομαι)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Τροπικά ρήματα (können, müssen, dürfen, sollen, wollen)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "numbers_time",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αριθμοί, ώρα και ημερομηνία"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_de_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "el": "Το ρήμα στη δεύτερη θέση"
+   },
+   "summary": {
+    "el": "Στη γερμανική κύρια πρόταση το κλιμένο ρήμα στέκεται πάντα στη δεύτερη θέση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά δεν αλλάζουν σειρά: Αύριο πάω στο Βερολίνο. Τα γερμανικά μετρούν θέσεις και το κλιμένο ρήμα είναι πάντα δεύτερο. Το Ich wohne in Bern (Μένω στη Βέρνη) έχει υποκείμενο πρώτο. Αν όμως βάλεις χρόνο πρώτα, το υποκείμενο πάει μετά το ρήμα: Morgen fahre ich nach Berlin (Αύριο πηγαίνω στο Βερολίνο), Heute arbeite ich nicht (Σήμερα δεν δουλεύω). Η αντωνυμία δεν παραλείπεται ποτέ, ενώ στα ελληνικά το μένω αρκεί. Στα απρόσωπα ρήματα χρειάζεται τυπικό υποκείμενο es: Es regnet (Βρέχει), Es ist kalt (Κάνει κρύο), ενώ τα ελληνικά λένε σκέτο βρέχει. Δεύτερη θέση σημαίνει δεύτερο στοιχείο, όχι δεύτερη λέξη.\n\nΘέση του κλιμένου ρήματος ανάλογα με το πρώτο στοιχείο:\n- Υποκείμενο πρώτο | ρήμα δεύτερο | Ich wohne in Bern.\n- Χρόνος πρώτος | ρήμα δεύτερο, υποκείμενο τρίτο | Morgen fahre ich nach Berlin.\n- Τόπος πρώτος | ρήμα δεύτερο, υποκείμενο τρίτο | In Bern wohne ich.\n- Χρόνος και άρνηση | nicht μετά το ρήμα | Heute arbeite ich nicht.\n- Απρόσωπο es | es πρώτο, ρήμα δεύτερο | Es regnet.\n- Ερώτηση ναι ή όχι | ρήμα πρώτο | Wohnst du in Berlin?\n- Ερωτηματική λέξη | λέξη πρώτη, ρήμα δεύτερο | Wann kommst du?\n- Δευτερεύουσα πρόταση | ρήμα στο τέλος | Ich weiß, dass du kommst."
+   },
+   "contrast": {
+    "el": "Στα ελληνικά η σειρά είναι σχετικά ελεύθερη και το υποκείμενο συχνά παραλείπεται· στα γερμανικά το κλιμένο ρήμα μένει πάντα στη δεύτερη θέση και το υποκείμενο δεν παραλείπεται."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στη Βέρνη.",
+     "l2": "Ich wohne in Bern.",
+     "hint": {
+      "el": "ρήμα δεύτερο: ich wohne"
+     }
+    },
+    {
+     "l1": "Αύριο πάω στο Βερολίνο.",
+     "l2": "Morgen fahre ich nach Berlin.",
+     "hint": {
+      "el": "αντιστροφή: morgen fahre ich"
+     }
+    },
+    {
+     "l1": "Βρέχει.",
+     "l2": "Es regnet.",
+     "hint": {
+      "el": "τυπικό υποκείμενο: es"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Morgen ich fahre nach Berlin / wohne in Berlin",
+    "correct": "Morgen fahre ich nach Berlin / Ich wohne in Berlin",
+    "why": {
+     "el": "Η ελληνική σειρά δεν μεταφέρεται: 'Morgen ich fahre nach Berlin' και 'wohne in Berlin' χωρίς υποκείμενο είναι λάθος, σωστό είναι 'Morgen fahre ich nach Berlin' και 'Ich wohne in Berlin'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το υποκείμενο όταν η πρόταση αρχίζει με το morgen;"
+    },
+    "solution": "Morgen fahre ich nach Berlin."
+   },
+   "tags": [
+    "wortstellung",
+    "satzbau",
+    "v2"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "el": "Άρνηση με nicht και kein"
+   },
+   "summary": {
+    "el": "Το nicht μπαίνει μετά το ρήμα, το kein πριν το ουσιαστικό, και η πρόταση έχει μόνο μία άρνηση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν το δεν πριν το ρήμα και διπλασιάζουν την άρνηση: Δεν βλέπω τίποτα, Δεν ήρθε κανείς, Δεν πήγα ποτέ. Τα γερμανικά επιτρέπουν μόνο μία άρνηση: Ich sehe nichts (Δεν βλέπω τίποτα), Niemand kommt (Κανείς δεν έρχεται), Ich war nie in Berlin (Δεν πήγα ποτέ στο Βερολίνο), Ich gehe nirgends hin (Δεν πηγαίνω πουθενά). Το nicht (όχι) μπαίνει μετά το ρήμα: Ich wohne nicht in Berlin (Δεν μένω στο Βερολίνο), Ich kenne den Mann nicht (Δεν γνωρίζω τον άντρα). Για ουσιαστικά χρησιμοποιείται kein (κανένας): Ich habe kein Auto (Δεν έχω αυτοκίνητο). Απαγόρευση: Hier darf man nicht rauchen (Εδώ δεν επιτρέπεται το κάπνισμα), με το απρόσωπο man (κάποιος, κανείς).\n\nΘέση της άρνησης και μία μόνο αρνητική λέξη στην πρόταση:\n- nicht | μετά το ρήμα | Ich wohne nicht in Berlin.\n- nicht με αντικείμενο | στο τέλος | Ich kenne den Mann nicht.\n- kein | πριν το ουσιαστικό | Ich habe kein Auto.\n- keine στον πληθυντικό | πριν το ουσιαστικό | Ich habe keine Kinder.\n- nichts | μόνη άρνηση | Ich sehe nichts.\n- niemand | μόνη άρνηση | Niemand kommt.\n- nie | μόνη άρνηση | Ich war nie in Berlin.\n- nirgends | μόνη άρνηση | Ich gehe nirgends hin.\n- Απαγόρευση με man | nicht μετά το τροπικό | Hier darf man nicht rauchen."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά επιτρέπουν διπλή άρνηση (δεν βλέπω τίποτα)· τα γερμανικά έχουν μία μόνο άρνηση στην πρόταση (Ich sehe nichts)."
+   },
+   "examples": [
+    {
+     "l1": "Δεν μένω στο Βερολίνο.",
+     "l2": "Ich wohne nicht in Berlin.",
+     "hint": {
+      "el": "άρνηση: wohne nicht"
+     }
+    },
+    {
+     "l1": "Δεν βλέπω τίποτα.",
+     "l2": "Ich sehe nichts.",
+     "hint": {
+      "el": "μία άρνηση: nichts"
+     }
+    },
+    {
+     "l1": "Δεν έχω αυτοκίνητο.",
+     "l2": "Ich habe kein Auto.",
+     "hint": {
+      "el": "άρνηση: kein Auto"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe nicht nichts / Niemand kommt nicht",
+    "correct": "Ich sehe nichts / Niemand kommt",
+    "why": {
+     "el": "Η διπλή άρνηση των ελληνικών δεν επιτρέπεται: 'Ich sehe nicht nichts' και 'Niemand kommt nicht' είναι λάθος, σωστό είναι 'Ich sehe nichts' και 'Niemand kommt'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το nicht στην πρόταση;"
+    },
+    "solution": "Ich wohne nicht in Berlin."
+   },
+   "tags": [
+    "negation",
+    "nicht",
+    "kein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "el": "Ερωτήσεις χωρίς βοηθητικό ρήμα"
+   },
+   "summary": {
+    "el": "Στις ερωτήσεις ναι ή όχι το ρήμα πάει πρώτο, στις ερωτήσεις με ερωτηματική λέξη δεύτερο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά ρωτούν αλλάζοντας μόνο τον τόνο της φωνής: Μένεις στο Βερολίνο; Τα γερμανικά αλλάζουν τη σειρά και βάζουν το ρήμα πρώτο, χωρίς βοηθητικό ρήμα: Wohnst du in Berlin? (Μένεις στο Βερολίνο;), Kommen Sie aus der Schweiz? (Έρχεστε από την Ελβετία;). Στις ερωτήσεις με ερωτηματική λέξη η λέξη είναι πρώτη και το ρήμα δεύτερο: Wer ist das? (Ποιος είναι αυτός;), Was ist das? (Τι είναι αυτό;), Wann kommst du? (Πότε έρχεσαι;), Wo wohnst du? (Πού μένεις;), Wohin gehst du? (Προς τα πού πηγαίνεις;), Woher kommst du? (Από πού έρχεσαι;), Warum lernst du Deutsch? (Γιατί μαθαίνεις γερμανικά;). Τα γερμανικά ξεχωρίζουν τρεις ερωτήσεις τόπου, ενώ τα ελληνικά έχουν πού και από πού. Χρήσιμες φράσεις: Wie geht es dir? (Πώς είσαι;), Wie viel kostet das? (Πόσο κάνει αυτό;), Welcher Tag ist heute? (Ποια μέρα είναι σήμερα;), Wessen Buch ist das? (Τίνος είναι το βιβλίο;).\n\nΕρωτήσεις με ρήμα πρώτο ή με ερωτηματική λέξη και ρήμα δεύτερο:\n- Ναι ή όχι | ρήμα πρώτο | Wohnst du in Berlin?\n- Ναι ή όχι, ευγενικά | ρήμα πρώτο με Sie | Kommen Sie aus der Schweiz?\n- wer (ποιος) | λέξη πρώτη, ρήμα δεύτερο | Wer ist das?\n- was (τι) | λέξη πρώτη, ρήμα δεύτερο | Was ist das?\n- wann (πότε) | λέξη πρώτη, ρήμα δεύτερο | Wann kommst du?\n- wo (πού) | τόπος | Wo wohnst du?\n- wohin (προς τα πού) | κατεύθυνση | Wohin gehst du?\n- woher (από πού) | καταγωγή | Woher kommst du?\n- warum (γιατί) | αιτία | Warum lernst du Deutsch?\n- wie (πώς) | τρόπος | Wie geht es dir?\n- wie viel (πόσο) | ποσότητα | Wie viel kostet das?\n- welcher (ποιος) | επιλογή | Welcher Tag ist heute?\n- wessen (τίνος) | κατοχή | Wessen Buch ist das?"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά η ερώτηση δηλώνεται με τον τόνο· στα γερμανικά με τη θέση του ρήματος (πρώτο) ή με ερωτηματική λέξη + ρήμα δεύτερο."
+   },
+   "examples": [
+    {
+     "l1": "Μένεις στο Βερολίνο;",
+     "l2": "Wohnst du in Berlin?",
+     "hint": {
+      "el": "ρήμα πρώτο: wohnst du"
+     }
+    },
+    {
+     "l1": "Από πού έρχεσαι;",
+     "l2": "Woher kommst du?",
+     "hint": {
+      "el": "καταγωγή: woher"
+     }
+    },
+    {
+     "l1": "Πόσο κάνει αυτό;",
+     "l2": "Wie viel kostet das?",
+     "hint": {
+      "el": "ποσότητα: wie viel"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sie spricht Deutsch?",
+    "correct": "Sprechen Sie Deutsch?",
+    "why": {
+     "el": "Η ευγενική ερώτηση δεν κρατά τη σειρά της κατάφασης: 'Sie spricht Deutsch?' είναι λάθος, σωστό είναι 'Sprechen Sie Deutsch?'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια ερωτηματική λέξη χρησιμοποιείς για κατεύθυνση;"
+    },
+    "solution": "Wohin gehst du?"
+   },
+   "tags": [
+    "fragen",
+    "w-fragen",
+    "wortstellung"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "el": "Ενεστώτας: ομαλή συζυγία"
+   },
+   "summary": {
+    "el": "Τα γερμανικά ρήματα στον ενεστώτα ακολουθούν σταθερές καταλήξεις και η προσωπική αντωνυμία αναφέρεται πάντα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν επίσης το ρήμα (κάνω, κάνεις, κάνει), αλλά παραλείπουν συνήθως την προσωπική αντωνυμία: το κάνω σημαίνει ήδη εγώ κάνω. Τα γερμανικά απαιτούν πάντα την αντωνυμία: machen (κάνω) δίνει ich mache, du machst, er/sie/es macht, wir machen, ihr macht, sie machen. Οι καταλήξεις είναι -e, -st, -t, -en, -t, -en. Σε θέματα που λήγουν σε -t ή -d προστίθεται ένα -e-: arbeiten (δουλεύω) δίνει arbeite, arbeitest, arbeitet, arbeiten, arbeitet, arbeiten. Μετά από θέμα σε -s η κατάληξη του du είναι μόνο -t: heißen (ονομάζομαι) δίνει du heißt. Τα γερμανικά έχουν μόνο έναν ενεστώτα: το κάνω κάθε μέρα και το κάνω τώρα γίνονται και τα δύο ich mache.\n\nΕνεστώτας των machen (κάνω, ομαλή συζυγία) και arbeiten (δουλεύω, με παρεμβολή -e-):\n- ich | mache | arbeite\n- du | machst | arbeitest\n- er/sie/es | macht | arbeitet\n- wir | machen | arbeiten\n- ihr | macht | arbeitet\n- sie | machen | arbeiten"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά κλίνουν το ρήμα και παραλείπουν την αντωνυμία· τα γερμανικά απαιτούν πάντα προσωπική αντωνυμία και σταθερές καταλήξεις."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στο Βερολίνο.",
+     "l2": "Ich wohne in Berlin.",
+     "hint": {
+      "el": "wohnen: ich wohne"
+     }
+    },
+    {
+     "l1": "Δουλεύεις κάθε μέρα;",
+     "l2": "Arbeitest du jeden Tag?",
+     "hint": {
+      "el": "arbeiten: du arbeitest"
+     }
+    },
+    {
+     "l1": "Κάνουμε τις ασκήσεις μαζί.",
+     "l2": "Wir machen die Übungen zusammen.",
+     "hint": {
+      "el": "machen: wir machen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "wohne in Berlin",
+    "correct": "Ich wohne in Berlin",
+    "why": {
+     "el": "Η παράλειψη της αντωνυμίας όπως στα ελληνικά δίνει 'wohne in Berlin'; σωστό είναι 'Ich wohne in Berlin'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο τύπος του du για το arbeiten;"
+    },
+    "solution": "du arbeitest"
+   },
+   "tags": [
+    "verb",
+    "praesens",
+    "konjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "el": "Αλλαγή φωνήεντος στον ενεστώτα"
+   },
+   "summary": {
+    "el": "Πολλά γερμανικά ρήματα αλλάζουν το φωνήεν του θέματος μόνο στο du και στο er/sie/es."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αλλάζουν τόνο και θέμα στους χρόνους (λέγω, έλεγα), δεν αλλάζουν όμως φωνήεν μέσα στον ενεστώτα. Τα γερμανικά αλλάζουν φωνήεν μόνο στο du και στο er/sie/es: sprechen (μιλάω) δίνει du sprichst, er spricht, αλλά wir sprechen, ihr sprecht. Το ίδιο κάνουν lesen (διαβάζω) με du liest, er liest, fahren (οδηγώ, ταξιδεύω) με du fährst, er fährt και sehen (βλέπω) με du siehst, er sieht. Ανάλογα κλίνονται essen (τρώω) με er isst, nehmen (παίρνω) με du nimmst, er nimmt, geben (δίνω) με er gibt, schlafen (κοιμάμαι) με er schläft και laufen (τρέχω) με er läuft. Στον πληθυντικό το φωνήεν μένει ίδιο και η αντωνυμία αναφέρεται πάντα.\n\nΑλλαγή φωνήεντος μόνο στο du και στο er/sie/es, ο πληθυντικός μένει σταθερός:\n- ich | spreche | lese | fahre | sehe\n- du | sprichst | liest | fährst | siehst\n- er/sie/es | spricht | liest | fährt | sieht\n- wir | sprechen | lesen | fahren | sehen\n- ihr | sprecht | lest | fahrt | seht\n- sie | sprechen | lesen | fahren | sehen"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά δεν υπάρχει αλλαγή φωνήεντος στο θέμα· στα γερμανικά το φωνήεν αλλάζει μόνο στο du και στο er/sie/es."
+   },
+   "examples": [
+    {
+     "l1": "Μιλάς γερμανικά;",
+     "l2": "Sprichst du Deutsch?",
+     "hint": {
+      "el": "sprechen: du sprichst"
+     }
+    },
+    {
+     "l1": "Ο αδελφός μου διαβάζει ένα βιβλίο.",
+     "l2": "Mein Bruder liest ein Buch.",
+     "hint": {
+      "el": "lesen: er liest"
+     }
+    },
+    {
+     "l1": "Πηγαίνουμε με το αυτοκίνητο στη Βέρνη.",
+     "l2": "Wir fahren mit dem Auto nach Bern.",
+     "hint": {
+      "el": "fahren: wir fahren"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "er sprecht / du sprechen",
+    "correct": "er spricht / du sprichst",
+    "why": {
+     "el": "Η κατάληξη και το φωνήεν μπερδεύονται εύκολα: 'er sprecht' και 'du sprechen' είναι λάθος, σωστό είναι 'er spricht' και 'du sprichst'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο τύπος του er για το sehen;"
+    },
+    "solution": "er sieht"
+   },
+   "tags": [
+    "verb",
+    "praesens",
+    "vokalwechsel"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_007",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "el": "Παρακείμενος με haben και sein"
+   },
+   "summary": {
+    "el": "Ο παρακείμενος σχηματίζεται με δύο μέρη, με haben ή sein και μετοχή, και είναι ο χρόνος της ομιλίας."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε διάβασα με μία λέξη, τα γερμανικά χρειάζονται δύο μέρη: βοηθητικό ρήμα και μετοχή, Ich habe gelesen (Διάβασα). Τα ομαλά ρήματα παίρνουν ge- και -t: gemacht (έκανα), gelernt (έμαθα), gekauft (αγόρασα), gespielt (έπαιξα). Τα ανώμαλα συχνά -en: gegessen (έφαγα), getrunken (ήπια), geschrieben (έγραψα). Με κίνηση ή αλλαγή κατάστασης χρησιμοποιείται sein (είμαι): Ich bin gegangen (Πήγα), bin gefahren (ταξίδεψα), bin gekommen (ήρθα), bin geblieben (έμεινα), bin aufgestanden (σηκώθηκα). Αλλιώς μένει haben (έχω): Ich habe gearbeitet (Δούλεψα). Χωρίς ge- σχηματίζονται τα ρήματα σε -ieren, π.χ. studiert (σπούδασα), και τα αχώριστα: besucht (επισκέφτηκα), bezahlt (πλήρωσα), verstanden (κατάλαβα), bekommen (πήρα). Στην ομιλία προτιμάται ο παρακείμενος.\n\nΜετοχή και βοηθητικό ρήμα: haben (έχω) ή sein (είμαι) ανάλογα με το ρήμα:\n- machen | gemacht | haben | Ich habe die Übung gemacht.\n- lernen | gelernt | haben | Ich habe Deutsch gelernt.\n- kaufen | gekauft | haben | Wir haben Brot gekauft.\n- spielen | gespielt | haben | Die Kinder haben gespielt.\n- arbeiten | gearbeitet | haben | Er hat gearbeitet.\n- essen | gegessen | haben | Ich habe Suppe gegessen.\n- trinken | getrunken | haben | Du hast Wasser getrunken.\n- lesen | gelesen | haben | Sie hat ein Buch gelesen.\n- schreiben | geschrieben | haben | Wir haben einen Brief geschrieben.\n- gehen | gegangen | sein | Ich bin nach Hause gegangen.\n- fahren | gefahren | sein | Wir sind nach Berlin gefahren.\n- kommen | gekommen | sein | Er ist gekommen.\n- bleiben | geblieben | sein | Ich bin zu Hause geblieben.\n- aufstehen | aufgestanden | sein | Ich bin um sieben Uhr aufgestanden.\n- studieren | studiert | haben | Sie hat in Athen studiert.\n- besuchen | besucht | haben | Wir haben Anna besucht.\n- bezahlen | bezahlt | haben | Ich habe bezahlt.\n- verstehen | verstanden | haben | Ich habe alles verstanden.\n- bekommen | bekommen | haben | Er hat ein Buch bekommen."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ξεχωριστό αόριστο· τα γερμανικά χρησιμοποιούν στον λόγο τον παρακείμενο με haben ή sein και μετοχή."
+   },
+   "examples": [
+    {
+     "l1": "Διάβασα το βιβλίο.",
+     "l2": "Ich habe das Buch gelesen.",
+     "hint": {
+      "el": "παρακείμενος με haben"
+     }
+    },
+    {
+     "l1": "Πήγαμε στο Βερολίνο.",
+     "l2": "Wir sind nach Berlin gefahren.",
+     "hint": {
+      "el": "κίνηση: sind gefahren"
+     }
+    },
+    {
+     "l1": "Τι έκανες χθες;",
+     "l2": "Was hast du gestern gemacht?",
+     "hint": {
+      "el": "μετοχή: gemacht"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe gegangen / Ich bin gegessen",
+    "correct": "Ich bin gegangen / Ich habe gegessen",
+    "why": {
+     "el": "Το βοηθητικό δεν διαλέγεται αυθαίρετα: 'Ich habe gegangen' και 'Ich bin gegessen' είναι λάθος, σωστό είναι 'Ich bin gegangen' και 'Ich habe gegessen'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο βοηθητικό ρήμα παίρνει το kommen στον παρακείμενο;"
+    },
+    "solution": "kommen → ist gekommen (Ich bin gekommen.)"
+   },
+   "tags": [
+    "perfekt",
+    "partizip",
+    "hilfsverb"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_008",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "el": "Αόριστος των sein και haben"
+   },
+   "summary": {
+    "el": "Τα sein και haben σχηματίζουν αόριστο war και hatte, που χρησιμοποιείται και στην καθημερινή ομιλία."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά ξεχωρίζουν αόριστο και παρατατικό, π.χ. ήμουν και είχα σε διαφορετικές χρήσεις. Τα γερμανικά έχουν έναν αφηγηματικό αόριστο: sein (είμαι) δίνει war (ήμουν) και haben (έχω) δίνει hatte (είχα). Αυτοί οι τύποι ακούγονται και στην ομιλία: Ich war müde (Ήμουν κουρασμένος), Ich hatte Zeit (Είχα χρόνο). Τα τροπικά ρήματα παίρνουν -te χωρίς αλλαγή φωνήεντος: konnte (μπορούσα), musste (έπρεπε), wollte (ήθελα), durfte (επιτρεπόταν), sollte (θα έπρεπε). Τα ομαλά ρήματα παίρνουν επίσης -te: machte (έκανα), lernte (έμαθα), arbeitete (δούλεψα), αλλά στην ομιλία προτιμάται ο παρακείμενος: Ich habe gelernt. Στον γραπτό λόγο και στις αφηγήσεις κυριαρχεί ο αόριστος.\n\nΑόριστος των sein (είμαι) και haben (έχω):\n- ich | war | hatte\n- du | warst | hattest\n- er/sie/es | war | hatte\n- wir | waren | hatten\n- ihr | wart | hattet\n- sie | waren | hatten"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν έναν αόριστο για όλα τα ρήματα· το γερμανικό war/hatte είναι ο αόριστος μόνο των sein/haben."
+   },
+   "examples": [
+    {
+     "l1": "Χθες ήμουν στο σπίτι.",
+     "l2": "Gestern war ich zu Hause.",
+     "hint": {
+      "el": "αόριστος: ich war"
+     }
+    },
+    {
+     "l1": "Είχες χρόνο χθες;",
+     "l2": "Hattest du gestern Zeit?",
+     "hint": {
+      "el": "αόριστος: du hattest"
+     }
+    },
+    {
+     "l1": "Δεν μπορούσα να έρθω.",
+     "l2": "Ich konnte nicht kommen.",
+     "hint": {
+      "el": "τροπικό: ich konnte"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich war Zeit",
+    "correct": "Ich hatte Zeit",
+    "why": {
+     "el": "Οι δύο τύποι δεν μπερδεύονται: 'Ich war Zeit' είναι λάθος, σωστό είναι 'Ich hatte Zeit'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο τύπος του wir για το haben στον αόριστο;"
+    },
+    "solution": "wir hatten"
+   },
+   "tags": [
+    "praeteritum",
+    "sein",
+    "haben"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_009",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 50,
+   "title": {
+    "el": "Μέλλοντας με werden και ενεστώτας"
+   },
+   "summary": {
+    "el": "Ο μέλλοντας σχηματίζεται με werden και απαρέμφατο στο τέλος, αλλά συχνά αρκεί ο ενεστώτας με χρονική λέξη."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρειάζονται πάντα το θα: θα μάθω, θα πάω. Τα γερμανικά έχουν δύο δρόμους. Ο μέλλοντας σχηματίζεται με werden (γίνομαι, εδώ θα) και απαρέμφατο στην τελευταία θέση: Ich werde morgen lernen (Αύριο θα μάθω). Το werden κλίνεται ανώμαλα: werde, wirst, wird, werden, werdet, werden. Πολύ συχνά όμως τα γερμανικά χρησιμοποιούν ενεστώτα με χρονική λέξη: Morgen fahre ich nach Berlin (Αύριο πηγαίνω στο Βερολίνο), όπου το morgen (αύριο) δείχνει το μέλλον. Πρόσεξε τη σειρά: μετά το morgen έρχεται το ρήμα και μετά η αντωνυμία, όχι όπως στα ελληνικά Αύριο πάω.\n\nΜέλλοντας: werden (θα) και απαρέμφατο lernen (μαθαίνω) στο τέλος:\n- ich | werde | ich werde lernen\n- du | wirst | du wirst lernen\n- er/sie/es | wird | er/sie/es wird lernen\n- wir | werden | wir werden lernen\n- ihr | werdet | ihr werdet lernen\n- sie | werden | sie werden lernen"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά δηλώνουν μέλλοντα με θα + ρήμα· τα γερμανικά με werden + απαρέμφατο στο τέλος, ενώ συχνά αρκεί ο ενεστώτας με χρονική λέξη."
+   },
+   "examples": [
+    {
+     "l1": "Αύριο θα μάθω γερμανικά.",
+     "l2": "Ich werde morgen Deutsch lernen.",
+     "hint": {
+      "el": "μέλλοντας: werde lernen"
+     }
+    },
+    {
+     "l1": "Αύριο πάω στο Βερολίνο.",
+     "l2": "Morgen fahre ich nach Berlin.",
+     "hint": {
+      "el": "ενεστώτας για μέλλον"
+     }
+    },
+    {
+     "l1": "Θα έρθεις την Παρασκευή;",
+     "l2": "Wirst du am Freitag kommen?",
+     "hint": {
+      "el": "μέλλοντας: wirst kommen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich werde lernen morgen",
+    "correct": "Ich werde morgen lernen",
+    "why": {
+     "el": "Το απαρέμφατο δεν μένει δίπλα στο werden: 'Ich werde lernen morgen' είναι λάθος, σωστό είναι 'Ich werde morgen lernen'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το απαρέμφατο στον γερμανικό μέλλοντα;"
+    },
+    "solution": "στο τέλος της πρότασης: Ich werde morgen Deutsch lernen."
+   },
+   "tags": [
+    "futur",
+    "werden",
+    "infinitiv"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_011",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 60,
+   "title": {
+    "el": "Χωριζόμενα και αχώριστα ρήματα"
+   },
+   "summary": {
+    "el": "Το χωριζόμενο πρόθεμα πάει στο τέλος της κύριας πρότασης, το αχώριστο μένει πάντα στο ρήμα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν ένα ρήμα, π.χ. ξυπνάω ή τηλεφωνώ. Τα γερμανικά χωρίζουν το πρόθεμα και το στέλνουν στο τέλος: aufstehen (σηκώνομαι) δίνει Ich stehe um sieben Uhr auf, einkaufen (ψωνίζω) δίνει Ich kaufe ein, anfangen (αρχίζω) δίνει er fängt an, anrufen (τηλεφωνώ) δίνει Ich rufe dich an, fernsehen (βλέπω τηλεόραση) δίνει er sieht fern, aufräumen (τακτοποιώ) δίνει Ich räume auf. Στη μετοχή το ge- μπαίνει ανάμεσα: aufgestanden (σηκώθηκα), eingekauft (ψώνισα), angerufen (τηλεφώνησα), aufgeräumt (τακτοποίησα), ferngesehen (είδα τηλεόραση). Τα αχώριστα be-, ver-, er- μένουν μαζί και δεν παίρνουν ge-: besucht (επισκέφτηκα), bezahlt (πλήρωσα), verstanden (κατάλαβα), bekommen (πήρα). Στη δευτερεύουσα πρόταση το πρόθεμα ενώνεται ξανά με το ρήμα.\n\nΧωριζόμενα ρήματα με πρόθεμα στο τέλος και αχώριστα χωρίς ge-:\n- aufstehen | ich stehe auf | aufgestanden | σηκώνομαι\n- einkaufen | ich kaufe ein | eingekauft | ψωνίζω\n- anfangen | er fängt an | angefangen | αρχίζω\n- anrufen | ich rufe an | angerufen | τηλεφωνώ\n- fernsehen | er sieht fern | ferngesehen | βλέπω τηλεόραση\n- aufräumen | ich räume auf | aufgeräumt | τακτοποιώ\n- besuchen | ich besuche | besucht | επισκέπτομαι\n- bezahlen | ich bezahle | bezahlt | πληρώνω\n- verstehen | ich verstehe | verstanden | καταλαβαίνω\n- bekommen | ich bekomme | bekommen | παίρνω, λαμβάνω"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά προθήματα μένουν στο ρήμα· τα γερμανικά χωρίζουν το πρόθεμα και το στέλνουν στο τέλος (ich stehe … auf)."
+   },
+   "examples": [
+    {
+     "l1": "Σηκώνομαι στις επτά.",
+     "l2": "Ich stehe um sieben Uhr auf.",
+     "hint": {
+      "el": "πρόθεμα στο τέλος: auf"
+     }
+    },
+    {
+     "l1": "Σε παίρνω τηλέφωνο το βράδυ.",
+     "l2": "Ich rufe dich am Abend an.",
+     "hint": {
+      "el": "χωριζόμενο: anrufen"
+     }
+    },
+    {
+     "l1": "Χθες τακτοποίησα το σπίτι μου.",
+     "l2": "Gestern habe ich meine Wohnung aufgeräumt.",
+     "hint": {
+      "el": "μετοχή: aufgeräumt"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich stehe auf um sieben Uhr",
+    "correct": "Ich stehe um sieben Uhr auf",
+    "why": {
+     "el": "Το πρόθεμα δεν μένει στη δεύτερη θέση: 'Ich stehe auf um sieben Uhr' είναι λάθος, σωστό είναι 'Ich stehe um sieben Uhr auf'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το πρόθεμα του aufstehen στην κύρια πρόταση;"
+    },
+    "solution": "Ich stehe um sieben Uhr auf."
+   },
+   "tags": [
+    "trennbare_verben",
+    "praefix",
+    "satzbau"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_012",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 70,
+   "title": {
+    "el": "Προστακτική και ευγενικές παρακλήσεις"
+   },
+   "summary": {
+    "el": "Η προστακτική έχει τύπους για du, για ihr και ευγενική μορφή με απαρέμφατο και Sie."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε διάβασε στον ενικό και διαβάστε στον πληθυντικό, και η ευγένεια γίνεται με εσείς και δεύτερο πληθυντικό. Τα γερμανικά έχουν τρεις σειρές. Για du συνήθως το θέμα χωρίς κατάληξη: mach (κάνε), komm (έλα), lies (διάβασε), sprich (μίλα), gib (δώσε), nimm (πάρε), sei (να είσαι), fahr (πήγαινε), steh auf (σήκω), ruf an (πάρε τηλέφωνο). Για ihr μπαίνει -t: macht, kommt, lest, gebt, nehmt, seid. Η ευγενική μορφή θέλει απαρέμφατο και Sie: machen Sie, kommen Sie, lesen Sie, geben Sie, nehmen Sie, seien Sie, stehen Sie auf. Ευγένεια δίνουν επίσης bitte (παρακαλώ) και Entschuldigung (συγγνώμη). Στην άρνηση μένει η προστακτική: Komm nicht zu spät! (Μην αργήσεις!), Mach das nicht! (Μην το κάνεις!).\n\nΠροστακτική για du, για ihr και ευγενική μορφή με απαρέμφατο και Sie:\n- machen | mach | macht | machen Sie\n- kommen | komm | kommt | kommen Sie\n- lesen | lies | lest | lesen Sie\n- sprechen | sprich | sprecht | sprechen Sie\n- geben | gib | gebt | geben Sie\n- nehmen | nimm | nehmt | nehmen Sie\n- sein | sei | seid | seien Sie\n- fahren | fahr | fahrt | fahren Sie\n- aufstehen | steh auf | steht auf | stehen Sie auf\n- anrufen | ruf an | ruft an | rufen Sie an\n- essen | iss | esst | essen Sie\n- trinken | trink | trinkt | trinken Sie\n- warten | warte | wartet | warten Sie"
+   },
+   "contrast": {
+    "el": "Η ελληνική προστακτική έχει δικούς της τύπους· η γερμανική έχει τύπους για du, για ihr και την ευγενική μορφή με Sie + απαρέμφατο."
+   },
+   "examples": [
+    {
+     "l1": "Διάβασε το κείμενο, παρακαλώ.",
+     "l2": "Lies den Text, bitte.",
+     "hint": {
+      "el": "προστακτική du: lies"
+     }
+    },
+    {
+     "l1": "Μιλήστε γερμανικά, παρακαλώ.",
+     "l2": "Sprechen Sie Deutsch, bitte.",
+     "hint": {
+      "el": "ευγενικά: sprechen Sie"
+     }
+    },
+    {
+     "l1": "Μην αργήσεις!",
+     "l2": "Komm nicht zu spät!",
+     "hint": {
+      "el": "άρνηση: komm nicht"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Spricht Sie bitte Deutsch",
+    "correct": "Sprechen Sie bitte Deutsch",
+    "why": {
+     "el": "Η ευγενική μορφή δεν κλίνεται σε τρίτο ενικό: 'Spricht Sie bitte Deutsch' είναι λάθος, σωστό είναι 'Sprechen Sie bitte Deutsch'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο τύπος της προστακτικής για du στο nehmen;"
+    },
+    "solution": "nimm"
+   },
+   "tags": [
+    "imperativ",
+    "aufforderung",
+    "sie"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_013",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 80,
+   "title": {
+    "el": "Ένας ενεστώτας, χωρίς όψη"
+   },
+   "summary": {
+    "el": "Τα γερμανικά έχουν μόνο έναν ενεστώτα και δείχνουν διάρκεια ή ολοκλήρωση με επιρρήματα και χρόνους."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά ξεχωρίζουν δύο θέματα: διαβάζω για διάρκεια και διάβασα για στιγμιαία πράξη, θα διαβάζω και θα διαβάσω στο μέλλον. Τα γερμανικά έχουν ένα ρήμα lesen (διαβάζω) και έναν ενεστώτα. Τη διαφορά τη δείχνουν επιρρήματα: Ich lese gerade (Διαβάζω τώρα), Ich lese jeden Tag (Διαβάζω κάθε μέρα). Η ολοκληρωμένη πράξη πάει στον παρακείμενο: Ich habe das Buch gelesen (Διάβασα το βιβλίο). Λέξεις όπως gerade (αυτή τη στιγμή), jeden Tag (κάθε μέρα), morgen (αύριο), schon (ήδη) και noch (ακόμη) αναλαμβάνουν τον ρόλο της όψης. Για κάτι που συνεχίζεται λέμε Ich lerne seit zwei Jahren Deutsch (Μαθαίνω γερμανικά εδώ και δύο χρόνια), με ενεστώτα όπως και στα ελληνικά.\n\nΈνας ενεστώτας για διάρκεια και επανάληψη, παρακείμενος για ολοκληρωμένη πράξη:\n- Διάρκεια τώρα | ενεστώτας με gerade | Ich lese gerade.\n- Επανάληψη | ενεστώτας με jeden Tag | Ich lese jeden Tag.\n- Ολοκληρωμένη πράξη | παρακείμενος | Ich habe das Buch gelesen.\n- Μέλλον | ενεστώτας με morgen | Morgen lese ich das Buch.\n- Αρχή που συνεχίζεται | ενεστώτας με seit | Ich lerne seit zwei Jahren Deutsch.\n- Διάρκεια που συνεχίζεται | ενεστώτας με noch | Ich lerne noch.\n- Ήδη ολοκληρωμένο | παρακείμενος με schon | Ich habe schon gegessen."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά διακρίνουν όψη (γράφω/γράψω)· τα γερμανικά έχουν έναν μόνο ενεστώτα και δηλώνουν διάρκεια ή ολοκλήρωση με επιρρήματα και χρόνους."
+   },
+   "examples": [
+    {
+     "l1": "Διαβάζω τώρα.",
+     "l2": "Ich lese gerade.",
+     "hint": {
+      "el": "διάρκεια: gerade"
+     }
+    },
+    {
+     "l1": "Διάβασα το βιβλίο.",
+     "l2": "Ich habe das Buch gelesen.",
+     "hint": {
+      "el": "ολοκλήρωση: habe gelesen"
+     }
+    },
+    {
+     "l1": "Μαθαίνω γερμανικά εδώ και δύο χρόνια.",
+     "l2": "Ich lerne seit zwei Jahren Deutsch.",
+     "hint": {
+      "el": "ενεστώτας: ich lerne seit"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe gerade gelesen",
+    "correct": "Ich lese gerade",
+    "why": {
+     "el": "Η διάρκεια δεν δηλώνεται με παρακείμενο: 'Ich habe gerade gelesen' για το διαβάζω τώρα είναι λάθος, σωστό είναι 'Ich lese gerade'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς δείχνεις στα γερμανικά ότι κάτι γίνεται αυτή τη στιγμή;"
+    },
+    "solution": "Ich lese gerade."
+   },
+   "tags": [
+    "aspekt",
+    "praesens",
+    "adverbien"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_004",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "el": "haben με αιτιατική και es gibt"
+   },
+   "summary": {
+    "el": "Το haben και η φράση es gibt ζητούν αιτιατική, και η άρνηση ουσιαστικού γίνεται με kein."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε έχω ένα βιβλίο με αιτιατική, όπως τα γερμανικά Ich habe ein Buch (Έχω ένα βιβλίο). Στο αρσενικό αλλάζει το άρθρο: einen Bruder (έναν αδελφό), όπως ο άντρας γίνεται τον άντρα. Η άρνηση ουσιαστικού δεν γίνεται με nicht (όχι), αλλά με kein (κανένας): Ich habe kein Buch (Δεν έχω βιβλίο), Ich habe keinen Hund (Δεν έχω σκύλο), Ich habe keine Kinder (Δεν έχω παιδιά). Μεγάλη διαφορά υπάρχει στην ύπαρξη: τα ελληνικά λένε υπάρχει φαρμακείο με ονομαστική, τα γερμανικά όμως Es gibt eine Apotheke (Υπάρχει φαρμακείο) με αιτιατική, π.χ. Es gibt einen Supermarkt (Υπάρχει σούπερ μάρκετ) και Es gibt keinen Bahnhof (Δεν υπάρχει σταθμός). Το es είναι υποχρεωτικό τυπικό υποκείμενο.\n\nhaben (έχω) με αιτιατική, κατάφαση και άρνηση με kein:\n- ich | habe | Ich habe einen Bruder. | Ich habe keinen Hund.\n- du | hast | Du hast ein Handy. | Du hast kein Buch.\n- er/sie/es | hat | Er hat eine Schwester. | Er hat kein Auto.\n- wir | haben | Wir haben Zeit. | Wir haben keine Zeit.\n- ihr | habt | Ihr habt ein Buch. | Ihr habt kein Handy.\n- sie | haben | Sie haben Bücher. | Sie haben keine Kinder."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά δεν αλλάζουν το άρθρο του αρσενικού στην αιτιατική και δεν έχουν kein· στα γερμανικά γίνεται den/einen/keinen."
+   },
+   "examples": [
+    {
+     "l1": "Έχω έναν αδελφό και μία αδελφή.",
+     "l2": "Ich habe einen Bruder und eine Schwester.",
+     "hint": {
+      "el": "αιτιατική: einen Bruder"
+     }
+    },
+    {
+     "l1": "Υπάρχει φαρμακείο εδώ;",
+     "l2": "Gibt es hier eine Apotheke?",
+     "hint": {
+      "el": "es gibt με αιτιατική"
+     }
+    },
+    {
+     "l1": "Δεν έχω αυτοκίνητο.",
+     "l2": "Ich habe kein Auto.",
+     "hint": {
+      "el": "άρνηση: kein Auto"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Es gibt ein Bahnhof",
+    "correct": "Es gibt einen Bahnhof",
+    "why": {
+     "el": "Μετά το es gibt η ονομαστική είναι λάθος: 'Es gibt ein Bahnhof' αντί για 'Es gibt einen Bahnhof'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Σε ποια πτώση μπαίνει το ουσιαστικό μετά το es gibt;"
+    },
+    "solution": "αιτιατική: Gibt es hier einen Bahnhof?"
+   },
+   "tags": [
+    "akkusativ",
+    "haben",
+    "es_gibt",
+    "kein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "el": "Τρία γένη και τα άρθρα"
+   },
+   "summary": {
+    "el": "Κάθε γερμανικό ουσιαστικό έχει γένος που φαίνεται στο άρθρο der, die ή das και μαθαίνεται μαζί του."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά δείχνουν το γένος με ο, η, το: ο άντρας, η γυναίκα, το βιβλίο. Τα γερμανικά έχουν επίσης τρία γένη, αλλά το γένος συχνά δεν συμπίπτει: το τραπέζι είναι der Tisch (αρσενικό), ο χρόνος είναι die Zeit (θηλυκό). Τα άρθρα είναι der Tisch (ο πίνακας), die Frau (η γυναίκα), das Buch (το βιβλίο), das Mädchen (το κορίτσι, ουδέτερο), der Kaffee (ο καφές), der Mann (ο άντρας). Μερικές καταλήξεις βοηθούν: -ung, -heit, -keit δίνουν die, π.χ. die Wohnung (η κατοικία), και -chen δίνει das. Το γένος δεν το μαντεύουμε από τα ελληνικά, το μαθαίνουμε πάντα μαζί με το άρθρο, και όλα τα ουσιαστικά γράφονται με κεφαλαίο αρχικό.\n\nΤρία γένη με τα άρθρα der, die, das και σύγκριση με τα ελληνικά:\n- Αρσενικό | der | der Tisch | το τραπέζι είναι ουδέτερο, στα γερμανικά αρσενικό\n- Θηλυκό | die | die Zeit | ο χρόνος είναι αρσενικό, στα γερμανικά θηλυκό\n- Ουδέτερο | das | das Buch | το βιβλίο, ουδέτερο και στις δύο γλώσσες\n- Ουδέτερο σε -chen | das | das Mädchen | το κορίτσι, ουδέτερο λόγω -chen\n- Θηλυκό σε -ung | die | die Wohnung | η κατοικία, κατάληξη -ung\n- Αρσενικό | der | der Kaffee | ο καφές, αρσενικό και στις δύο γλώσσες"
+   },
+   "contrast": {
+    "el": "Το γένος δεν μεταφέρεται από τα ελληνικά (το τραπέζι → der Tisch)· μαθαίνεται πάντα μαζί με το άρθρο."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο είναι καινούργιο.",
+     "l2": "Das Buch ist neu.",
+     "hint": {
+      "el": "ουδέτερο: das Buch"
+     }
+    },
+    {
+     "l1": "Η γυναίκα δουλεύει σήμερα.",
+     "l2": "Die Frau arbeitet heute.",
+     "hint": {
+      "el": "θηλυκό: die Frau"
+     }
+    },
+    {
+     "l1": "Ο καφές είναι κρύος.",
+     "l2": "Der Kaffee ist kalt.",
+     "hint": {
+      "el": "αρσενικό: der Kaffee"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "die Tisch / die Mädchen",
+    "correct": "der Tisch / das Mädchen",
+    "why": {
+     "el": "Το γένος δεν μεταφέρεται από τα ελληνικά: 'die Tisch' και 'die Mädchen' στον ενικό είναι λάθος, σωστό είναι 'der Tisch' και 'das Mädchen'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο άρθρο παίρνει το Buch;"
+    },
+    "solution": "das Buch"
+   },
+   "tags": [
+    "genus",
+    "artikel",
+    "nomen"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "el": "Αόριστο άρθρο ein και άρνηση kein"
+   },
+   "summary": {
+    "el": "Το ein δηλώνει ένα αόριστο πράγμα, το kein αρνείται ουσιαστικό, και τα δύο κλίνονται κατά γένος."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε ένας, μία, ένα ή σκέτο ουσιαστικό: έχω βιβλίο. Τα γερμανικά χρησιμοποιούν ein (ένας, ένα) για πράγματα: Ich habe ein Buch (Έχω ένα βιβλίο), Ich habe einen Bruder (Έχω έναν αδελφό). Στο επάγγελμα δεν μπαίνει άρθρο, όπως και στα ελληνικά: Ich bin Lehrer (Είμαι δάσκαλος). Η άρνηση ουσιαστικού γίνεται με kein (κανένας) και όχι με nicht (όχι): Ich habe kein Buch (Δεν έχω βιβλίο). Ο πληθυντικός του ein δεν υπάρχει: Ich habe Bücher (Έχω βιβλία), ενώ η άρνηση δίνει keine: Ich habe keine Kinder (Δεν έχω παιδιά). Οι μορφές αλλάζουν με το γένος: ein Mann (ένας άντρας), eine Frau (μία γυναίκα), ein Kind (ένα παιδί).\n\nΟριστικό άρθρο, αόριστο ein και άρνηση kein κατά γένος και αριθμό:\n- Αρσενικό | der Mann | ein Mann | kein Mann\n- Θηλυκό | die Frau | eine Frau | keine Frau\n- Ουδέτερο | das Kind | ein Kind | kein Kind\n- Πληθυντικός | die Kinder | χωρίς άρθρο: Bücher | keine Kinder"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν «ένας/μία/ένα» και «δεν … κανένα»· τα γερμανικά ein/kein κλίνονται κατά γένος και στον πληθυντικό δεν μπαίνει άρθρο."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα βιβλίο.",
+     "l2": "Ich habe ein Buch.",
+     "hint": {
+      "el": "ουδέτερο: ein Buch"
+     }
+    },
+    {
+     "l1": "Είμαι δάσκαλος.",
+     "l2": "Ich bin Lehrer.",
+     "hint": {
+      "el": "επάγγελμα: ich bin Lehrer"
+     }
+    },
+    {
+     "l1": "Δεν έχω παιδιά.",
+     "l2": "Ich habe keine Kinder.",
+     "hint": {
+      "el": "άρνηση: keine Kinder"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe nicht Buch",
+    "correct": "Ich habe kein Buch",
+    "why": {
+     "el": "Η άρνηση ουσιαστικού δεν γίνεται με nicht: 'Ich habe nicht Buch' είναι λάθος, σωστό είναι 'Ich habe kein Buch'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή του ein ταιριάζει στο Frau;"
+    },
+    "solution": "eine Frau"
+   },
+   "tags": [
+    "artikel",
+    "ein",
+    "kein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 40,
+   "title": {
+    "el": "Πληθυντικός των ουσιαστικών"
+   },
+   "summary": {
+    "el": "Ο γερμανικός πληθυντικός σχηματίζεται με διάφορες καταλήξεις και συχνά με αλλαγή φωνήεντος."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά ο πληθυντικός είναι προβλέψιμος: -οι, -ες, -α, π.χ. φίλοι, γυναίκες, βιβλία. Στα γερμανικά υπάρχουν πέντε δρόμοι και η μορφή μαθαίνεται μαζί με το ουσιαστικό: -e, όπως Tische (τραπέζια), -en ή -n, όπως Frauen (γυναίκες) και Blumen (λουλούδια), -er συχνά με αλλαγή φωνήεντος, όπως Bücher (βιβλία) και Männer (άντρες), -s, όπως Autos (αυτοκίνητα) και Handys (κινητά), και καμία κατάληξη, όπως Lehrer (δάσκαλοι), Fenster (παράθυρα), Mädchen (κορίτσια). Μερικά αλλάζουν μόνο το φωνήεν: Äpfel (μήλα), Brüder (αδελφοί), Väter (πατέρες), Hände (χέρια). Το άρθρο πληθυντικού είναι πάντα die και στη δοτική πληθυντικού προστίθεται -n: den Kindern (στα παιδιά). Το Kinder (παιδιά) δείχνει -er χωρίς αλλαγή φωνήεντος.\n\nΠληθυντικός με -e, -en/-n, -er, -s, χωρίς κατάληξη και με αλλαγή φωνήεντος:\n- der Tisch | die Tische | -e\n- die Frau | die Frauen | -en\n- die Blume | die Blumen | -n\n- das Buch | die Bücher | -er με αλλαγή φωνήεντος\n- der Mann | die Männer | -er με αλλαγή φωνήεντος\n- das Kind | die Kinder | -er\n- das Auto | die Autos | -s\n- das Handy | die Handys | -s\n- der Lehrer | die Lehrer | χωρίς κατάληξη\n- das Fenster | die Fenster | χωρίς κατάληξη\n- das Mädchen | die Mädchen | χωρίς κατάληξη\n- der Apfel | die Äpfel | αλλαγή φωνήεντος\n- der Bruder | die Brüder | αλλαγή φωνήεντος\n- der Vater | die Väter | αλλαγή φωνήεντος\n- die Hand | die Hände | αλλαγή φωνήεντος και -e\n- die Straße | die Straßen | -n\n- der Bus | die Busse | -e με διπλασιασμό του s\n- die Toilette | die Toiletten | -n\n- der Kühlschrank | die Kühlschränke | -e με αλλαγή φωνήεντος\n- die Mannschaft | die Mannschaften | -en\n- das Frühstück | die Frühstücke | -e"
+   },
+   "contrast": {
+    "el": "Ο ελληνικός πληθυντικός σχηματίζεται με -οι/-ες/-α· ο γερμανικός με -e/-en/-er/-s, συχνά με αλλαγή φωνήεντος (Umlaut)."
+   },
+   "examples": [
+    {
+     "l1": "Έχω δύο βιβλία.",
+     "l2": "Ich habe zwei Bücher.",
+     "hint": {
+      "el": "πληθυντικός: Bücher"
+     }
+    },
+    {
+     "l1": "Οι γυναίκες δουλεύουν εδώ.",
+     "l2": "Die Frauen arbeiten hier.",
+     "hint": {
+      "el": "πληθυντικός: die Frauen"
+     }
+    },
+    {
+     "l1": "Τα παιδιά παίζουν στον κήπο.",
+     "l2": "Die Kinder spielen im Garten.",
+     "hint": {
+      "el": "πληθυντικός: Kinder"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "die Tischen",
+    "correct": "die Tische",
+    "why": {
+     "el": "Η κατάληξη της δοτικής δεν μπαίνει στην ονομαστική: 'die Tischen' είναι λάθος, σωστό είναι 'die Tische'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο πληθυντικός του Buch;"
+    },
+    "solution": "die Bücher"
+   },
+   "tags": [
+    "plural",
+    "nomen",
+    "endungen"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_004",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 50,
+   "title": {
+    "el": "Οι τέσσερις πτώσεις"
+   },
+   "summary": {
+    "el": "Τα γερμανικά έχουν τέσσερις πτώσεις που φαίνονται στο άρθρο και δηλώνουν τον ρόλο του ουσιαστικού."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν ονομαστική, γενική, αιτιατική και κλητική, αλλά δεν έχουν δοτική: το έμμεσο αντικείμενο δηλώνεται με γενική, το βιβλίο του Γιάννη, ή με σε και αιτιατική. Τα γερμανικά έχουν τέσσερις πτώσεις χωρίς κλητική: ονομαστική για το υποκείμενο, αιτιατική για το άμεσο αντικείμενο, δοτική για το έμμεσο και γενική για την κατοχή. Οι ερωτήσεις είναι wer? was? (ποιος; τι;), wen? was? (ποιον; τι;), wem? (σε ποιον;) και wessen? (τίνος;). Οι αλλαγές φαίνονται στο άρθρο: der Tisch (το τραπέζι) γίνεται den Tisch, dem Tisch, des Tisches. Ο πληθυντικός δίνει die Tische, die Tische, den Tischen με -n και der Tische. Οι πτώσεις αλλάζουν μορφές, όχι τη σειρά: το κλιμένο ρήμα μένει δεύτερο, ενώ στα ελληνικά η σειρά είναι ελεύθερη.\n\nΟι τέσσερις πτώσεις στον ενικό με τις ερωτήσεις τους:\n- Ονομαστική | wer? was? (ποιος; τι;) | der Tisch | die Frau | das Buch\n- Αιτιατική | wen? was? (ποιον; τι;) | den Tisch | die Frau | das Buch\n- Δοτική | wem? (σε ποιον;) | dem Tisch | der Frau | dem Buch\n- Γενική | wessen? (τίνος;) | des Tisches | der Frau | des Buches"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά δείχνουν την πτώση σε όλα τα γένη· στα γερμανικά η πτώση φαίνεται καθαρά κυρίως στο αρσενικό άρθρο."
+   },
+   "examples": [
+    {
+     "l1": "Ο άντρας διαβάζει ένα βιβλίο.",
+     "l2": "Der Mann liest ein Buch.",
+     "hint": {
+      "el": "ονομαστική: der Mann"
+     }
+    },
+    {
+     "l1": "Δίνω στο παιδί ένα βιβλίο.",
+     "l2": "Ich gebe dem Kind ein Buch.",
+     "hint": {
+      "el": "δοτική: dem Kind"
+     }
+    },
+    {
+     "l1": "Βλέπω τον άντρα.",
+     "l2": "Ich sehe den Mann.",
+     "hint": {
+      "el": "αιτιατική: den Mann"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich helfe den Mann",
+    "correct": "Ich helfe dem Mann",
+    "why": {
+     "el": "Η δοτική δεν αντικαθίσταται από αιτιατική: 'Ich helfe den Mann' είναι λάθος, σωστό είναι 'Ich helfe dem Mann'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Με ποια ερώτηση βρίσκεις τη δοτική;"
+    },
+    "solution": "wem? (δοτική)"
+   },
+   "tags": [
+    "kasus",
+    "nominativ",
+    "akkusativ",
+    "dativ",
+    "genitiv"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_005",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 60,
+   "title": {
+    "el": "Αιτιατική: der γίνεται den"
+   },
+   "summary": {
+    "el": "Στην αιτιατική μόνο το αρσενικό αλλάζει άρθρο, το θηλυκό και το ουδέτερο μένουν ίδια."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αλλάζουν άρθρο σε όλα τα γένη: ο άντρας γίνεται τον άντρα, η γυναίκα γίνεται τη γυναίκα. Τα γερμανικά αλλάζουν μόνο το αρσενικό: der Mann γίνεται den Mann, όπως ο γίνεται τον. Έτσι λέμε Ich sehe den Mann (Βλέπω τον άντρα). Το ίδιο κάνουν ein (ένας), kein (κανένας) και mein (δικός μου): einen Bruder (έναν αδελφό), keinen Hund (κανέναν σκύλο), meinen Vater (τον πατέρα μου). Το θηλυκό και το ουδέτερο δεν αλλάζουν: Ich kenne die Frau (Γνωρίζω τη γυναίκα), Ich lese das Buch (Διαβάζω το βιβλίο), ενώ στα ελληνικά η γίνεται την. Ο πληθυντικός μένει die: die Kinder (τα παιδιά). Μετά από haben και es gibt η αιτιατική είναι υποχρεωτική.\n\nΑιτιατική: αλλαγή μόνο στο αρσενικό, σε άρθρο, άρνηση και κτητικό:\n- Αρσενικό οριστικό | der Mann | den Mann | Ich sehe den Mann.\n- Αρσενικό αόριστο | ein Mann | einen Mann | Ich kenne einen Mann.\n- Αρσενικό άρνηση | kein Mann | keinen Mann | Ich kenne keinen Mann.\n- Κτητικό αρσενικό | mein Vater | meinen Vater | Ich besuche meinen Vater.\n- Θηλυκό | die Frau | die Frau | Ich kenne die Frau.\n- Ουδέτερο | das Buch | das Buch | Ich lese das Buch.\n- Πληθυντικός | die Kinder | die Kinder | Ich sehe die Kinder.\n- Αρσενικό άλλο ουσιαστικό | der Bruder | den Bruder | Ich frage den Bruder."
+   },
+   "contrast": {
+    "el": "Στα ελληνικά η αιτιατική έχει δικό της τύπο σε όλα τα γένη· στα γερμανικά αλλάζει μόνο το αρσενικό (der → den, ein → einen, mein → meinen)."
+   },
+   "examples": [
+    {
+     "l1": "Βλέπω τον άντρα.",
+     "l2": "Ich sehe den Mann.",
+     "hint": {
+      "el": "αιτιατική: den Mann"
+     }
+    },
+    {
+     "l1": "Έχω έναν αδελφό.",
+     "l2": "Ich habe einen Bruder.",
+     "hint": {
+      "el": "αιτιατική: einen Bruder"
+     }
+    },
+    {
+     "l1": "Διαβάζω το βιβλίο.",
+     "l2": "Ich lese das Buch.",
+     "hint": {
+      "el": "ουδέτερο: das Buch"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe der Mann",
+    "correct": "Ich sehe den Mann",
+    "why": {
+     "el": "Το αρσενικό δεν μένει στην ονομαστική: 'Ich sehe der Mann' είναι λάθος, σωστό είναι 'Ich sehe den Mann'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια γένη αλλάζουν μορφή στην αιτιατική;"
+    },
+    "solution": "μόνο το αρσενικό: den Mann, einen Mann, keinen Mann, meinen Vater"
+   },
+   "tags": [
+    "akkusativ",
+    "artikel",
+    "possessiv"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_006",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 70,
+   "title": {
+    "el": "Δοτική: dem, der, dem, den"
+   },
+   "summary": {
+    "el": "Η δοτική δηλώνει το έμμεσο αντικείμενο και αλλάζει τα άρθρα σε dem, der, dem, den με -n στον πληθυντικό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά δεν έχουν δοτική: λένε βοηθάω τον άντρα με αιτιατική ή δίνω του Γιάννη με γενική. Τα γερμανικά απαιτούν δοτική: Ich helfe dem Mann (Βοηθάω τον άντρα), Ich danke der Frau (Ευχαριστώ τη γυναίκα), Ich gebe dem Kind ein Buch (Δίνω στο παιδί ένα βιβλίο). Τα άρθρα γίνονται dem για αρσενικό και ουδέτερο, der για θηλυκό και den στον πληθυντικό, όπου το ουσιαστικό παίρνει -n: den Kindern (στα παιδιά), den Freunden (στους φίλους). Μερικά ρήματα ζητούν πάντα δοτική: helfen (βοηθάω), danken (ευχαριστώ), gefallen (αρέσω), gehören (ανήκω), antworten (απαντάω). Και οι προθέσεις mit, nach, aus, bei, von, zu, seit θέλουν δοτική.\n\nΔοτική: dem, der, dem και den με -n στο ουσιαστικό του πληθυντικού:\n- Αρσενικό | der Mann | dem Mann | Ich helfe dem Mann.\n- Θηλυκό | die Frau | der Frau | Ich danke der Frau.\n- Ουδέτερο | das Kind | dem Kind | Ich gebe dem Kind ein Buch.\n- Πληθυντικός | die Kinder | den Kindern | Ich helfe den Kindern.\n- Πληθυντικός | die Freunde | den Freunden | Ich danke den Freunden.\n- Αρσενικό αόριστο | ein Freund | einem Freund | Ich helfe einem Freund.\n- Θηλυκό αόριστο | eine Frau | einer Frau | Ich danke einer Frau.\n- Κτητικό αρσενικό | mein Bruder | meinem Bruder | Ich helfe meinem Bruder."
+   },
+   "contrast": {
+    "el": "Η γερμανική δοτική αντιστοιχεί συχνά σε ελληνική γενική ή σε-φράση· τα άρθρα γίνονται dem/der/dem/den και ο πληθυντικός παίρνει -n."
+   },
+   "examples": [
+    {
+     "l1": "Βοηθάω τον άντρα.",
+     "l2": "Ich helfe dem Mann.",
+     "hint": {
+      "el": "δοτική: dem Mann"
+     }
+    },
+    {
+     "l1": "Ευχαριστώ τη γυναίκα.",
+     "l2": "Ich danke der Frau.",
+     "hint": {
+      "el": "ρήμα με δοτική: danken"
+     }
+    },
+    {
+     "l1": "Δίνω στα παιδιά ένα βιβλίο.",
+     "l2": "Ich gebe den Kindern ein Buch.",
+     "hint": {
+      "el": "πληθυντικός: den Kindern"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich helfe den Mann / mit den Freund",
+    "correct": "Ich helfe dem Mann / mit dem Freund",
+    "why": {
+     "el": "Μετά τα ρήματα και τις προθέσεις με δοτική η αιτιατική είναι λάθος: 'Ich helfe den Mann' και 'mit den Freund' αντί για 'Ich helfe dem Mann' και 'mit dem Freund'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια κατάληξη παίρνει το ουσιαστικό στη δοτική πληθυντικού;"
+    },
+    "solution": "-n: den Kindern"
+   },
+   "tags": [
+    "dativ",
+    "artikel",
+    "plural"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_007",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 80,
+   "title": {
+    "el": "Γενική: des και der, von με δοτική"
+   },
+   "summary": {
+    "el": "Η γενική δηλώνει κατοχή με des ή der, αλλά στην ομιλία χρησιμοποιείται συχνά von με δοτική."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν γενική για την κατοχή: το βιβλίο του Γιάννη. Τα γερμανικά έχουν επίσης γενική, με άρθρο des για αρσενικό και ουδέτερο και der για θηλυκό και πληθυντικό: das Buch des Mannes (το βιβλίο του άντρα), die Tasche der Frau (η τσάντα της γυναίκας), das Spielzeug des Kindes (το παιχνίδι του παιδιού), die Bücher der Kinder (τα βιβλία των παιδιών). Το αρσενικό και το ουδέτερο παίρνουν -s ή -es: des Mannes, des Buches. Στην καθημερινή ομιλία προτιμάται von (από) με δοτική: das Buch vom Mann (το βιβλίο του άντρα). Στα ονόματα η κατοχή μπαίνει μπροστά με -s και χωρίς άρθρο: Annas Buch (το βιβλίο της Άννας), Peters Auto (το αυτοκίνητο του Πέτρου).\n\nΓενική με des και der, εναλλακτικά von με δοτική και -s στα ονόματα:\n- Αρσενικό | der Mann | des Mannes | das Buch des Mannes\n- Θηλυκό | die Frau | der Frau | die Tasche der Frau\n- Ουδέτερο | das Kind | des Kindes | das Spielzeug des Kindes\n- Πληθυντικός | die Kinder | der Kinder | die Bücher der Kinder\n- Ομιλία με von | der Mann | vom Mann | das Buch vom Mann\n- Όνομα | Anna | Annas | Annas Buch"
+   },
+   "contrast": {
+    "el": "Η ελληνική γενική δηλώνεται με άρθρο και κατάληξη· η γερμανική με des/der ή στον λόγο με von + δοτική."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό είναι το βιβλίο της Άννας.",
+     "l2": "Das ist Annas Buch.",
+     "hint": {
+      "el": "όνομα με -s: Annas"
+     }
+    },
+    {
+     "l1": "Η τσάντα της γυναίκας είναι καινούργια.",
+     "l2": "Die Tasche der Frau ist neu.",
+     "hint": {
+      "el": "γενική θηλυκού: der Frau"
+     }
+    },
+    {
+     "l1": "Το αυτοκίνητο του Πέτρου είναι παλιό.",
+     "l2": "Peters Auto ist alt.",
+     "hint": {
+      "el": "όνομα με -s: Peters"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "das Buch des Mann",
+    "correct": "das Buch des Mannes",
+    "why": {
+     "el": "Στη γενική το αρσενικό ξεχνά συχνά το -s: 'das Buch des Mann' είναι λάθος, σωστό είναι 'das Buch des Mannes'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο άρθρο γενικής παίρνει το θηλυκό;"
+    },
+    "solution": "der Frau"
+   },
+   "tags": [
+    "genitiv",
+    "von",
+    "possessiv"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_006",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "el": "gefallen: Μου αρέσει στα γερμανικά"
+   },
+   "summary": {
+    "el": "Στο gefallen ο άνθρωπος μπαίνει σε δοτική και το πράγμα είναι υποκείμενο σε ονομαστική."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε Μου αρέσει το βιβλίο και Μου αρέσουν τα βιβλία: η γενική μου αντιστοιχεί στη γερμανική δοτική. Τα γερμανικά χρησιμοποιούν gefallen (αρέσω): Mir gefällt das Buch (Μου αρέσει το βιβλίο) και Mir gefallen die Bücher (Μου αρέσουν τα βιβλία). Το ρήμα συμφωνεί με το πράγμα και όχι με τον άνθρωπο, γι' αυτό έχουμε ενικό gefällt και πληθυντικό gefallen. Ερωτήσεις: Gefällt dir die Musik? (Σου αρέσει η μουσική;), Wie gefällt dir die Stadt? (Πώς σου φαίνεται η πόλη;). Στον παρακείμενο λέμε Das hat mir gefallen (Αυτό μου άρεσε). Οι δοτικές αντωνυμίες είναι mir, dir, ihm, ihr, uns, euch, ihnen.\n\ngefallen (αρέσω) με δοτική αντωνυμία, ενικός gefällt και πληθυντικός gefallen:\n- ich | mir | Mir gefällt das Buch.\n- du | dir | Dir gefällt die Musik.\n- er | ihm | Ihm gefallen die Bücher.\n- sie (ενικός) | ihr | Ihr gefällt die Stadt.\n- wir | uns | Uns gefällt das Haus.\n- ihr | euch | Euch gefallen die Bücher.\n- sie (πληθυντικός) | ihnen | Ihnen gefällt die Wohnung."
+   },
+   "contrast": {
+    "el": "Στα ελληνικά το «μου αρέσει» λέγεται με ρήμα στο τρίτο πρόσωπο· στα γερμανικά το πρόσωπο είναι σε δοτική (mir) και το πράγμα υποκείμενο σε ονομαστική."
+   },
+   "examples": [
+    {
+     "l1": "Μου αρέσει το βιβλίο.",
+     "l2": "Mir gefällt das Buch.",
+     "hint": {
+      "el": "ενικός: mir gefällt"
+     }
+    },
+    {
+     "l1": "Μου αρέσουν τα βιβλία.",
+     "l2": "Mir gefallen die Bücher.",
+     "hint": {
+      "el": "πληθυντικός: mir gefallen"
+     }
+    },
+    {
+     "l1": "Σου αρέσει η μουσική;",
+     "l2": "Gefällt dir die Musik?",
+     "hint": {
+      "el": "ερώτηση: gefällt dir"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Mir gefällt die Bücher / Ich gefalle das Buch",
+    "correct": "Mir gefallen die Bücher / Mir gefällt das Buch",
+    "why": {
+     "el": "Το ρήμα δεν συμφωνεί με τον άνθρωπο: 'Mir gefällt die Bücher' και 'Ich gefalle das Buch' είναι λάθος, σωστό είναι 'Mir gefallen die Bücher' και 'Mir gefällt das Buch'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε χρησιμοποιείς gefallen αντί για gefällt;"
+    },
+    "solution": "Mir gefallen die Bücher."
+   },
+   "tags": [
+    "gefallen",
+    "dativ",
+    "subjekt"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_010",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "el": "Κτητικά: mein, dein, sein, ihr"
+   },
+   "summary": {
+    "el": "Τα κτητικά μπαίνουν πριν από το ουσιαστικό και κλίνονται σύμφωνα με το γένος του ουσιαστικού."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν την κτητική αντωνυμία μετά το ουσιαστικό και άκλιτη: το βιβλίο μου, τον πατέρα μου. Τα γερμανικά τη βάζουν πριν και την κλίνουν: mein Buch (το βιβλίο μου), meine Wohnung (η κατοικία μου), meinen Vater (τον πατέρα μου). Οι μορφές κατά κάτοχο είναι mein (δικός μου), dein (δικός σου), sein (δικός του), ihr (δικός της), unser (δικός μας), euer (δικός σας), ihr (δικός τους) και ευγενικά Ihr (δικός σας), πάντα με κατάληξη ανά γένος. Η ευγενική μορφή γράφεται με κεφαλαίο: Ist das Ihr Buch? (Είναι αυτό το βιβλίο σας;). Η κατάληξη ακολουθεί το ουσιαστικό και όχι τον κάτοχο, γι' αυτό λέμε mein Buch αλλά meine Wohnung.\n\nΚτητικά ανά κάτοχο και γένος, η ευγενική μορφή με κεφαλαίο:\n- ich | mein | meine | mein | meine\n- du | dein | deine | dein | deine\n- er | sein | seine | sein | seine\n- sie (ενικός) | ihr | ihre | ihr | ihre\n- wir | unser | unsere | unser | unsere\n- ihr | euer | eure | euer | eure\n- sie (πληθυντικός) | ihr | ihre | ihr | ihre\n- Ευγενική μορφή | Ihr | Ihre | Ihr | Ihre"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά κτητικά συμφωνούν με τον κάτοχο· τα γερμανικά με το γένος και την πτώση του ουσιαστικού (mein/meine/meinen)."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο μου είναι καινούργιο.",
+     "l2": "Mein Buch ist neu.",
+     "hint": {
+      "el": "κτητικό πριν: mein Buch"
+     }
+    },
+    {
+     "l1": "Επισκέπτομαι τον πατέρα μου.",
+     "l2": "Ich besuche meinen Vater.",
+     "hint": {
+      "el": "αιτιατική: meinen Vater"
+     }
+    },
+    {
+     "l1": "Πού είναι η κατοικία σου;",
+     "l2": "Wo ist deine Wohnung?",
+     "hint": {
+      "el": "θηλυκό: deine Wohnung"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Buch mein",
+    "correct": "mein Buch",
+    "why": {
+     "el": "Το κτητικό δεν μπαίνει μετά το ουσιαστικό: 'Buch mein' είναι λάθος, σωστό είναι 'mein Buch'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή του mein ταιριάζει στο Wohnung;"
+    },
+    "solution": "meine Wohnung"
+   },
+   "tags": [
+    "possessiv",
+    "artikel",
+    "deklination"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_011",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "el": "Προσωπικές αντωνυμίες και ευγενικό Sie"
+   },
+   "summary": {
+    "el": "Οι αντωνυμίες είναι υποχρεωτικές, κλίνονται σε τρεις πτώσεις και η ευγενική μορφή είναι το Sie."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά παραλείπουν την αντωνυμία (μένω), τα γερμανικά την απαιτούν: ich wohne (εγώ μένω). Σε φίλο λες du με δεύτερο ενικό: du wohnst (μένεις). Σε πολλούς φίλους λες ihr με δεύτερο πληθυντικό: ihr wohnt (μένετε). Η ευγενική μορφή είναι το Sie (εσείς, ευγενικά), με κεφαλαίο για ενικό και πληθυντικό, και το ρήμα μένει σε τρίτο πληθυντικό: Sprechen Sie Deutsch? (Μιλάτε γερμανικά;). Με κεφαλαίο γράφονται και οι τύποι Ihnen (σε εσάς) και Ihr (δικός σας): Ich danke Ihnen (Σας ευχαριστώ), Ist das Ihr Buch? (Είναι αυτό το βιβλίο σας;). Στα ελληνικά η ευγένεια θέλει εσείς και δεύτερο πληθυντικό. Τα αντανακλαστικά θέλουν sich (αντανακλαστική αντωνυμία): Ich wasche mich (Πλένομαι), Ich freue mich (Χαίρομαι), ενώ τα ελληνικά έχουν παθητική κατάληξη.\n\nΠροσωπικές αντωνυμίες σε ονομαστική, αιτιατική και δοτική:\n- ich | mich | mir | Ich wasche mich.\n- du | dich | dir | Ich danke dir.\n- er | ihn | ihm | Ich sehe ihn.\n- sie (ενικός) | sie | ihr | Ich helfe ihr.\n- es | es | ihm | Ich gebe es ihm.\n- wir | uns | uns | Wir freuen uns.\n- ihr | euch | euch | Ich sehe euch.\n- sie (πληθυντικός) | sie | ihnen | Ich danke ihnen."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά παραλείπουν συχνά την αντωνυμία· τα γερμανικά τη χρειάζονται πάντα, και η ευγενική μορφή είναι πάντα Sie με ρήμα πληθυντικού."
+   },
+   "examples": [
+    {
+     "l1": "Μένεις στο Βερολίνο;",
+     "l2": "Wohnst du in Berlin?",
+     "hint": {
+      "el": "ανεπίσημα: du wohnst"
+     }
+    },
+    {
+     "l1": "Μιλάτε γερμανικά;",
+     "l2": "Sprechen Sie Deutsch?",
+     "hint": {
+      "el": "ευγενικά: Sie sprechen"
+     }
+    },
+    {
+     "l1": "Σας ευχαριστώ.",
+     "l2": "Ich danke Ihnen.",
+     "hint": {
+      "el": "ευγενικά: ich danke Ihnen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sie spricht Deutsch? / Spricht Sie Deutsch?",
+    "correct": "Sprechen Sie Deutsch?",
+    "why": {
+     "el": "Η ευγενική ερώτηση δεν κλίνεται σε τρίτο ενικό και δεν κρατά τη σειρά της κατάφασης: 'Sie spricht Deutsch?' και 'Spricht Sie Deutsch?' είναι λάθος, σωστό είναι 'Sprechen Sie Deutsch?'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια αντωνυμία χρησιμοποιείς σε άγνωστους ανθρώπους;"
+    },
+    "solution": "Sie (πάντα με πληθυντικό ρήμα: Sprechen Sie Deutsch?)"
+   },
+   "tags": [
+    "pronomen",
+    "personalpronomen",
+    "sie"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_012",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 40,
+   "title": {
+    "el": "Δεικτικά και αόριστα: dieser, jeder, welcher"
+   },
+   "summary": {
+    "el": "Τα δεικτικά και τα αόριστα κλίνονται κατά γένος, και το jeder υπάρχει μόνο στον ενικό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το αυτός, αυτή, αυτό, αλλά το κάθε μένει άκλιτο. Τα γερμανικά κλίνουν και τα δύο. Δεικτικό: dieser Mann (αυτός ο άντρας), diese Frau (αυτή η γυναίκα), dieses Buch (αυτό το βιβλίο), diese Bücher (αυτά τα βιβλία). Το jeder (κάθε) έχει μόνο ενικό: jeder Tag (κάθε μέρα), jede Woche (κάθε εβδομάδα), jedes Kind (κάθε παιδί), ενώ το ελληνικό κάθε δεν αλλάζει ποτέ. Ερωτηματικό: welcher Tag (ποια μέρα), welche Frau (ποια γυναίκα), welches Buch (ποιο βιβλίο). Το alle (όλοι, όλα) χρησιμοποιείται κυρίως στον πληθυντικό: alle Kinder (όλα τα παιδιά). Η άρνηση kein (κανένας) κλίνεται το ίδιο: kein Mann, keine Frau, kein Buch, keine Kinder.\n\nΔεικτικά, αόριστα και ερωτηματικά κατά γένος, το jeder μόνο στον ενικό:\n- dieser | dieser Mann | diese Frau | dieses Buch | diese Bücher\n- jeder | jeder Tag | jede Woche | jedes Kind | χωρίς πληθυντικό\n- welcher | welcher Tag | welche Frau | welches Buch | welche Bücher\n- alle | alle Männer | alle Frauen | alle Kinder | alle Bücher\n- kein | kein Mann | keine Frau | kein Buch | keine Kinder"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά «αυτός/κάθε/ποιος» δεν κλίνονται τόσο έντονα· τα γερμανικά dieser/jeder/welcher αλλάζουν κατά γένος, πτώση και αριθμό."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό το βιβλίο είναι καινούργιο.",
+     "l2": "Dieses Buch ist neu.",
+     "hint": {
+      "el": "δεικτικό: dieses Buch"
+     }
+    },
+    {
+     "l1": "Κάθε παιδί παίρνει ένα βιβλίο.",
+     "l2": "Jedes Kind bekommt ein Buch.",
+     "hint": {
+      "el": "ουδέτερο: jedes Kind"
+     }
+    },
+    {
+     "l1": "Ποια μέρα είναι σήμερα;",
+     "l2": "Welcher Tag ist heute?",
+     "hint": {
+      "el": "ερωτηματικό: welcher Tag"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "jeder Frau",
+    "correct": "jede Frau",
+    "why": {
+     "el": "Το κάθε δεν μένει άκλιτο όπως στα ελληνικά: 'jeder Frau' είναι λάθος, σωστό είναι 'jede Frau'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Γιατί λέμε jedes Kind και όχι jeder Kind;"
+    },
+    "solution": "jedes Kind (ουδέτερο)"
+   },
+   "tags": [
+    "demonstrativ",
+    "indefinit",
+    "frageartikel"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_008",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "el": "Επίθετα μετά τα der, die, das"
+   },
+   "summary": {
+    "el": "Μετά το οριστικό άρθρο το επίθετο παίρνει -e ή -en, ανάλογα με την πτώση και τον αριθμό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το επίθετο μαζί με το ουσιαστικό: ο καλός άνθρωπος, τον καλό άνθρωπο. Τα γερμανικά κάνουν το ίδιο, αλλά η κατάληξη εξαρτάται από το άρθρο. Μετά τα der, die, das η κλίση είναι αδύναμη: der neue Mann (ο καινούργιος άντρας), die neue Frau (η καινούργια γυναίκα), das neue Buch (το καινούργιο βιβλίο), die neuen Bücher (τα καινούργια βιβλία). Στην ονομαστική ενικού η κατάληξη είναι -e, αλλιώς σχεδόν πάντα -en: den neuen Mann στην αιτιατική, dem neuen Mann στη δοτική αρσενικού, der neuen Frau στη δοτική θηλυκού, dem neuen Buch στη δοτική ουδετέρου, den neuen Büchern στη δοτική πληθυντικού. Το άρθρο δείχνει ήδη το γένος, γι' αυτό το επίθετο δεν το επαναλαμβάνει.\n\nΑδύναμη κλίση του neu (καινούργιος) μετά το οριστικό άρθρο:\n- Αρσενικό | der neue Mann | den neuen Mann | dem neuen Mann\n- Θηλυκό | die neue Frau | die neue Frau | der neuen Frau\n- Ουδέτερο | das neue Buch | das neue Buch | dem neuen Buch\n- Πληθυντικός | die neuen Bücher | die neuen Bücher | den neuen Büchern"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά επίθετα παίρνουν κατάληξη -ος/-η/-ο· μετά το γερμανικό οριστικό άρθρο το επίθετο παίρνει μόνο -e ή -en (αδύναμη κλίση)."
+   },
+   "examples": [
+    {
+     "l1": "Ο καινούργιος άντρας δουλεύει εδώ.",
+     "l2": "Der neue Mann arbeitet hier.",
+     "hint": {
+      "el": "αδύναμη κλίση: der neue Mann"
+     }
+    },
+    {
+     "l1": "Βλέπω τον καινούργιο άντρα.",
+     "l2": "Ich sehe den neuen Mann.",
+     "hint": {
+      "el": "αιτιατική: den neuen Mann"
+     }
+    },
+    {
+     "l1": "Τα καινούργια βιβλία είναι στο τραπέζι.",
+     "l2": "Die neuen Bücher liegen auf dem Tisch.",
+     "hint": {
+      "el": "πληθυντικός: die neuen Bücher"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "der neuen Mann / die neue Mann",
+    "correct": "der neue Mann",
+    "why": {
+     "el": "Στην ονομαστική το επίθετο δεν παίρνει -en και το γένος δεν αλλάζει: 'der neuen Mann' και 'die neue Mann' είναι λάθος, σωστό είναι 'der neue Mann'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια κατάληξη παίρνει το επίθετο στη δοτική μετά το άρθρο;"
+    },
+    "solution": "-en (dem neuen Mann)"
+   },
+   "tags": [
+    "adjektiv",
+    "deklination",
+    "artikel"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_009",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "el": "Επίθετα μετά το ein και χωρίς άρθρο"
+   },
+   "summary": {
+    "el": "Όταν το άρθρο δεν δείχνει γένος, το επίθετο το αναλαμβάνει με τις καταλήξεις -er, -e, -es."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά το επίθετο δείχνει πάντα το γένος: ένας καλός άνθρωπος. Στα γερμανικά συμβαίνει το ίδιο όταν το άρθρο δεν δείχνει γένος. Μετά το ein (ένας) έχουμε ein neuer Mann (ένας καινούργιος άντρας), eine neue Frau (μία καινούργια γυναίκα), ein neues Buch (ένα καινούργιο βιβλίο), ενώ ο πληθυντικός της άρνησης δίνει keine neuen Bücher (καθόλου καινούργια βιβλία). Χωρίς άρθρο το επίθετο δείχνει μόνο του το γένος: kalter Kaffee (κρύος καφές), frische Milch (φρέσκο γάλα), kaltes Wasser (κρύο νερό), frische Bücher (φρέσκα βιβλία). Μετά το οριστικό άρθρο όμως αρκεί -e ή -en, γιατί το γένος φαίνεται ήδη στο άρθρο.\n\nΚαταλήξεις επιθέτου μετά το ein, μετά το kein και χωρίς άρθρο:\n- Αρσενικό | ein neuer Mann | kein neuer Mann | kalter Kaffee\n- Θηλυκό | eine neue Frau | keine neue Frau | frische Milch\n- Ουδέτερο | ein neues Buch | kein neues Buch | kaltes Wasser\n- Πληθυντικός | χωρίς άρθρο: neue Bücher | keine neuen Bücher | frische Bücher"
+   },
+   "contrast": {
+    "el": "Όταν το άρθρο δεν δείχνει γένος (ein/kein/χωρίς άρθρο), το γερμανικό επίθετο αναλαμβάνει το ίδιο την κατάληξη -er/-e/-es."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα καινούργιο βιβλίο.",
+     "l2": "Ich habe ein neues Buch.",
+     "hint": {
+      "el": "ουδέτερο: ein neues Buch"
+     }
+    },
+    {
+     "l1": "Πίνω φρέσκο γάλα.",
+     "l2": "Ich trinke frische Milch.",
+     "hint": {
+      "el": "χωρίς άρθρο: frische Milch"
+     }
+    },
+    {
+     "l1": "Δεν έχω καινούργια βιβλία.",
+     "l2": "Ich habe keine neuen Bücher.",
+     "hint": {
+      "el": "πληθυντικός: keine neuen Bücher"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "ein neue Frau",
+    "correct": "eine neue Frau",
+    "why": {
+     "el": "Το επίθετο δεν μένει άκλιτο: 'ein neue Frau' είναι λάθος, σωστό είναι 'eine neue Frau'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια κατάληξη δείχνει το αρσενικό μετά το ein;"
+    },
+    "solution": "-er (ein neuer Mann)"
+   },
+   "tags": [
+    "adjektiv",
+    "deklination",
+    "ein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_004",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "el": "Σύγκριση: größer als, am größten"
+   },
+   "summary": {
+    "el": "Ο συγκριτικός σχηματίζεται με -er και ο υπερθετικός με am -sten, με als για ανισότητα και wie για ισότητα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά σχηματίζουν σύγκριση με περισσότερο ή με -τερος και χρησιμοποιούν από: μεγαλύτερο από. Τα γερμανικά προσθέτουν -er, συχνά με αλλαγή φωνήεντος: schneller (πιο γρήγορος), neuer (πιο καινούργιος), größer (πιο μεγάλος), älter (πιο ηλικιωμένος), kleiner (πιο μικρός). Ο υπερθετικός είναι am -sten: am schnellsten (ο πιο γρήγορος), am größten, am ältesten, ή με άρθρο: der größte (ο μεγαλύτερος). Ανώμαλα είναι gut, besser, am besten (καλός, καλύτερος, ο καλύτερος), viel, mehr, am meisten (πολύ, περισσότερο) και gern, lieber, am liebsten (ευχάριστα, προτιμότερα). Ανισότητα με als (παρά): Berlin ist größer als Bern (Το Βερολίνο είναι μεγαλύτερο από τη Βέρνη). Ισότητα με so ... wie (τόσο ... όσο): Er ist so groß wie ich (Είναι τόσο ψηλός όσο εγώ). Διπλή βαθμολογία δεν υπάρχει.\n\nΣυγκριτικός με -er και υπερθετικός με am -sten, με ανώμαλους τύπους:\n- schnell | schneller | am schnellsten\n- neu | neuer | am neuesten\n- groß | größer | am größten\n- klein | kleiner | am kleinsten\n- alt | älter | am ältesten\n- gut | besser | am besten\n- viel | mehr | am meisten\n- gern | lieber | am liebsten\n- hoch | höher | am höchsten"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά σχηματίζουν συγκριτικό με «πιο» και υπερθετικό με «ο πιο»· τα γερμανικά με -er / am -sten, με als για ανισότητα και wie για ισότητα."
+   },
+   "examples": [
+    {
+     "l1": "Το Βερολίνο είναι μεγαλύτερο από τη Βέρνη.",
+     "l2": "Berlin ist größer als Bern.",
+     "hint": {
+      "el": "ανισότητα: größer als"
+     }
+    },
+    {
+     "l1": "Είναι τόσο ψηλός όσο εγώ.",
+     "l2": "Er ist so groß wie ich.",
+     "hint": {
+      "el": "ισότητα: so groß wie"
+     }
+    },
+    {
+     "l1": "Προτιμώ να πίνω καφέ.",
+     "l2": "Ich trinke lieber Kaffee.",
+     "hint": {
+      "el": "προτίμηση: lieber"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "größer wie / so groß als / mehr größer",
+    "correct": "größer als / so groß wie",
+    "why": {
+     "el": "Το als και το wie δεν μπερδεύονται και δεν υπάρχει διπλή βαθμολογία: 'größer wie', 'so groß als' και 'mehr größer' είναι λάθος, σωστό είναι 'größer als' και 'so groß wie'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια λέξη χρησιμοποιείς μετά τον συγκριτικό για ανισότητα;"
+    },
+    "solution": "als (Berlin ist größer als Bern.)"
+   },
+   "tags": [
+    "komparativ",
+    "superlativ",
+    "als_wie"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "el": "Προθέσεις τόπου: δοτική ή αιτιατική"
+   },
+   "summary": {
+    "el": "Οι in, an, auf και οι συγγενείς τους παίρνουν δοτική για τόπο και αιτιατική για κατεύθυνση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε είμαι στο σπίτι και πάω στο σπίτι με την ίδια πρόθεση και αιτιατική, και το πού καλύπτει τόπο και κατεύθυνση. Τα γερμανικά ξεχωρίζουν: οι in, an, auf, unter, über, vor, hinter, neben, zwischen παίρνουν δοτική στην ερώτηση Wo? (πού;) και αιτιατική στην ερώτηση Wohin? (προς τα πού;). Ich bin in der Schule (Είμαι στο σχολείο) αλλά Ich gehe in die Schule (Πηγαίνω στο σχολείο). Das Buch liegt auf dem Tisch (Το βιβλίο είναι στο τραπέζι) αλλά Ich lege das Buch auf den Tisch (Βάζω το βιβλίο στο τραπέζι). Die Katze ist unter dem Tisch (Η γάτα είναι κάτω από το τραπέζι) αλλά Die Katze läuft unter den Tisch (Η γάτα πάει κάτω από το τραπέζι). Συχνές συγχωνεύσεις: im (μέσα), am (στο), ans (προς το), π.χ. am Fenster (στο παράθυρο) και ans Fenster (προς το παράθυρο).\n\nΊδια πρόθεση, άλλη πτώση: Wo με δοτική, Wohin με αιτιατική:\n- Wo? (πού;) | in με δοτική | Ich bin in der Schule.\n- Wohin? (προς τα πού;) | in με αιτιατική | Ich gehe in die Schule.\n- Wo? (πού;) | auf με δοτική | Das Buch liegt auf dem Tisch.\n- Wohin? (προς τα πού;) | auf με αιτιατική | Ich lege das Buch auf den Tisch.\n- Wo? (πού;) | unter με δοτική | Die Katze ist unter dem Tisch.\n- Wohin? (προς τα πού;) | unter με αιτιατική | Die Katze läuft unter den Tisch.\n- Wo? (πού;) | an με δοτική, am | Ich stehe am Fenster.\n- Wohin? (προς τα πού;) | an με αιτιατική, ans | Ich gehe ans Fenster.\n- Wo? (πού;) | in με δοτική, im | Wir sind im Supermarkt.\n- Wohin? (προς τα πού;) | in με αιτιατική, ins | Wir gehen ins Restaurant."
+   },
+   "contrast": {
+    "el": "Στα ελληνικά η ίδια πρόθεση (σε) καλύπτει τόπο και κατεύθυνση· στα γερμανικά αλλάζει η πτώση: δοτική για Wo, αιτιατική για Wohin."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι στο σχολείο.",
+     "l2": "Ich bin in der Schule.",
+     "hint": {
+      "el": "τόπος: in der Schule"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στο σχολείο.",
+     "l2": "Ich gehe in die Schule.",
+     "hint": {
+      "el": "κατεύθυνση: in die Schule"
+     }
+    },
+    {
+     "l1": "Βάζω το βιβλίο στο τραπέζι.",
+     "l2": "Ich lege das Buch auf den Tisch.",
+     "hint": {
+      "el": "κατεύθυνση: auf den Tisch"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe in der Schule / Ich bin in die Schule",
+    "correct": "Ich gehe in die Schule / Ich bin in der Schule",
+    "why": {
+     "el": "Ο τόπος και η κατεύθυνση δεν μπερδεύονται: 'Ich gehe in der Schule' και 'Ich bin in die Schule' είναι λάθος, σωστό είναι 'Ich gehe in die Schule' και 'Ich bin in der Schule'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πτώση ζητά η ερώτηση Wohin;"
+    },
+    "solution": "αιτιατική (Ich gehe in die Schule.)"
+   },
+   "tags": [
+    "praepositionen",
+    "wechselpraepositionen",
+    "dativ",
+    "akkusativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "el": "Προθέσεις με αιτιατική"
+   },
+   "summary": {
+    "el": "Οι für, ohne, gegen, um, durch και bis ζητούν πάντα αιτιατική, όπως και οι ελληνικές αντίστοιχες."
+   },
+   "explanation": {
+    "el": "Εδώ τα ελληνικά βοηθούν: για, χωρίς, ενάντια, γύρω, μέσα από και μέχρι συντάσσονται επίσης με αιτιατική. Το ίδιο και τα γερμανικά für (για), ohne (χωρίς), gegen (ενάντια, κατά), um (γύρω, στις), durch (μέσα από), bis (μέχρι). Έτσι λέμε für den Vater (για τον πατέρα), ohne den Bruder (χωρίς τον αδελφό), gegen den Baum (ενάντια στο δέντρο), um den Tisch (γύρω από το τραπέζι), durch den Park (μέσα από το πάρκο). Το αρσενικό αλλάζει όπως στην αιτιατική: den, einen, keinen, meinen. Το bis σε χρόνους και στάσεις μπαίνει συχνά χωρίς άρθρο: bis Montag (μέχρι τη Δευτέρα). Η πτώση δεν γίνεται ποτέ δοτική, όποια και αν είναι η σημασία.\n\nΠροθέσεις που ζητούν πάντα αιτιατική:\n- für | για | Das ist für den Vater.\n- ohne | χωρίς | Ich komme ohne den Bruder.\n- gegen | ενάντια, κατά | Das Auto fährt gegen den Baum.\n- um | γύρω από | Wir sitzen um den Tisch.\n- durch | μέσα από | Wir gehen durch den Park.\n- bis | μέχρι | Ich arbeite bis Montag.\n- für με αντωνυμία | για | Das ist für mich.\n- ohne με κτητικό | χωρίς | Ich gehe ohne meinen Freund."
+   },
+   "contrast": {
+    "el": "Οι ελληνικές προθέσεις «για/χωρίς/κατά» δεν δείχνουν πτώση· οι γερμανικές für/ohne/gegen/um/durch/bis ζητούν πάντα αιτιατική."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό είναι για τον πατέρα.",
+     "l2": "Das ist für den Vater.",
+     "hint": {
+      "el": "αιτιατική: für den Vater"
+     }
+    },
+    {
+     "l1": "Έρχομαι χωρίς τον αδελφό μου.",
+     "l2": "Ich komme ohne meinen Bruder.",
+     "hint": {
+      "el": "αιτιατική: ohne meinen Bruder"
+     }
+    },
+    {
+     "l1": "Περπατάμε μέσα από το πάρκο.",
+     "l2": "Wir gehen durch den Park.",
+     "hint": {
+      "el": "αιτιατική: durch den Park"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "für dem Vater",
+    "correct": "für den Vater",
+    "why": {
+     "el": "Μετά το für δεν μπαίνει δοτική: 'für dem Vater' είναι λάθος, σωστό είναι 'für den Vater'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πτώση ζητά πάντα το ohne;"
+    },
+    "solution": "αιτιατική (ohne den Bruder)"
+   },
+   "tags": [
+    "praepositionen",
+    "akkusativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "el": "Προθέσεις με δοτική"
+   },
+   "summary": {
+    "el": "Οι mit, nach, aus, bei, von, zu, seit και gegenüber ζητούν πάντα δοτική, όχι αιτιατική."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε με τον φίλο, από την Ελβετία, στον γιατρό με αιτιατική. Τα γερμανικά θέλουν δοτική: mit (με), nach (μετά, προς), aus (από), bei (σε, κοντά), von (από), zu (σε), seit (εδώ και), gegenüber (απέναντι). Έτσι λέμε mit dem Freund (με τον φίλο), nach der Arbeit (μετά τη δουλειά), aus der Schweiz (από την Ελβετία), bei der Arbeit (στη δουλειά), vom Mann (από τον άντρα), zum Freund (στον φίλο), zur Schule (στο σχολείο), seit einem Jahr (εδώ και ένα χρόνο), gegenüber dem Bahnhof (απέναντι από τον σταθμό). Οι συγχωνευμένοι τύποι είναι πολύ συχνοί: am, im, zum, zur, beim, vom, ins, ans. Πρόσεξε: zum και zur είναι δοτική, ενώ ins και ans είναι αιτιατική κατεύθυνσης.\n\nΠροθέσεις που ζητούν πάντα δοτική, με τους συγχωνευμένους τύπους:\n- mit | με | Ich gehe mit dem Freund.\n- nach | μετά, προς | Nach der Arbeit esse ich.\n- aus | από, καταγωγή | Ich komme aus der Schweiz.\n- bei | σε, κοντά | Ich bin bei der Arbeit.\n- von | από | Das ist ein Buch vom Mann.\n- zu | σε, στόχος | Ich gehe zum Arzt.\n- seit | εδώ και | Ich lerne seit einem Jahr Deutsch.\n- gegenüber | απέναντι | Die Apotheke liegt gegenüber dem Bahnhof.\n- zu με θηλυκό | σε | Ich gehe zur Schule.\n- bei ως beim | σε | Ich bin beim Arzt."
+   },
+   "contrast": {
+    "el": "Οι mit/nach/aus/bei/von/zu/seit/gegenüber ζητούν πάντα δοτική – όχι αιτιατική, όπως συχνά περιμένει ο ελληνόφωνος."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω με τον φίλο μου.",
+     "l2": "Ich gehe mit meinem Freund.",
+     "hint": {
+      "el": "δοτική: mit meinem Freund"
+     }
+    },
+    {
+     "l1": "Είμαι από την Ελλάδα.",
+     "l2": "Ich komme aus Griechenland.",
+     "hint": {
+      "el": "καταγωγή: aus Griechenland"
+     }
+    },
+    {
+     "l1": "Εδώ και δύο χρόνια μαθαίνω γερμανικά.",
+     "l2": "Ich lerne seit zwei Jahren Deutsch.",
+     "hint": {
+      "el": "δοτική: seit zwei Jahren"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "mit den Freund",
+    "correct": "mit dem Freund",
+    "why": {
+     "el": "Η αιτιατική των ελληνικών δεν μεταφέρεται: 'mit den Freund' είναι λάθος, σωστό είναι 'mit dem Freund'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πτώση ζητά το mit;"
+    },
+    "solution": "δοτική (mit dem Freund)"
+   },
+   "tags": [
+    "praepositionen",
+    "dativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_004",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 40,
+   "title": {
+    "el": "Προθέσεις χρόνου"
+   },
+   "summary": {
+    "el": "Ο χρόνος δηλώνεται με am για ημέρες, im για μήνες, um για ώρες και με seit, vor, in για διάρκειες."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν αιτιατική για τις ημέρες: τη Δευτέρα, και σε για τις ώρες: στις οκτώ. Τα γερμανικά έχουν σταθερές αντιστοιχίες: am Montag (τη Δευτέρα), am Wochenende (το Σαββατοκύριακο), am dritten Oktober (στις τρεις Οκτωβρίου), im Januar (τον Ιανουάριο), im Sommer (το καλοκαίρι), um acht Uhr (στις οκτώ). Για χρονικό διάστημα έχουμε von Montag bis Freitag (από Δευτέρα έως Παρασκευή) και seit zwei Jahren (εδώ και δύο χρόνια) με ενεστώτα, όπως το ελληνικό εδώ και. Το vor zwei Tagen (πριν δύο μέρες) θέλει παρελθοντικό χρόνο, το in zwei Tagen (σε δύο μέρες) μέλλον και το nach der Arbeit (μετά τη δουλειά) δείχνει σειρά. Οι am και im είναι δοτική, το um αιτιατική.\n\nΧρονικές εκφράσεις με την πτώση και τον χρόνο που τις συνοδεύει:\n- am Montag | τη Δευτέρα | δοτική, an dem | Am Montag arbeite ich.\n- am Wochenende | το Σαββατοκύριακο | δοτική | Am Wochenende schlafe ich lange.\n- am dritten Oktober | στις τρεις Οκτωβρίου | δοτική, τακτικό με -ten | Am dritten Oktober fahre ich nach Berlin.\n- im Januar | τον Ιανουάριο | δοτική, in dem | Im Januar ist es kalt.\n- im Sommer | το καλοκαίρι | δοτική | Im Sommer fahre ich nach Griechenland.\n- um acht Uhr | στις οκτώ | αιτιατική | Um acht Uhr frühstücke ich.\n- von Montag bis Freitag | από Δευτέρα έως Παρασκευή | von με δοτική, bis χωρίς άρθρο | Von Montag bis Freitag arbeite ich.\n- seit zwei Jahren | εδώ και δύο χρόνια | δοτική με ενεστώτα | Ich lerne seit zwei Jahren Deutsch.\n- vor zwei Tagen | πριν δύο μέρες | δοτική με παρελθόν | Vor zwei Tagen war ich in Bern.\n- in zwei Tagen | σε δύο μέρες | δοτική με μέλλον | In zwei Tagen fahre ich nach Berlin.\n- nach der Arbeit | μετά τη δουλειά | δοτική | Nach der Arbeit kaufe ich ein."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «τη Δευτέρα/τον Ιανουάριο» χωρίς πρόθεση· τα γερμανικά χρησιμοποιούν am/im/um με την αντίστοιχη πτώση."
+   },
+   "examples": [
+    {
+     "l1": "Το Σαββατοκύριακο κοιμάμαι πολύ.",
+     "l2": "Am Wochenende schlafe ich lange.",
+     "hint": {
+      "el": "ημέρες: am Wochenende"
+     }
+    },
+    {
+     "l1": "Στις οκτώ τρώω πρωινό.",
+     "l2": "Um acht Uhr frühstücke ich.",
+     "hint": {
+      "el": "ώρα: um acht Uhr"
+     }
+    },
+    {
+     "l1": "Πριν δύο μέρες ήμουν στη Βέρνη.",
+     "l2": "Vor zwei Tagen war ich in Bern.",
+     "hint": {
+      "el": "παρελθόν: vor zwei Tagen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "in Montag",
+    "correct": "am Montag",
+    "why": {
+     "el": "Οι ημέρες δεν μπαίνουν σε αιτιατική όπως στα ελληνικά: 'in Montag' είναι λάθος, σωστό είναι 'am Montag'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση χρησιμοποιείς για τις ώρες;"
+    },
+    "solution": "um (um acht Uhr)"
+   },
+   "tags": [
+    "praepositionen",
+    "zeit",
+    "am_im_um"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_005",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 50,
+   "title": {
+    "el": "Τόποι: nach, zu, bei, aus, in"
+   },
+   "summary": {
+    "el": "Η κατεύθυνση θέλει nach ή zu, ο τόπος bei ή in με δοτική και η καταγωγή aus ή von."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν σε με αιτιατική σχεδόν για όλα: πάω στο Βερολίνο, είμαι στον γιατρό, έρχομαι από την Ελβετία. Τα γερμανικά ξεχωρίζουν. Πόλεις και χώρες χωρίς άρθρο παίρνουν nach: nach Berlin (στο Βερολίνο), nach Deutschland (στη Γερμανία). Χώρες με άρθρο θέλουν in και αιτιατική: in die Schweiz (στην Ελβετία), in die Türkei (στην Τουρκία), in die USA (στις ΗΠΑ). Σε πρόσωπα λέμε zu: zum Arzt (στον γιατρό), zu Anna (στην Άννα), και για τόπο παραμονής bei: bei Anna (στην Άννα), bei der Arbeit (στη δουλειά). Το σπίτι έχει ειδικούς τύπους: zu Hause (στο σπίτι) για τόπο και nach Hause (προς το σπίτι) για κατεύθυνση. Η καταγωγή θέλει aus ή von με δοτική: aus Griechenland (από την Ελλάδα), von der Arbeit (από τη δουλειά).\n\nΚατεύθυνση, τόπος και καταγωγή με τη σωστή πρόθεση και πτώση:\n- Πόλη, κατεύθυνση | nach χωρίς άρθρο | Ich fahre nach Berlin.\n- Χώρα χωρίς άρθρο | nach χωρίς άρθρο | Ich fahre nach Deutschland.\n- Χώρα με άρθρο | in με αιτιατική | Ich fahre in die Schweiz.\n- Πρόσωπο, κατεύθυνση | zu με δοτική | Ich gehe zu Anna.\n- Γιατρός, κατεύθυνση | zu με δοτική, zum | Ich gehe zum Arzt.\n- Τόπος παραμονής | bei με δοτική | Ich bin bei Anna.\n- Σπίτι, τόπος | zu Hause | Ich bin zu Hause.\n- Σπίτι, κατεύθυνση | nach Hause | Ich gehe nach Hause.\n- Καταγωγή | aus με δοτική | Ich komme aus der Schweiz.\n- Προέλευση | von με δοτική | Ich komme von der Arbeit.\n- Πόλη, κίνηση μέσα | in με αιτιατική | Ich gehe in die Stadt."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν συχνά μία πρόθεση (σε)· τα γερμανικά διακρίνουν nach (πόλη/χώρα χωρίς άρθρο), in + αιτιατική, zu + δοτική και zu Hause/nach Hause."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στην Ελβετία.",
+     "l2": "Ich fahre in die Schweiz.",
+     "hint": {
+      "el": "χώρα: in die Schweiz"
+     }
+    },
+    {
+     "l1": "Είμαι στον γιατρό.",
+     "l2": "Ich bin beim Arzt.",
+     "hint": {
+      "el": "τόπος: beim Arzt"
+     }
+    },
+    {
+     "l1": "Πηγαίνω σπίτι.",
+     "l2": "Ich gehe nach Hause.",
+     "hint": {
+      "el": "κατεύθυνση: nach Hause"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "nach die Schweiz",
+    "correct": "in die Schweiz",
+    "why": {
+     "el": "Οι χώρες με άρθρο δεν παίρνουν nach: 'nach die Schweiz' είναι λάθος, σωστό είναι 'in die Schweiz'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια διαφορά υπάρχει μεταξύ zu Hause και nach Hause;"
+    },
+    "solution": "zu Hause = τόπος, nach Hause = κατεύθυνση"
+   },
+   "tags": [
+    "praepositionen",
+    "richtung",
+    "ort"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_005",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "el": "Σύνδεσμοι και δευτερεύουσες προτάσεις"
+   },
+   "summary": {
+    "el": "Οι und, aber, oder, denn δεν αλλάζουν τη σειρά, οι dass, weil, wenn, ob στέλνουν το ρήμα στο τέλος."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κρατούν μετά το ότι, επειδή, αν την κανονική σειρά: ξέρω ότι έρχεσαι σήμερα. Τα γερμανικά στέλνουν το κλιμένο ρήμα στο τέλος: Ich weiß, dass du heute kommst (Ξέρω ότι έρχεσαι σήμερα), Ich lerne Deutsch, weil ich in Bern arbeite (Μαθαίνω γερμανικά επειδή δουλεύω στη Βέρνη), Wenn ich Zeit habe, komme ich (Αν έχω χρόνο, έρχομαι), Ich weiß nicht, ob er kommt (Δεν ξέρω αν έρχεται). Οι σύνδεσμοι und (και), aber (αλλά), oder (ή), denn (γιατί) μετρούν ως θέση μηδέν και δεν αλλάζουν τη σειρά: Ich lerne Deutsch und arbeite in Bern. Μετά από άρνηση χρησιμοποιείται sondern (αλλά αντί): Ich trinke keinen Kaffee, sondern Tee (Δεν πίνω καφέ, αλλά τσάι). Πριν τα dass, weil, wenn, ob μπαίνει πάντα κόμμα, πριν τα und και oder όχι. Το χωριζόμενο πρόθεμα ενώνεται ξανά: dass ich um sieben Uhr aufstehe.\n\nΣύνδεσμοι στη θέση μηδέν και σύνδεσμοι με ρήμα στο τέλος:\n- und | θέση μηδέν, κανονική σειρά | Ich lerne Deutsch und arbeite in Bern.\n- aber | θέση μηδέν, αντίθεση | Ich bin müde, aber ich arbeite.\n- oder | θέση μηδέν, εναλλαγή | Kommst du heute oder kommst du morgen?\n- denn | θέση μηδέν, αιτία | Ich lerne Deutsch, denn ich arbeite in Bern.\n- sondern | μετά από άρνηση | Ich trinke keinen Kaffee, sondern Tee.\n- dass | ρήμα στο τέλος | Ich weiß, dass du kommst.\n- weil | ρήμα στο τέλος | Ich lerne Deutsch, weil ich in Bern arbeite.\n- wenn | ρήμα στο τέλος | Wenn ich Zeit habe, komme ich.\n- ob | ρήμα στο τέλος | Ich weiß nicht, ob er kommt.\n- dass με χωριζόμενο ρήμα | πρόθεμα και ρήμα μαζί στο τέλος | Ich weiß, dass ich um sieben Uhr aufstehe."
+   },
+   "contrast": {
+    "el": "Οι ελληνικοί σύνδεσμοι δεν αλλάζουν τη σειρά· στα γερμανικά οι und/aber/oder/denn κρατούν τη σειρά, ενώ οι dass/weil/wenn/ob στέλνουν το ρήμα στο τέλος."
+   },
+   "examples": [
+    {
+     "l1": "Ξέρω ότι έρχεσαι σήμερα.",
+     "l2": "Ich weiß, dass du heute kommst.",
+     "hint": {
+      "el": "ρήμα στο τέλος: kommst"
+     }
+    },
+    {
+     "l1": "Μαθαίνω γερμανικά επειδή δουλεύω στη Βέρνη.",
+     "l2": "Ich lerne Deutsch, weil ich in Bern arbeite.",
+     "hint": {
+      "el": "ρήμα στο τέλος: arbeite"
+     }
+    },
+    {
+     "l1": "Δεν πίνω καφέ, αλλά τσάι.",
+     "l2": "Ich trinke keinen Kaffee, sondern Tee.",
+     "hint": {
+      "el": "μετά την άρνηση: sondern"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich weiß, dass du kommst heute",
+    "correct": "Ich weiß, dass du heute kommst",
+    "why": {
+     "el": "Το ρήμα δεν μένει στη δεύτερη θέση μετά το dass: 'Ich weiß, dass du kommst heute' είναι λάθος, σωστό είναι 'Ich weiß, dass du heute kommst'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το ρήμα μετά το weil;"
+    },
+    "solution": "στο τέλος: …, weil ich in Bern arbeite."
+   },
+   "tags": [
+    "konjunktionen",
+    "nebensatz",
+    "wortstellung"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_003",
+   "level": "A1",
+   "category": "sein_haben_werden",
+   "order": 10,
+   "title": {
+    "el": "Τα ρήματα sein και haben"
+   },
+   "summary": {
+    "el": "Τα sein και haben είναι ανώμαλα, θέλουν πάντα αντωνυμία και δηλώνουν ιδιότητα, τόπο και κατοχή."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν είμαι και έχω και παραλείπουν την αντωνυμία: είμαι δάσκαλος. Τα γερμανικά απαιτούν αντωνυμία: sein (είμαι) δίνει ich bin, du bist, er ist, wir sind, ihr seid, sie sind και haben (έχω) δίνει ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Στο επάγγελμα και οι δύο γλώσσες παραλείπουν το άρθρο: Ich bin Lehrer (Είμαι δάσκαλος). Για πράγμα όμως χρειάζεται άρθρο: Das ist ein Buch (Αυτό είναι ένα βιβλίο). Για τόπο λέμε Er ist zu Hause (Είναι στο σπίτι). Προσοχή στην ηλικία: τα γερμανικά χρησιμοποιούν sein και όχι haben, ενώ η κατοχή δηλώνεται πάντα με haben και αιτιατική.\n\nΕνεστώτας των sein (είμαι) και haben (έχω):\n- ich | bin | habe\n- du | bist | hast\n- er/sie/es | ist | hat\n- wir | sind | haben\n- ihr | seid | habt\n- sie | sind | haben"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά «είμαι/έχω» δεν απαιτούν αντωνυμία· τα γερμανικά sein/haben τη χρειάζονται πάντα και χρησιμεύουν και ως βοηθητικά."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι δάσκαλος.",
+     "l2": "Ich bin Lehrer.",
+     "hint": {
+      "el": "επάγγελμα: ich bin Lehrer"
+     }
+    },
+    {
+     "l1": "Έχεις χρόνο σήμερα;",
+     "l2": "Hast du heute Zeit?",
+     "hint": {
+      "el": "haben: du hast"
+     }
+    },
+    {
+     "l1": "Είμαστε στο σπίτι.",
+     "l2": "Wir sind zu Hause.",
+     "hint": {
+      "el": "sein: wir sind"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin ein Lehrer",
+    "correct": "Ich bin Lehrer",
+    "why": {
+     "el": "Στο επάγγελμα το άρθρο είναι περιττό: 'Ich bin ein Lehrer' είναι λάθος, σωστό είναι 'Ich bin Lehrer'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο τύπος του ihr για το sein;"
+    },
+    "solution": "ihr seid"
+   },
+   "tags": [
+    "sein",
+    "haben",
+    "praesens"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_005",
+   "level": "A1",
+   "category": "sein_haben_werden",
+   "order": 20,
+   "title": {
+    "el": "Δοτική για κατάσταση, haben και sein"
+   },
+   "summary": {
+    "el": "Το κρύο και τη ζέστη τα δηλώνει η δοτική με sein, την πείνα το haben και την ηλικία το sein."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε κρυώνω, ζεσταίνομαι, πεινάω, διψάω και φοβάμαι με ένα ρήμα. Τα γερμανικά αλλάζουν σύνταξη: Mir ist kalt (Κρυώνω), Mir ist warm (Ζεσταίνομαι) και Mir ist schlecht (Δεν είμαι καλά) με δοτική και sein (είμαι), Ich habe Hunger (Πεινάω), Ich habe Durst (Διψάω) και Ich habe Angst (Φοβάμαι) με haben (έχω). Η κούραση δηλώνεται με επίθετο: Ich bin müde (Είμαι κουρασμένος). Η ηλικία θέλει sein και όχι haben: Ich bin zwanzig Jahre alt (Είμαι είκοσι χρονών), Wie alt bist du? (Πόσο χρονών είσαι;). Οι δοτικές αντωνυμίες είναι mir, dir, ihm, ihr, uns, euch, ihnen και δεν είναι υποκείμενο, γι' αυτό αλλάζουν μορφή.\n\nΔοτική αντωνυμία και κατάσταση με sein (είμαι):\n- ich | mir | Mir ist kalt.\n- du | dir | Dir ist warm.\n- er/sie/es | ihm / ihr | Ihm ist schlecht.\n- wir | uns | Uns ist kalt.\n- ihr | euch | Euch ist warm.\n- sie | ihnen | Ihnen ist schlecht."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «κρυώνω/πεινάω» με ρήμα· τα γερμανικά δηλώνουν την κατάσταση με δοτική + sein (Mir ist kalt) ή με haben (Hunger haben)."
+   },
+   "examples": [
+    {
+     "l1": "Κρυώνω.",
+     "l2": "Mir ist kalt.",
+     "hint": {
+      "el": "δοτική: mir ist kalt"
+     }
+    },
+    {
+     "l1": "Πεινάς;",
+     "l2": "Hast du Hunger?",
+     "hint": {
+      "el": "haben: du hast Hunger"
+     }
+    },
+    {
+     "l1": "Είμαι είκοσι χρονών.",
+     "l2": "Ich bin zwanzig Jahre alt.",
+     "hint": {
+      "el": "ηλικία με sein"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin kalt",
+    "correct": "Mir ist kalt",
+    "why": {
+     "el": "Η κατάσταση δεν δηλώνεται με ονομαστική: 'Ich bin kalt' είναι λάθος για το κρυώνω, σωστό είναι 'Mir ist kalt'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια αντωνυμία χρησιμοποιείς για να πεις ότι κρυώνεις;"
+    },
+    "solution": "Mir (Mir ist kalt.)"
+   },
+   "tags": [
+    "dativ",
+    "sein",
+    "haben",
+    "befinden"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_010",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "el": "Τροπικά ρήματα χωρίς zu"
+   },
+   "summary": {
+    "el": "Μετά τα τροπικά ρήματα το απαρέμφατο μπαίνει χωρίς zu στο τέλος της πρότασης."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε μπορώ να πάω με να και υποτακτική. Τα γερμανικά βάζουν το τροπικό ρήμα στη δεύτερη θέση και γυμνό απαρέμφατο χωρίς zu (να) στο τέλος: Ich kann heute kommen (Μπορώ να έρθω σήμερα), Ich muss arbeiten (Πρέπει να δουλέψω), Wir wollen Deutsch lernen (Θέλουμε να μάθουμε γερμανικά). Ο ενικός αλλάζει φωνήεν και δεν παίρνει κατάληξη: ich kann, er kann. Το müssen (πρέπει) είναι προσωπικό, ενώ το ελληνικό πρέπει είναι απρόσωπο. Ευγενικά λέμε ich möchte, du möchtest, er möchte (θα ήθελα), π.χ. Ich möchte einen Kaffee (Θα ήθελα έναν καφέ). Συμβουλή με sollen: ich soll, du sollst, er soll (πρέπει). Άλλα ρήματα θέλουν zu: Ich versuche zu schlafen (Προσπαθώ να κοιμηθώ).\n\nΤροπικά ρήματα können (μπορώ), müssen (πρέπει), wollen (θέλω), dürfen (επιτρέπεται):\n- ich | kann | muss | will | darf\n- du | kannst | musst | willst | darfst\n- er/sie/es | kann | muss | will | darf\n- wir | können | müssen | wollen | dürfen\n- ihr | könnt | müsst | wollt | dürft\n- sie | können | müssen | wollen | dürfen"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «μπορώ να/πρέπει να» + υποτακτική· τα γερμανικά τροπικό ρήμα + απαρέμφατο χωρίς zu στο τέλος."
+   },
+   "examples": [
+    {
+     "l1": "Μπορώ να έρθω σήμερα.",
+     "l2": "Ich kann heute kommen.",
+     "hint": {
+      "el": "τροπικό χωρίς zu"
+     }
+    },
+    {
+     "l1": "Πρέπει να δουλέψω.",
+     "l2": "Ich muss arbeiten.",
+     "hint": {
+      "el": "προσωπικό: ich muss"
+     }
+    },
+    {
+     "l1": "Θα ήθελα έναν καφέ.",
+     "l2": "Ich möchte einen Kaffee.",
+     "hint": {
+      "el": "ευγενικά: ich möchte"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich kann zu kommen / er kannt",
+    "correct": "Ich kann kommen / er kann",
+    "why": {
+     "el": "Μετά το τροπικό δεν μπαίνει zu και ο ενικός δεν παίρνει -t: 'Ich kann zu kommen' και 'er kannt' είναι λάθος, σωστό είναι 'Ich kann kommen' και 'er kann'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο τύπος του er για το müssen;"
+    },
+    "solution": "er muss"
+   },
+   "tags": [
+    "modalverben",
+    "infinitiv",
+    "satzbau"
+   ]
+  },
+  {
+   "id": "gr_a1_de_dec_013",
+   "level": "A1",
+   "category": "numbers_time",
+   "order": 10,
+   "title": {
+    "el": "Αριθμοί, ώρα και ημερομηνία"
+   },
+   "summary": {
+    "el": "Οι μονάδες λέγονται πριν τις δεκάδες και το halb δείχνει την επόμενη ώρα, όχι την προηγούμενη."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε είκοσι δύο, πρώτα τις δεκάδες. Τα γερμανικά αντιστρέφουν τη σειρά: zweiundzwanzig (είκοσι δύο), κυριολεκτικά δύο και είκοσι, όπως einundzwanzig (είκοσι ένα) και fünfundzwanzig (είκοσι πέντε). Το ein (ένα) κλίνεται όπως ένας, μία, ένα, ενώ οι αριθμοί zwei (δύο) έως zwanzig (είκοσι) μένουν άκλιτοι. Η ώρα θέλει Es ist acht Uhr (Είναι οκτώ), και στις οκτώμισι λέμε halb neun (οκτώμισι), δηλαδή μισή ώρα πριν τις εννέα. Άλλες μορφές: Viertel nach acht (οκτώ και τέταρτο), Viertel vor neun (εννέα παρά τέταρτο). Η ημερομηνία θέλει am και τακτικό με -ten: am Montag (τη Δευτέρα), im Januar (τον Ιανουάριο), am dritten Oktober (στις τρεις Οκτωβρίου).\n\nΑριθμοί με τις μονάδες πρώτα, ώρα με halb προς την επόμενη ώρα, ημερομηνία με am:\n- είκοσι ένα | einundzwanzig | Ich bin einundzwanzig Jahre alt.\n- είκοσι δύο | zweiundzwanzig | Mein Bruder ist zweiundzwanzig Jahre alt.\n- είκοσι πέντε | fünfundzwanzig | Wir haben fünfundzwanzig Bücher.\n- τριάντα | dreißig | Der Monat hat dreißig Tage.\n- εκατό | hundert | Das Buch kostet hundert Euro.\n- οκτώ | acht Uhr | Es ist acht Uhr.\n- οκτώμισι | halb neun | Es ist halb neun.\n- οκτώ και τέταρτο | Viertel nach acht | Der Zug kommt um Viertel nach acht.\n- εννέα παρά τέταρτο | Viertel vor neun | Wir essen um Viertel vor neun.\n- Δευτέρα | am Montag | Am Montag arbeite ich.\n- Ιανουάριος | im Januar | Im Januar ist es kalt.\n- τρίτη Οκτωβρίου | am dritten Oktober | Am dritten Oktober fahre ich nach Berlin."
+   },
+   "contrast": {
+    "el": "Στα ελληνικά λέμε «είκοσι δύο» (δεκάδες πρώτα)· στα γερμανικά η μονάδα προηγείται (zweiundzwanzig), και το halb δείχνει την επόμενη ώρα (halb neun = 8:30)."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι είκοσι δύο χρονών.",
+     "l2": "Ich bin zweiundzwanzig Jahre alt.",
+     "hint": {
+      "el": "μονάδες πρώτα: zweiundzwanzig"
+     }
+    },
+    {
+     "l1": "Είναι οκτώμισι.",
+     "l2": "Es ist halb neun.",
+     "hint": {
+      "el": "ώρα: halb neun"
+     }
+    },
+    {
+     "l1": "Τη Δευτέρα δουλεύω.",
+     "l2": "Am Montag arbeite ich.",
+     "hint": {
+      "el": "ημέρα: am Montag"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "zwanzig zwei / halb acht",
+    "correct": "zweiundzwanzig / halb neun",
+    "why": {
+     "el": "Οι δεκάδες δεν μπαίνουν πρώτα και το halb δεν δείχνει την προηγούμενη ώρα: 'zwanzig zwei' και 'halb acht' για τις οκτώμισι είναι λάθος, σωστό είναι 'zweiundzwanzig' και 'halb neun'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες στα γερμανικά τις οκτώμισι;"
+    },
+    "solution": "halb neun"
+   },
+   "tags": [
+    "zahlen",
+    "uhrzeit",
+    "datum"
+   ]
+  }
+ ]
+}

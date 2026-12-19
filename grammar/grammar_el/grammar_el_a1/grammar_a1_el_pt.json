@@ -1,0 +1,2274 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "el",
+  "l2": "pt"
+ },
+ "ui_languages": [
+  "el"
+ ],
+ "l1_variant": "el-GR",
+ "l2_variant": "pt-PT",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors"
+  ]
+ },
+ "field_docs": {
+  "id": "Σταθερό αναγνωριστικό μπλοκ, μορφή gr_a1_<l2>_<area>_<nnn> (κλειδί προόδου)",
+  "level": "Επίπεδο CEFR, π.χ. A1",
+  "category": "Κωδικός κατηγορίας από το categories",
+  "order": "Σειρά ταξινόμησης μέσα στην κατηγορία, ανά 10",
+  "title": "Τίτλος για το UI, ανά γλώσσα UI",
+  "summary": "Μία πρόταση για τη λίστα, ανά γλώσσα UI",
+  "explanation": "Λεπτομερής εξήγηση, ανά γλώσσα UI",
+  "contrast": "Βασική διαφορά L1 - L2, ανά γλώσσα UI",
+  "examples": "Λίστα από {l1, l2, hint?}; hint ανά γλώσσα UI",
+  "pitfall": "{wrong, correct, why}; wrong/correct στη L2, why ανά γλώσσα UI",
+  "quick_check": "{task (γλώσσα UI), solution (L2), accepted (L2, προαιρετικό)}",
+  "prerequisites": "προαιρετικό, IDs μπλοκ που πρέπει να διαβαστούν πρώτα",
+  "exam_focus": "προαιρετικό, υπόδειξη εξέτασης, ανά γλώσσα UI",
+  "tags": "ελεύθερες λέξεις-κλειδιά για φίλτρο/αναζήτηση"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "el": "Αρχάριος"
+   },
+   "can_do": {
+    "el": "Να κατανοεί και να σχηματίζει απλές προτάσεις για τον εαυτό του και την καθημερινή ζωή."
+   },
+   "exams": []
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Δομή πρότασης και σειρά λέξεων"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ερωτήσεις και άρνηση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 3,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ρήματα και χρόνοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 4,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ουσιαστικά, άρθρα και συντμήσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αντωνυμίες"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Επίθετα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Προθέσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Σύνδεσμοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "ser_estar",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "ser, estar, ter, há"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "numbers_time",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αριθμοί"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_pt_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "el": "Σειρά λέξεων και παράλειψη υποκειμένου"
+   },
+   "summary": {
+    "el": "Η σειρά είναι συνήθως Υποκείμενο-Ρήμα-Αντικείμενο, αλλά το υποκείμενο συχνά παραλείπεται."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'μένω στη Λισαβόνα' χωρίς 'εγώ'. Τα πορτογαλικά κάνουν το ίδιο: η κατάληξη του ρήματος δείχνει το πρόσωπο. Η ουδέτερη σειρά είναι υποκείμενο-ρήμα-αντικείμενο, αλλά η αντωνυμία υποκειμένου χρησιμοποιείται κυρίως για έμφαση ή σαφήνεια: 'Moro em Lisboa' (Μένω στη Λισαβόνα), όχι συνήθως 'Eu moro em Lisboa'.\n\nΣειρά και παράλειψη υποκειμένου:\n- Πλήρης | Eu falo português.\n- Χωρίς υποκείμενο | Falo português.\n- Έμφαση | Eu moro em Lisboa."
+   },
+   "contrast": {
+    "el": "Όπως στα ελληνικά, το υποκείμενο μπορεί να παραλειφθεί· η αντωνυμία χρησιμοποιείται για έμφαση."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στη Λισαβόνα.",
+     "l2": "Moro em Lisboa.",
+     "hint": {
+      "el": "Χωρίς 'eu'"
+     }
+    },
+    {
+     "l1": "Μιλάς πορτογαλικά.",
+     "l2": "Falas português.",
+     "hint": {
+      "el": "Ρήμα: 'falas'"
+     }
+    },
+    {
+     "l1": "Εργαζόμαστε σε σχολείο.",
+     "l2": "Trabalhamos numa escola.",
+     "hint": {
+      "el": "Πληθυντικός: 'trabalhamos'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / u /   / σ / ε /   / κ / ά / θ / ε /   / π / ρ / ό / τ / α / σ / η",
+    "correct": "F / a / l / o /   / p / o / r / t / u / g / u / ê / s / . /   / ( / χ / ω / ρ / ί / ς /   / e / u / )",
+    "why": {
+     "el": "Μην βάζεις πάντα 'eu' πριν από το ρήμα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε χρησιμοποιούμε την αντωνυμία υποκειμένου;"
+    },
+    "solution": "για έμφαση: Eu falo português."
+   },
+   "tags": [
+    "wortstellung",
+    "subjekt"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_012",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "el": "Ερωτηματικές λέξεις: que, quem, onde"
+   },
+   "summary": {
+    "el": "Οι ερωτηματικές λέξεις όπως 'que, quem, onde, quando' χρησιμοποιούνται για ερωτήσεις."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά ρωτάμε 'Τι;', 'Ποιος;', 'Πού;'. Στα πορτογαλικά οι βασικές ερωτηματικές λέξεις είναι 'que' (τι), 'quem' (ποιος), 'onde' (πού), 'quando' (πότε), 'quanto' (πόσο). Δεν παίρνουν γένος όπως στα ελληνικά, αλλά το 'quanto' μπορεί να συμφωνήσει σε ορισμένες περιπτώσεις.\n\nΕρωτηματικές λέξεις:\n- Τι | que\n- Ποιος | quem\n- Πού | onde\n- Πότε | quando\n- Πόσο | quanto"
+   },
+   "contrast": {
+    "el": "Ερωτηματικές λέξεις: que, quem, onde, quando — το onde χρησιμοποιείται μόνο για τόπο."
+   },
+   "examples": [
+    {
+     "l1": "Τι είναι αυτό;",
+     "l2": "O que é isto?",
+     "hint": {
+      "el": "Ερώτηση: 'O que é isto?'"
+     }
+    },
+    {
+     "l1": "Ποιος είναι αυτός;",
+     "l2": "Quem é ele?",
+     "hint": {
+      "el": "Ερώτηση: 'Quem é ele?'"
+     }
+    },
+    {
+     "l1": "Πού είναι ο σταθμός;",
+     "l2": "Onde fica a estação?",
+     "hint": {
+      "el": "Ερώτηση: 'Onde fica'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "o / n / d / e /   / ( / γ / ι / α /   / χ / ρ / ό / ν / ο / )",
+    "correct": "q / u / a / n / d / o",
+    "why": {
+     "el": "Μην χρησιμοποιείς 'onde' για χρόνο· χρησιμοποίησε 'quando'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ρωτάμε 'Πού;' στα πορτογαλικά;"
+    },
+    "solution": "Onde?"
+   },
+   "tags": [
+    "fragen",
+    "onde"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "el": "Άρνηση: 'não' πριν από το ρήμα"
+   },
+   "summary": {
+    "el": "Το 'não' μπαίνει πριν από το ρήμα· η διπλή άρνηση είναι φυσιολογική."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'δεν βλέπω τίποτα'. Στα πορτογαλικά η άρνηση γίνεται με 'não' (δεν) αμέσως πριν από το ρήμα: 'Não falo português' (Δεν μιλώ πορτογαλικά). Με λέξεις όπως 'nada' (τίποτα) και 'ninguém' (κανείς) η διπλή άρνηση είναι σωστή: 'Não vejo nada' (Δεν βλέπω τίποτα).\n\nΆρνηση και αρνητικές λέξεις:\n- Απλή | Não falo inglês.\n- Με 'nada' | Não vejo nada.\n- Με 'ninguém' | Não vejo ninguém."
+   },
+   "contrast": {
+    "el": "Η άρνηση não μπαίνει πριν το ρήμα, όπως το ελληνικό «δεν»."
+   },
+   "examples": [
+    {
+     "l1": "Δεν μιλώ πορτογαλικά.",
+     "l2": "Não falo português.",
+     "hint": {
+      "el": "Άρνηση: 'Não falo'"
+     }
+    },
+    {
+     "l1": "Δεν βλέπω τίποτα.",
+     "l2": "Não vejo nada.",
+     "hint": {
+      "el": "Διπλή άρνηση: 'Não vejo nada'"
+     }
+    },
+    {
+     "l1": "Δεν υπάρχει μετρό.",
+     "l2": "Não há metro.",
+     "hint": {
+      "el": "Άρνηση: 'Não há'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "V / e / j / o /   / n / a / d / a",
+    "correct": "N / ã / o /   / v / e / j / o /   / n / a / d / a / .",
+    "why": {
+     "el": "Μην λες 'Vejo nada' χωρίς 'não'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το 'não' στην πρόταση;"
+    },
+    "solution": "Não vejo nada."
+   },
+   "tags": [
+    "negation",
+    "nao"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "el": "Ερωτήσεις χωρίς αρχικό ερωτηματικό"
+   },
+   "summary": {
+    "el": "Οι ερωτήσεις γράφονται με ερωτηματικό στο τέλος, χωρίς αρχικό ισπανικό σημάδι."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά βάζουμε το ερωτηματικό στο τέλος. Στα πορτογαλικά επίσης βάζουμε μόνο το τελικό ερωτηματικό, χωρίς αρχικό ισπανικό σημάδι. Μπορούμε να ρωτήσουμε μόνο με την προφορά: 'Falas português?' (Μιλάς πορτογαλικά;). Με ερωτηματική λέξη: 'Onde fica a estação?' (Πού είναι ο σταθμός;).\n\nΤύποι ερωτήσεων:\n- Ναι/Όχι | Falas português?\n- Με λέξη | Onde fica a estação?\n- Ευγενική | Como está, o senhor?"
+   },
+   "contrast": {
+    "el": "Οι πορτογαλικές ερωτήσεις χρησιμοποιούν μόνο ? στο τέλος, χωρίς ανεστραμμένο σημείο."
+   },
+   "examples": [
+    {
+     "l1": "Είσαι από την Ελλάδα;",
+     "l2": "É da Grécia?",
+     "hint": {
+      "el": "Ερώτηση: 'É da Grécia?'"
+     }
+    },
+    {
+     "l1": "Πού είναι ο σταθμός;",
+     "l2": "Onde fica a estação?",
+     "hint": {
+      "el": "Ερώτηση: 'Onde fica'"
+     }
+    },
+    {
+     "l1": "Θέλετε ένα καφέ;",
+     "l2": "Quer um café?",
+     "hint": {
+      "el": "Ευγένεια: 'Quer'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "F / a / l / a / s /   / p / o / r / t / u / g / u / ê / s /   / ( / χ / ω / ρ / ί / ς /   / ? / )",
+    "correct": "F / a / l / a / s /   / p / o / r / t / u / g / u / ê / s / ?",
+    "why": {
+     "el": "Μην γράφεις 'Falas português' χωρίς τελικό ερωτηματικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Τι σημάδι μπαίνει στο τέλος μιας πορτογαλικής ερώτησης;"
+    },
+    "solution": "Falas português?"
+   },
+   "tags": [
+    "fragen",
+    "satzzeichen"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_006",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "el": "Ενεστώτας ρημάτων σε '-ar': falar"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε '-ar' έχουν καταλήξεις '-o, -as, -a, -amos, -am'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά το ρήμα δείχνει το πρόσωπο με κατάληξη και συχνά παραλείπουμε την αντωνυμία: μένω. Το ίδιο γίνεται στα πορτογαλικά: 'Falo português' (Μιλώ πορτογαλικά) χωρίς 'eu'. Το 'falar' (μιλώ) είναι κανονικό ρήμα σε '-ar'. Παρόμοια κλίνονται 'trabalhar' (εργάζομαι) και 'comprar' (αγοράζω).\n\nΤο 'falar' στον ενεστώτα:\n- eu | falo\n- tu | falas\n- ele-ela | fala\n- nós | falamos\n- vocês-eles | falam\n- elas | falam"
+   },
+   "contrast": {
+    "el": "Τα -ar ρήματα έχουν καταλήξεις ανά πρόσωπο (falo, falas, fala), όπως τα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Μιλώ πορτογαλικά.",
+     "l2": "Falo português.",
+     "hint": {
+      "el": "Χωρίς 'eu'"
+     }
+    },
+    {
+     "l1": "Αυτή εργάζεται σε σχολείο.",
+     "l2": "Ela trabalha numa escola.",
+     "hint": {
+      "el": "Ρήμα: 'trabalha'"
+     }
+    },
+    {
+     "l1": "Αγοράζουμε ψωμί.",
+     "l2": "Compramos pão.",
+     "hint": {
+      "el": "Ρήμα: 'compramos'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / u /   / f / a / l / a",
+    "correct": "e / u /   / f / a / l / o",
+    "why": {
+     "el": "Μην γράφεις 'fala' για το πρώτο πρόσωπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια είναι η κατάληξη του 'falar' για 'nós';"
+    },
+    "solution": "nós falamos"
+   },
+   "tags": [
+    "presente",
+    "ar_verben"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_007",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "el": "Ενεστώτας ρημάτων σε '-er': ler"
+   },
+   "summary": {
+    "el": "Το 'ler' δείχνει την ομάδα '-er' με μορφές 'leio, lês, lê, lemos, leem'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'διαβάζω' με ένα ρήμα. Στα πορτογαλικά το 'ler' (διαβάζω) ανήκει στα ρήματα σε '-er' και είναι συχνό στο Α1. Οι μορφές είναι 'leio' (διαβάζω), 'lês' (διαβάζεις), 'lê' (διαβάζει), 'lemos' (διαβάζουμε), 'leem' (διαβάζουν). Άλλα ρήματα σε '-er' όπως 'comer' ακολουθούν παρόμοιο πρότυπο.\n\nΤο 'ler' στον ενεστώτα:\n- eu | leio\n- tu | lês\n- ele-ela | lê\n- nós | lemos\n- vocês-eles | leem\n- elas | leem"
+   },
+   "contrast": {
+    "el": "Το ler είναι ανώμαλο στο πρώτο πρόσωπο (leio) — δεν ακολουθεί τον κανόνα -er."
+   },
+   "examples": [
+    {
+     "l1": "Διαβάζω ένα βιβλίο.",
+     "l2": "Leio um livro.",
+     "hint": {
+      "el": "Πρώτο πρόσωπο: 'leio'"
+     }
+    },
+    {
+     "l1": "Αυτός διαβάζει την εφημερίδα.",
+     "l2": "Ele lê o jornal.",
+     "hint": {
+      "el": "Τρίτο πρόσωπο: 'lê'"
+     }
+    },
+    {
+     "l1": "Διαβάζουμε το μενού.",
+     "l2": "Lemos o menu.",
+     "hint": {
+      "el": "Πληθυντικός: 'lemos'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / u /   / l / e / o",
+    "correct": "e / u /   / l / e / i / o",
+    "why": {
+     "el": "Μην γράφεις 'leo' χωρίς το 'i'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς κλίνεται το 'ler' στο 'ele-ela';"
+    },
+    "solution": "ele-ela lê"
+   },
+   "tags": [
+    "presente",
+    "er_verben",
+    "irregular"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_008",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "el": "Ενεστώτας ρημάτων σε '-ir': partir"
+   },
+   "summary": {
+    "el": "Το 'partir' κλίνεται 'parto, partes, parte, partimos, partem'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'φεύγω' ή 'αναχωρώ'. Στα πορτογαλικά το 'partir' (φεύγω) ανήκει στα ρήματα σε '-ir'. Οι μορφές είναι 'parto' (φεύγω), 'partes' (φεύγεις), 'parte' (φεύγει), 'partimos' (φεύγουμε), 'partem' (φεύγουν). Χρησιμοποιείται για ταξίδια και μέσα μεταφοράς: 'O comboio parte' (Το τρένο αναχωρεί).\n\nΤο 'partir' στον ενεστώτα:\n- eu | parto\n- tu | partes\n- ele-ela | parte\n- nós | partimos\n- vocês-eles | partem\n- elas | partem"
+   },
+   "contrast": {
+    "el": "Τα -ir ρήματα έχουν δικές τους καταλήξεις (parto, partes, parte)."
+   },
+   "examples": [
+    {
+     "l1": "Φεύγω στις οκτώ.",
+     "l2": "Parto às oito.",
+     "hint": {
+      "el": "Ώρα: 'às oito'"
+     }
+    },
+    {
+     "l1": "Το τρένο αναχωρεί.",
+     "l2": "O comboio parte.",
+     "hint": {
+      "el": "Ρήμα: 'parte'"
+     }
+    },
+    {
+     "l1": "Φεύγουμε αύριο.",
+     "l2": "Partimos amanhã.",
+     "hint": {
+      "el": "Πληθυντικός: 'partimos'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / l / e /   / p / a / r / t / o",
+    "correct": "e / l / e /   / p / a / r / t / e",
+    "why": {
+     "el": "Μην γράφεις 'parto' για το τρίτο πρόσωπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια είναι η μορφή του 'partir' για 'nós';"
+    },
+    "solution": "nós partimos"
+   },
+   "tags": [
+    "presente",
+    "ir_verben"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_009",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "el": "Το ρήμα 'ir': πηγαίνω και μέλλον"
+   },
+   "summary": {
+    "el": "Το 'ir' σημαίνει 'πηγαίνω' και χρησιμοποιείται για κίνηση και για περιφραστικό μέλλον."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'πηγαίνω' και 'θα πάω'. Στα πορτογαλικά το 'ir' (πηγαίνω) είναι βασικό: 'Vou a Lisboa' (Πηγαίνω στη Λισαβόνα), 'Vamos de autocarro' (Πηγαίνουμε με λεωφορείο). Με 'ir' + απαρέμφατο σχηματίζουμε κοντινό μέλλον: 'Vou trabalhar' (Θα εργαστώ). Η κλίση είναι 'vou, vais, vai, vamos, vão'.\n\nΤο 'ir' στον ενεστώτα:\n- eu | vou\n- tu | vais\n- ele-ela | vai\n- nós | vamos\n- vocês-eles | vão\n- elas | vão"
+   },
+   "contrast": {
+    "el": "Το ir σημαίνει «πηγαίνω» και χρησιμοποιείται και για μέλλοντα (vou falar)."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στη Λισαβόνα.",
+     "l2": "Vou a Lisboa.",
+     "hint": {
+      "el": "Κίνηση: 'Vou a Lisboa'"
+     }
+    },
+    {
+     "l1": "Πηγαίνουμε με λεωφορείο.",
+     "l2": "Vamos de autocarro.",
+     "hint": {
+      "el": "Μέσο: 'de autocarro'"
+     }
+    },
+    {
+     "l1": "Θα εργαστώ αύριο.",
+     "l2": "Vou trabalhar amanhã.",
+     "hint": {
+      "el": "Μέλλον: 'vou trabalhar'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "V / o / u /   / i / r",
+    "correct": "V / o / u / . /   / / /   / V / o / u /   / d / e /   / a / u / t / o / c / a / r / r / o / .",
+    "why": {
+     "el": "Μην χρησιμοποιείς 'ir' διπλά: όχι 'Vou ir' χωρίς λόγο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'πηγαίνουμε με λεωφορείο' στα πορτογαλικά;"
+    },
+    "solution": "Vamos de autocarro."
+   },
+   "tags": [
+    "ir",
+    "richtung",
+    "futur"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_010",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 50,
+   "title": {
+    "el": "Αόριστος: 'falei, comi, parti'"
+   },
+   "summary": {
+    "el": "Ο απλός αόριστος εκφράζει τελειωμένη ενέργεια στο παρελθόν."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'μίλησα, έφαγα, έφυγα'. Στα πορτογαλικά ο κανονικός αόριστος (pretérito perfeito) έχει καταλήξεις για κάθε πρόσωπο: 'falei' (μίλησα), 'comi' (έφαγα), 'parti' (έφυγα). Χρησιμοποιείται με χρονικά επιρρήματα όπως 'ontem' (χθες). Στο ευρωπαϊκό πορτογαλικό η μορφή 'falámos' για 'nós' έχει τόνο.\n\nΚανονικός αόριστος τριών ρημάτων:\n- eu | falei | comi | parti\n- tu | falaste | comeste | partiste\n- ele-ela | falou | comeu | partiu\n- nós | falámos | comemos | partimos\n- vocês-eles | falaram | comeram | partiram\n- elas | falaram | comeram | partiram"
+   },
+   "contrast": {
+    "el": "Ο αόριστος έχει δικούς τύπους (falei, comi, parti) — δεν σχηματίζεται με βοηθητικό όπως στα αγγλικά."
+   },
+   "examples": [
+    {
+     "l1": "Χθες μίλησα με την Άνα.",
+     "l2": "Ontem falei com a Ana.",
+     "hint": {
+      "el": "Παρελθόν: 'falei'"
+     }
+    },
+    {
+     "l1": "Έφαγα το πρωινό.",
+     "l2": "Comi o pequeno-almoço.",
+     "hint": {
+      "el": "Παρελθόν: 'comi'"
+     }
+    },
+    {
+     "l1": "Αυτή έφυγε στις οκτώ.",
+     "l2": "Ela partiu às oito.",
+     "hint": {
+      "el": "Παρελθόν: 'partiu'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / u /   / f / a / l / o / u",
+    "correct": "e / u /   / f / a / l / e / i",
+    "why": {
+     "el": "Μην λες 'falou' για το πρώτο πρόσωπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'έφαγα' στα πορτογαλικά;"
+    },
+    "solution": "comi"
+   },
+   "tags": [
+    "preterito",
+    "irregular"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_011",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 60,
+   "title": {
+    "el": "Μεταχειριστικά: poder, querer, dever"
+   },
+   "summary": {
+    "el": "Τα 'poder, querer, dever' ακολουθούνται συχνά από απαρέμφατο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'μπορώ να μιλήσω', 'θέλω να φάω', 'πρέπει να δουλέψω'. Στα πορτογαλικά χρησιμοποιούμε τα 'poder' (μπορώ), 'querer' (θέλω), 'dever' (πρέπει) και μετά απαρέμφατο: 'Posso falar' (Μπορώ να μιλήσω), 'Quero comer' (Θέλω να φάω), 'Devo trabalhar' (Πρέπει να εργαστώ). Το βοηθητικό ρήμα κλίνεται, το δεύτερο μένει απαρέμφατο.\n\nΤα 'poder', 'querer', 'dever' στον ενεστώτα:\n- eu | posso | quero | devo\n- tu | podes | queres | deves\n- ele-ela | pode | quer | deve\n- nós | podemos | queremos | devemos\n- vocês-eles | podem | querem | devem\n- elas | podem | querem | devem"
+   },
+   "contrast": {
+    "el": "Μετά τα poder/querer/dever μπαίνει απαρέμφατο χωρίς πρόθεση, όπως στα ελληνικά «να» + ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Μπορώ να βοηθήσω.",
+     "l2": "Posso ajudar.",
+     "hint": {
+      "el": "Δυνατότητα: 'posso ajudar'"
+     }
+    },
+    {
+     "l1": "Θέλω ένα καφέ.",
+     "l2": "Quero um café.",
+     "hint": {
+      "el": "Επιθυμία: 'quero'"
+     }
+    },
+    {
+     "l1": "Πρέπει να εργαστώ αύριο.",
+     "l2": "Devo trabalhar amanhã.",
+     "hint": {
+      "el": "Υποχρέωση: 'devo trabalhar'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "P / o / s / s / o /   / f / a / l / o",
+    "correct": "P / o / s / s / o /   / f / a / l / a / r / .",
+    "why": {
+     "el": "Μην κλίνεις το δεύτερο ρήμα: όχι 'Posso falo'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'θέλω ένα καφέ' στα πορτογαλικά;"
+    },
+    "solution": "Quero um café."
+   },
+   "tags": [
+    "modalverben",
+    "infinitiv"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_012",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 70,
+   "title": {
+    "el": "Αυτοπαθή ρήματα: 'chamar-se', 'levantar-se'"
+   },
+   "summary": {
+    "el": "Τα αυτοπαθή ρήματα χρησιμοποιούν αντανακλαστικές αντωνυμίες, συνήθως εγκλιτικά στο ευρωπαϊκό πορτογαλικό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'λέγομαι' ή 'σηκώνομαι' με ειδική μορφή. Στα πορτογαλικά προσθέτουμε αντανακλαστική αντωνυμία: 'Chamo-me Ana' (Λέγομαι Άνα), 'Levanto-me às sete' (Σηκώνομαι στις εφτά). Στην κατάφαση η αντωνυμία συνήθως ακολουθεί το ρήμα με παύλα. Στην άρνηση μπαίνει πριν: 'Não me chamo Paulo' (Δεν λέγομαι Πάολο).\n\nΤα 'chamar-se' και 'levantar-se' στον ενεστώτα:\n- eu | chamo-me | levanto-me\n- tu | chamas-te | levantas-te\n- ele-ela | chama-se | levanta-se\n- nós | chamamo-nos | levantamo-nos\n- vocês-eles | chamam-se | levantam-se\n- elas | chamam-se | levantam-se"
+   },
+   "contrast": {
+    "el": "Τα αυτοπαθή παίρνουν αντωνυμία me/te/se: στο ευρωπαϊκό πρότυπο μετά το ρήμα (chamo-me)."
+   },
+   "examples": [
+    {
+     "l1": "Λέγομαι Άνα.",
+     "l2": "Chamo-me Ana.",
+     "hint": {
+      "el": "Εγκλιση: 'Chamo-me'"
+     }
+    },
+    {
+     "l1": "Αυτός σηκώνεται νωρίς.",
+     "l2": "Ele levanta-se cedo.",
+     "hint": {
+      "el": "Εγκλιση: 'levanta-se'"
+     }
+    },
+    {
+     "l1": "Δεν λέγομαι Πάολο.",
+     "l2": "Não me chamo Paulo.",
+     "hint": {
+      "el": "Αρνηση: 'Não me chamo'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "m / e /   / c / h / a / m / o /   / ( / ε / υ / ρ / ω / π / α / ϊ / κ / ό / )",
+    "correct": "c / h / a / m / o / - / m / e",
+    "why": {
+     "el": "Στην κατάφαση μην γράφεις 'me chamo' στο ευρωπαϊκό πρότυπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει η αντανακλαστική αντωνυμία στην κατάφαση;"
+    },
+    "solution": "chamo-me"
+   },
+   "tags": [
+    "reflexiv",
+    "enklise"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_013",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 80,
+   "title": {
+    "el": "Μέλλων με 'ir' + απαρέμφατο"
+   },
+   "summary": {
+    "el": "Το 'ir' στο παρόν συν απαρέμφατο εκφράζει κοντινό μέλλον."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'θα μιλήσω' ή 'θα φάω'. Στα πορτογαλικά, σε καθημερινό λόγο, χρησιμοποιούμε το 'ir' στον ενεστώτα συν απαρέμφατο: 'Vou falar' (Θα μιλήσω), 'Vamos comer' (Θα φάμε), 'Eles vão chegar' (Θα φτάσουν). Δεν χρειάζεται ο απλός μέλλων όπως 'falarei' στο Α1.\n\nΠεριφραστικός μέλλων με 'ir + falar':\n- eu | vou falar\n- tu | vais falar\n- ele-ela | vai falar\n- nós | vamos falar\n- vocês-eles | vão falar\n- elas | vão falar"
+   },
+   "contrast": {
+    "el": "Ο κοντινός μέλλοντας σχηματίζεται με ir + απαρέμφατο (vou falar), όπως το ελληνικό «θα»."
+   },
+   "examples": [
+    {
+     "l1": "Αύριο θα εργαστώ.",
+     "l2": "Amanhã vou trabalhar.",
+     "hint": {
+      "el": "Μέλλον: 'vou trabalhar'"
+     }
+    },
+    {
+     "l1": "Θα φάμε μαζί.",
+     "l2": "Vamos comer juntos.",
+     "hint": {
+      "el": "Μέλλον: 'vamos comer'"
+     }
+    },
+    {
+     "l1": "Θα φτάσουν στις οκτώ.",
+     "l2": "Vão chegar às oito.",
+     "hint": {
+      "el": "Μέλλον: 'vão chegar'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "f / a / l / a / r / e / i /   / ( / σ / ε /   / κ / α / θ / η / μ / ε / ρ / ι / ν / ό /   / λ / ό / γ / ο / )",
+    "correct": "v / o / u /   / f / a / l / a / r",
+    "why": {
+     "el": "Μην χρησιμοποιείς 'falarei' σε απλή καθημερινή επικοινωνία χωρίς λόγο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς σχηματίζουμε τον κοντινό μέλλοντα με το 'falar';"
+    },
+    "solution": "vou falar"
+   },
+   "tags": [
+    "futur",
+    "ir_infinitiv"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "el": "Οριστικό άρθρο: o, a, os, as"
+   },
+   "summary": {
+    "el": "Το οριστικό άρθρο έχει γένος και αριθμό: o, a, os, as."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά έχουμε αρσενικό, θηλυκό και ουδέτερο άρθρο, και το άρθρο κλίνεται σε πτώσεις. Στα πορτογαλικά δεν υπάρχουν πτώσεις για ουσιαστικά, αλλά το άρθρο συμφωνεί σε γένος και αριθμό: 'o livro' (το βιβλίο), 'a casa' (το σπίτι), 'os livros' (τα βιβλία), 'as casas' (τα σπίτια). Δεν υπάρχει ουδέτερο γένος.\n\nΤο οριστικό άρθρο:\n- Ενικός | o | a\n- Πληθυντικός | os | as"
+   },
+   "contrast": {
+    "el": "Τα πορτογαλικά έχουν αρσενικό/θηλυκό άρθρο o/a, με πληθυντικό os/as — το γένος δεν μεταφέρεται από τα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο είναι εδώ.",
+     "l2": "O livro está aqui.",
+     "hint": {
+      "el": "Αρσενικό: 'O livro'"
+     }
+    },
+    {
+     "l1": "Το σπίτι είναι μικρό.",
+     "l2": "A casa é pequena.",
+     "hint": {
+      "el": "Θηλυκό: 'A casa'"
+     }
+    },
+    {
+     "l1": "Οι σταθμοί είναι κοντά.",
+     "l2": "As estações estão perto.",
+     "hint": {
+      "el": "Θηλυκό πληθυντικό: 'As estações'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "o /   / c / a / s / a",
+    "correct": "a /   / c / a / s / a",
+    "why": {
+     "el": "Μην γράφεις 'o casa' αντί για 'a casa'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο είναι το θηλυκό οριστικό άρθρο στον ενικό;"
+    },
+    "solution": "a casa"
+   },
+   "tags": [
+    "artikel",
+    "genus"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "el": "Αόριστο άρθρο: um, uma, uns, umas"
+   },
+   "summary": {
+    "el": "Το αόριστο άρθρο συμφωνεί σε γένος και αριθμό: um, uma, uns, umas."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'ένας, μία, ένα'. Στα πορτογαλικά το αόριστο άρθρο είναι 'um' για αρσενικό και 'uma' για θηλυκό: 'um livro' (ένα βιβλίο), 'uma casa' (ένα σπίτι). Υπάρχουν και πληθυντικές μορφές 'uns' και 'umas' για αόριστο σύνολο, αλλά στο Α1 χρησιμοποιούνται λιγότερο.\n\nΤο αόριστο άρθρο:\n- Ενικός | um | uma\n- Πληθυντικός | uns | umas"
+   },
+   "contrast": {
+    "el": "Αόριστο άρθρο um/uma/uns/umas κατά γένος και αριθμό."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα βιβλίο.",
+     "l2": "Tenho um livro.",
+     "hint": {
+      "el": "Αρσενικό: 'um livro'"
+     }
+    },
+    {
+     "l1": "Υπάρχει ένα φαρμακείο.",
+     "l2": "Há uma farmácia.",
+     "hint": {
+      "el": "Θηλυκό: 'uma farmácia'"
+     }
+    },
+    {
+     "l1": "Υπάρχουν μερικά αυτοκίνητα.",
+     "l2": "Há uns carros.",
+     "hint": {
+      "el": "Πληθυντικό: 'uns carros'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "u / m / a /   / l / i / v / r / o",
+    "correct": "u / m /   / l / i / v / r / o",
+    "why": {
+     "el": "Μην λες 'uma livro'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο είναι το αόριστο άρθρο για θηλυκό ενικό;"
+    },
+    "solution": "uma casa"
+   },
+   "tags": [
+    "artikel",
+    "um_uma"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "el": "Γένος: αρσενικό και θηλυκό"
+   },
+   "summary": {
+    "el": "Τα πορτογαλικά έχουν δύο γένη· πολλά αρσενικά λήγουν σε '-o' και πολλά θηλυκά σε '-a'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά έχουμε και ουδέτερο γένος, όπως 'το βιβλίο'. Στα πορτογαλικά υπάρχουν μόνο αρσενικό και θηλυκό: 'o livro' και 'a casa'. Πολλά αρσενικά λήγουν σε '-o' και πολλά θηλυκά σε '-a', αλλά υπάρχουν εξαιρέσεις όπως 'o dia' (η μέρα) και 'a mão' (το χέρι). Για νέα λέξη, έλεγξε το άρθρο.\n\nΒασικά γένη και εξαιρέσεις:\n- Αρσενικό | -o | o telemóvel\n- Θηλυκό | -a | a mesa\n- Εξαίρεση | - | o dia, a mão"
+   },
+   "contrast": {
+    "el": "Δύο γένη, και η κατάληξη δεν αρκεί: o dia είναι αρσενικό, a mão θηλυκό."
+   },
+   "examples": [
+    {
+     "l1": "Το κινητό είναι καινούργιο.",
+     "l2": "O telemóvel é novo.",
+     "hint": {
+      "el": "Αρσενικό: 'o telemóvel'"
+     }
+    },
+    {
+     "l1": "Η πόλη είναι μεγάλη.",
+     "l2": "A cidade é grande.",
+     "hint": {
+      "el": "Θηλυκό: 'a cidade'"
+     }
+    },
+    {
+     "l1": "Η μέρα είναι όμορφη.",
+     "l2": "O dia está bonito.",
+     "hint": {
+      "el": "Εξαίρεση: 'o dia'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "a /   / d / i / a",
+    "correct": "o /   / d / i / a",
+    "why": {
+     "el": "Μην θεωρείς το 'o dia' θηλυκό μόνο λόγω της κατάληξης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πόσα γένη έχουν τα πορτογαλικά ουσιαστικά;"
+    },
+    "solution": "o dia (αρσενικό)"
+   },
+   "tags": [
+    "genus",
+    "nomen"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_004",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 40,
+   "title": {
+    "el": "Πληθυντικός αριθμός"
+   },
+   "summary": {
+    "el": "Ο πληθυντικός σχηματίζεται συχνά με '-s' ή '-es'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά ο πληθυντικός αλλάζει την κατάληξη του ουσιαστικού και το άρθρο: τα βιβλία. Στα πορτογαλικά προσθέτουμε συνήθως '-s': 'os livros', 'as casas'. Λέξεις που τελειώνουν σε σύμφωνο παίρνουν συχνά '-es': 'os professores'. Λέξεις σε '-ão' μπορούν να κάνουν πληθυντικό σε '-ões': 'as estações'.\n\nΠαραδείγματα πληθυντικού:\n- -o/-a | o livro | os livros\n- σύμφωνο | o professor | os professores\n- -ão | a estação | as estações"
+   },
+   "contrast": {
+    "el": "Ο πληθυντικός είναι -s/-es και το άρθρο αλλάζει (a → as)."
+   },
+   "examples": [
+    {
+     "l1": "Τα βιβλία είναι εδώ.",
+     "l2": "Os livros estão aqui.",
+     "hint": {
+      "el": "Πληθυντικός: 'os livros'"
+     }
+    },
+    {
+     "l1": "Οι καθηγητές είναι καλοί.",
+     "l2": "Os professores são bons.",
+     "hint": {
+      "el": "Πληθυντικός: 'professores'"
+     }
+    },
+    {
+     "l1": "Οι σταθμοί είναι μακριά.",
+     "l2": "As estações estão longe.",
+     "hint": {
+      "el": "Πληθυντικός: 'estações'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "o / s /   / l / i / v / r / o",
+    "correct": "o / s /   / l / i / v / r / o / s",
+    "why": {
+     "el": "Μην γράφεις 'os livro' χωρίς '-s'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γίνεται ο πληθυντικός του 'a estação';"
+    },
+    "solution": "as estações"
+   },
+   "tags": [
+    "plural",
+    "artikel"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_009",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 50,
+   "title": {
+    "el": "Συντομεύσεις: do, no, pelo, à"
+   },
+   "summary": {
+    "el": "Οι προθέσεις 'de, em, por, a' ενώνονται με το άρθρο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'στο', 'του', 'με το' με συντομεύσεις προθέσεων και άρθρων. Στα πορτογαλικά οι προθέσεις ενώνονται υποχρεωτικά με το άρθρο: 'de + o = do', 'em + o = no', 'por + o = pelo', 'a + a = à'. Οι συντομεύσεις είναι βασικές για τόπο, χρόνο και τρόπο.\n\nΒασικές συντομεύσεις:\n- de + o | do\n- de + a | da\n- de + os | dos\n- de + as | das\n- em + o | no\n- em + a | na\n- em + os | nos\n- em + as | nas\n- por + o | pelo\n- por + a | pela\n- por + os | pelos\n- por + as | pelas\n- a + o | ao\n- a + a | à\n- a + os | aos\n- a + as | às"
+   },
+   "contrast": {
+    "el": "Πρόθεση + άρθρο ενώνονται: em + o → no, de + a → da, por + o → pelo, a + a → à."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στο Πόρτο.",
+     "l2": "Moro no Porto.",
+     "hint": {
+      "el": "Συντομεύση: 'no'"
+     }
+    },
+    {
+     "l1": "Έρχομαι από την Ελλάδα.",
+     "l2": "Venho da Grécia.",
+     "hint": {
+      "el": "Συντομεύση: 'da'"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στο σούπερ μάρκετ.",
+     "l2": "Vou ao supermercado.",
+     "hint": {
+      "el": "Συντομεύση: 'ao'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / m /   / o /   / c / a / f / é",
+    "correct": "n / o /   / c / a / f / é",
+    "why": {
+     "el": "Μην γράφεις 'em o café' αντί για 'no café'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια είναι η συντομεύση για 'em + a';"
+    },
+    "solution": "em + a = na"
+   },
+   "tags": [
+    "kontraktion",
+    "no",
+    "pelo"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_005",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "el": "Προσωπικές αντωνυμίες: υποκείμενο, αντικείμενο, αντανακλαστικό"
+   },
+   "summary": {
+    "el": "Οι προσωπικές αντωνυμίες έχουν μορφές υποκειμένου, άμεσου και έμμεσου αντικειμένου και αντανακλαστικού."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'εγώ, με, μου' και 'ο ίδιος'. Στα πορτογαλικά οι ρόλοι είναι ξεχωριστοί: 'eu' (υποκείμενο), 'me' (αντικείμενο ή αντανακλαστικό), 'lhe' (έμμεσο αντικείμενο). Το υποκείμενο συχνά παραλείπεται: 'Moro em Lisboa' (Μένω στη Λισαβόνα). Δεν υπάρχει προσωπική πρόθεση 'a' όπως στα ισπανικά: 'Vejo Ana' (Βλέπω την Άνα), 'Vejo o professor' (Βλέπω τον καθηγητή).\n\nΠροσωπικές αντωνυμίες και ρόλοι:\n- eu | eu | me | me | me\n- tu | tu | te | te | te\n- ele-ela | ele/ela | o/a | lhe | se\n- nós | nós | nos | nos | nos\n- vocês-eles | vocês/eles | os/as | lhes | se\n- elas | elas | as | lhes | se"
+   },
+   "contrast": {
+    "el": "Οι προσωπικές αντωνυμίες έχουν τύπους για υποκείμενο (eu), αντικείμενο (me) και αυτοπαθή (me)."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στη Λισαβόνα.",
+     "l2": "Moro em Lisboa.",
+     "hint": {
+      "el": "Χωρίς 'eu'"
+     }
+    },
+    {
+     "l1": "Τον βλέπω.",
+     "l2": "Vejo-o.",
+     "hint": {
+      "el": "Άμεσο: 'o'"
+     }
+    },
+    {
+     "l1": "Της δίνω το βιβλίο.",
+     "l2": "Dou-lhe o livro.",
+     "hint": {
+      "el": "Έμμεσο: 'lhe'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "V / e / j / o / - / l / h / e /   / ( / ά / μ / ε / σ / ο /   / α / ν / τ / ι / κ / ε / ί / μ / ε / ν / ο / )",
+    "correct": "V / e / j / o / - / o / .",
+    "why": {
+     "el": "Μην λες 'Vejo-lhe' για άμεσο αντικείμενο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια είναι η αντανακλαστική αντωνυμία για το 'eu';"
+    },
+    "solution": "me (αντανακλαστικό του eu)"
+   },
+   "tags": [
+    "pronomen",
+    "reflexiv"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_006",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "el": "Ευγένεια: tu, você, o senhor, a senhora"
+   },
+   "summary": {
+    "el": "Το 'tu' είναι ανεπίσημο, ενώ η ευγενική αντροφή χρησιμοποιεί τρίτο πρόσωπο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά χρησιμοποιούμε 'εσύ' και 'εσείς' για ανεπίσημο και ευγενικό λόγο. Στα πορτογαλικά το 'tu' είναι ανεπίσημο ενικό: 'Moras em Lisboa' (Μένεις στη Λισαβόνα). Για ευγένεια χρησιμοποιούμε 'você', 'o senhor' ή 'a senhora' με ρήμα τρίτου προσώπου: 'Como está o senhor;' (Πώς είναι ο κύριος;). Για πληθυντικό χρησιμοποιούμε 'vocês' με τρίτο πρόσωπο πληθυντικού.\n\nΑντροφή και πρόσωπο του ρήματος:\n- Ανεπίσημο ενικό | tu | estás\n- Ευγενικό ενικό | você / o senhor / a senhora | está\n- Πληθυντικός | vocês | estão"
+   },
+   "contrast": {
+    "el": "Η ευγένεια δηλώνεται με você (Βραζιλία) ή o senhor/a senhora (Πορτογαλία) — τα ελληνικά έχουν πληθυντικό ευγενείας."
+   },
+   "examples": [
+    {
+     "l1": "Μένεις στη Λισαβόνα.",
+     "l2": "Moras em Lisboa.",
+     "hint": {
+      "el": "Ανεπίσημο: 'moras'"
+     }
+    },
+    {
+     "l1": "Ο κύριος είναι καλά.",
+     "l2": "O senhor está bem.",
+     "hint": {
+      "el": "Ευγένεια: 'está'"
+     }
+    },
+    {
+     "l1": "Μένετε στην ίδια πόλη.",
+     "l2": "Moram na mesma cidade.",
+     "hint": {
+      "el": "Πληθυντικός: 'moram'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "t / u /   / e / s / t / á",
+    "correct": "t / u /   / e / s / t / á / s",
+    "why": {
+     "el": "Μην χρησιμοποιείς 'tu está' σε ανεπίσημο λόγο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή χρησιμοποιούμε για ευγενικό ενικό;"
+    },
+    "solution": "o senhor / a senhora"
+   },
+   "tags": [
+    "hoeflichkeit",
+    "voce",
+    "senhor"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_007",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "el": "Κτητικά: o meu, a minha"
+   },
+   "summary": {
+    "el": "Τα κτητικά συμφωνούν με το ουσιαστικό και μπαίνουν συνήθως πριν από αυτό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'το βιβλίο μου' με το κτητικό μετά το ουσιαστικό. Στα πορτογαλικά λέμε 'o meu livro' (το βιβλίο μου), συνήθως πριν από το ουσιαστικό και συχνά με οριστικό άρθρο. Το κτητικό συμφωνεί σε γένος και αριθμό: 'a minha casa', 'os meus livros', 'as minhas chaves'.\n\nΚτητικά στον ενικό:\n- eu | o meu | a minha\n- tu | o teu | a tua\n- ele/ela/você | o seu | a sua\n- nós | o nosso | a nossa\n- vocês/eles/elas | o seu | a sua"
+   },
+   "contrast": {
+    "el": "Τα κτητικά παίρνουν άρθρο (o meu livro) — δεν υπάρχει αντίστοιχο στα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Ο πατέρας μου είναι εδώ.",
+     "l2": "O meu pai está aqui.",
+     "hint": {
+      "el": "Κτητικό πριν: 'O meu pai'"
+     }
+    },
+    {
+     "l1": "Η μητέρα μου είναι καθηγήτρια.",
+     "l2": "A minha mãe é professora.",
+     "hint": {
+      "el": "Θηλυκό: 'a minha mãe'"
+     }
+    },
+    {
+     "l1": "Το σπίτι μας είναι μικρό.",
+     "l2": "A nossa casa é pequena.",
+     "hint": {
+      "el": "Πληθυντικό: 'a nossa casa'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "o /   / l / i / v / r / o /   / m / e / u",
+    "correct": "o /   / m / e / u /   / l / i / v / r / o",
+    "why": {
+     "el": "Μην λες 'o livro meu'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει συνήθως το κτητικό στα πορτογαλικά;"
+    },
+    "solution": "o meu livro"
+   },
+   "tags": [
+    "possessiv",
+    "artikel"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_008",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 40,
+   "title": {
+    "el": "Δεικτικές αντωνυμίες: este, esse, aquele"
+   },
+   "summary": {
+    "el": "Οι δεικτικές αντωνυμίες συμφωνούν σε γένος και αριθμό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'αυτό το βιβλίο'. Στα πορτογαλικά οι δεικτικές αντωνυμίες έχουν τρία επίπεδα απόστασης: 'este' (αυτό κοντά μου), 'esse' (αυτό κοντά σου), 'aquele' (αυτό μακριά). Συμφωνούν σε γένος και αριθμό: 'esta casa', 'esses livros', 'aquelas meninas'. Οι ουδέτερες μορφές 'isto, isso, aquilo' χρησιμοποιούνται χωρίς ουσιαστικό.\n\nΔεικτικές αντωνυμίες:\n- Κοντά μου | este | esta | isto\n- Κοντά σου | esse | essa | isso\n- Μακριά | aquele | aquela | aquilo"
+   },
+   "contrast": {
+    "el": "Δεικτικά με τρεις αποστάσεις: este/esse/aquele, και ουδέτερες μορφές isto/isso/aquilo."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό το βιβλίο είναι καλό.",
+     "l2": "Este livro é bom.",
+     "hint": {
+      "el": "Αρσενικό: 'Este livro'"
+     }
+    },
+    {
+     "l1": "Αυτό το σπίτι είναι λευκό.",
+     "l2": "Esta casa é branca.",
+     "hint": {
+      "el": "Θηλυκό: 'Esta casa'"
+     }
+    },
+    {
+     "l1": "Αυτό εδώ είναι σημαντικό.",
+     "l2": "Isto é importante.",
+     "hint": {
+      "el": "Ουδέτερο: 'isto'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / s / t / e /   / c / a / s / a",
+    "correct": "e / s / t / a /   / c / a / s / a",
+    "why": {
+     "el": "Μην γράφεις 'este casa' αντί για 'esta casa'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή χρησιμοποιούμε για ουδέτερο χωρίς ουσιαστικό;"
+    },
+    "solution": "isto"
+   },
+   "tags": [
+    "demonstrativ",
+    "distanzen"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_013",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 50,
+   "title": {
+    "el": "Αντωνυμίες μετά από πρόθεση: para mim, para ti"
+   },
+   "summary": {
+    "el": "Μετά από προθέσεις χρησιμοποιούμε 'mim, ti, si, nós, vocês'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'για μένα', 'για σένα'. Στα πορτογαλικά μετά από προθέσεις όπως 'para', 'de', 'a' χρησιμοποιούμε ειδικές μορφές: 'para mim' (για μένα), 'para ti' (για σένα), 'para si' (για τον εαυτό/για εσάς ευγενικά), 'para nós' (για μας). Με το 'com' υπάρχουν ειδικές μορφές: 'comigo', 'contigo'.\n\nΑντωνυμίες μετά από πρόθεση:\n- eu | mim | para mim\n- tu | ti | para ti\n- ele/ela/você | si | para si\n- nós | nós | para nós\n- vocês/eles/elas | vocês | para vocês"
+   },
+   "contrast": {
+    "el": "Μετά από πρόθεση χρησιμοποιούνται οι τονισμένες αντωνυμίες (para mim, para ti), όχι eu/tu."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό είναι για μένα.",
+     "l2": "Isto é para mim.",
+     "hint": {
+      "el": "Πρόθεση: 'para mim'"
+     }
+    },
+    {
+     "l1": "Αυτό είναι για σένα.",
+     "l2": "Isto é para ti.",
+     "hint": {
+      "el": "Πρόθεση: 'para ti'"
+     }
+    },
+    {
+     "l1": "Αυτό είναι για μας.",
+     "l2": "Isto é para nós.",
+     "hint": {
+      "el": "Πρόθεση: 'para nós'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "p / a / r / a /   / e / u",
+    "correct": "p / a / r / a /   / m / i / m",
+    "why": {
+     "el": "Μην λες 'para eu' μετά από πρόθεση."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'για σένα' στα πορτογαλικά;"
+    },
+    "solution": "para mim"
+   },
+   "tags": [
+    "pronomen",
+    "tonische_pronomen"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_004",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 60,
+   "title": {
+    "el": "Θέση αντωνυμιών: ενκλιτική και προκλιτική"
+   },
+   "summary": {
+    "el": "Στο ευρωπαϊκό πορτογαλικό η αντωνυμία συνήθως ακολουθεί το ρήμα με παύλα, αλλά μετά από 'não' προηγείται."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'μου το δίνει' με αντωνυμίες πριν από το ρήμα. Στο ευρωπαϊκό πορτογαλικό η κανονική θέση σε κατάφαση είναι εγκλιτική: 'Chamo-me Ana' (Λέγομαι Άνα), 'Vejo-o' (Τον βλέπω), 'Dou-lhe o livro' (Της δίνω το βιβλίο). Με άρνηση ή λέξεις όπως 'nunca' η αντωνυμία μπαίνει πριν: 'Não me chamo' (Δεν λέγομαι), 'Nunca te vejo' (Δεν σε βλέπω ποτέ). Σε προστακτική: 'Dá-mo' (Δώσ' το μου)· με άρνηση: 'Não me dá' (Δεν μου δίνει).\n\nΘέση αντωνυμίας:\n- Κατάφαση | Chamo-me Ana.\n- Άρνηση | Não me chamo Ana.\n- Με 'nunca' | Nunca te vejo."
+   },
+   "contrast": {
+    "el": "Η θέση της αντωνυμίας εξαρτάται από τη λέξη πριν: μετά το δεν γίνεται proklise (não me chamo)."
+   },
+   "examples": [
+    {
+     "l1": "Λέγομαι Άνα.",
+     "l2": "Chamo-me Ana.",
+     "hint": {
+      "el": "Εγκλιση: 'Chamo-me'"
+     }
+    },
+    {
+     "l1": "Τον βλέπω.",
+     "l2": "Vejo-o.",
+     "hint": {
+      "el": "Εγκλιση: 'Vejo-o'"
+     }
+    },
+    {
+     "l1": "Δεν σε βλέπω ποτέ.",
+     "l2": "Nunca te vejo.",
+     "hint": {
+      "el": "Πρόθεση: 'Nunca te'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "m / e /   / c / h / a / m / o /   / ( / μ / ε / τ / ά /   / τ / ο /   / n / ã / o / )",
+    "correct": "n / ã / o /   / m / e /   / c / h / a / m / o",
+    "why": {
+     "el": "Στην κατάφαση μην γράφεις 'me chamo' στο ευρωπαϊκό πρότυπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει η αντωνυμία μετά από 'não';"
+    },
+    "solution": "não me chamo"
+   },
+   "tags": [
+    "pronomen",
+    "proklise",
+    "enklise"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_010",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "el": "Συμφωνία επιθέτων"
+   },
+   "summary": {
+    "el": "Το επίθετο συμφωνεί σε γένος και αριθμό και συνήθως ακολουθεί το ουσιαστικό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά το επίθετο κλίνεται και μπορεί να σταθεί πριν ή μετά το ουσιαστικό: ο ευγενικός άνθρωπος. Στα πορτογαλικά το επίθετο συμφωνεί επίσης σε γένος και αριθμό, αλλά συνήθως μπαίνει μετά το ουσιαστικό: 'o homem gentil' (ο ευγενικός άνθρωπος), 'a casa branca' (το άσπρο σπίτι), 'os livros pequenos' (τα μικρά βιβλία).\n\nΣυμφωνία επιθέτου:\n- Αρσενικό | alto | o homem alto\n- Θηλυκό | alta | a casa alta\n- Πληθυντικός αρσ. | altos | os homens altos\n- Πληθυντικός θηλ. | altas | as casas altas"
+   },
+   "contrast": {
+    "el": "Τα επίθετα έπονται συνήθως και συμφωνούν σε γένος/αριθμό (a casa branca)."
+   },
+   "examples": [
+    {
+     "l1": "Ο άντρας είναι ευγενικός.",
+     "l2": "O homem é gentil.",
+     "hint": {
+      "el": "Επίθετο: 'gentil'"
+     }
+    },
+    {
+     "l1": "Το σπίτι είναι άσπρο.",
+     "l2": "A casa é branca.",
+     "hint": {
+      "el": "Γένος: 'branca'"
+     }
+    },
+    {
+     "l1": "Τα βιβλία είναι μικρά.",
+     "l2": "Os livros são pequenos.",
+     "hint": {
+      "el": "Πληθυντικός: 'pequenos'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "a /   / c / a / s / a /   / b / r / a / n / c / o",
+    "correct": "a /   / c / a / s / a /   / b / r / a / n / c / a",
+    "why": {
+     "el": "Μην γράφεις 'a casa branco'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει συνήθως το επίθετο σε σχέση με το ουσιαστικό;"
+    },
+    "solution": "a casa branca"
+   },
+   "tags": [
+    "adjektiv",
+    "stellung",
+    "kongruenz"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "el": "Πρόθεση 'em': τόπος και χρόνος"
+   },
+   "summary": {
+    "el": "Το 'em' σημαίνει 'σε' και συχνά γίνεται 'no, na' με το άρθρο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'στη Λισαβόνα', 'στο καφενείο', 'στο σπίτι'. Στα πορτογαλικά χρησιμοποιούμε το 'em' (σε) για τόπο και χρόνο: 'em Lisboa' (στη Λισαβόνα), 'em casa' (στο σπίτι), 'em janeiro' (τον Ιανουάριο). Με άρθρο γίνεται 'no' και 'na': 'no café', 'na escola'.\n\nΧρήσεις του 'em':\n- Τόπος χωρίς άρθρο | em Lisboa\n- Τόπος με άρθρο | no café\n- Χρόνος | em janeiro"
+   },
+   "contrast": {
+    "el": "Το em ενώνεται με το άρθρο (no/na) και καλύπτει τόπο και χρόνο."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στη Λισαβόνα.",
+     "l2": "Moro em Lisboa.",
+     "hint": {
+      "el": "Τόπος: 'em Lisboa'"
+     }
+    },
+    {
+     "l1": "Είμαι στο καφενείο.",
+     "l2": "Estou no café.",
+     "hint": {
+      "el": "Συντομεύση: 'no café'"
+     }
+    },
+    {
+     "l1": "Τον Ιανουάριο κάνει κρύο.",
+     "l2": "Em janeiro está frio.",
+     "hint": {
+      "el": "Χρόνος: 'em janeiro'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / m /   / o /   / c / a / f / é",
+    "correct": "n / o /   / c / a / f / é",
+    "why": {
+     "el": "Μην γράφεις 'em o café'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια είναι η συντομεύση για 'em + o';"
+    },
+    "solution": "no"
+   },
+   "tags": [
+    "praepositionen",
+    "em",
+    "kontraktion"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "el": "Πρόθεση 'de': προέλευση και σχέση"
+   },
+   "summary": {
+    "el": "Το 'de' δείχνει προέλευση, ιδιοκτησία ή τρόπο και γίνεται 'do, da'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'από την Ελλάδα', 'το βιβλίο του Πάολο', 'με λεωφορείο'. Στα πορτογαλικά χρησιμοποιούμε το 'de' (από, του, με) για προέλευση, ιδιοκτησία και μέσο: 'Venho da Grécia' (Έρχομαι από την Ελλάδα), 'o carro do Paulo' (το αυτοκίνητο του Πάολο), 'de autocarro' (με λεωφορείο).\n\nΧρήσεις του 'de':\n- Προέλευση | da Grécia\n- Ιδιοκτησία | do Paulo\n- Μέσο μεταφοράς | de autocarro"
+   },
+   "contrast": {
+    "el": "Το de δηλώνει προέλευση και ύλη και ενώνεται με το άρθρο (do/da)."
+   },
+   "examples": [
+    {
+     "l1": "Έρχομαι από την Ελλάδα.",
+     "l2": "Venho da Grécia.",
+     "hint": {
+      "el": "Προέλευση: 'da Grécia'"
+     }
+    },
+    {
+     "l1": "Το αυτοκίνητο του Πάολο είναι μπλε.",
+     "l2": "O carro do Paulo é azul.",
+     "hint": {
+      "el": "Ιδιοκτησία: 'do Paulo'"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στη δουλειά με λεωφορείο.",
+     "l2": "Vou para o trabalho de autocarro.",
+     "hint": {
+      "el": "Μέσο: 'de autocarro'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "V / e / n / h / o /   / d / e /   / G / r / é / c / i / a",
+    "correct": "V / e / n / h / o /   / d / a /   / G / r / é / c / i / a / .",
+    "why": {
+     "el": "Μην λες 'Venho de Grécia' αν η χώρα έχει άρθρο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'με λεωφορείο' στα πορτογαλικά;"
+    },
+    "solution": "de autocarro"
+   },
+   "tags": [
+    "praepositionen",
+    "de"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "el": "Πρόθεση 'a': κατεύθυνση, χρόνος, τρόπος"
+   },
+   "summary": {
+    "el": "Το 'a' δείχνει προορισμό, ώρα ή τρόπο και γίνεται 'ao, à, às'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'πηγαίνω στη Λισαβόνα', 'στις οκτώ', 'με τα πόδια'. Στα πορτογαλικά χρησιμοποιούμε το 'a' (σε, στις, με): 'Vou a Lisboa' (Πηγαίνω στη Λισαβόνα), 'às oito' (στις οκτώ), 'a pé' (με τα πόδια). Με άρθρο γίνονται 'ao', 'à', 'aos', 'às'.\n\nΧρήσεις του 'a':\n- Προορισμός αρσενικό | ao café\n- Προορισμός θηλυκό | à escola\n- Ώρα πληθυντικός | às oito\n- Τρόπος | a pé"
+   },
+   "contrast": {
+    "el": "Το a δηλώνει κατεύθυνση και ώρα (às oito) και ενώνεται με το άρθρο (ao/à)."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στη Λισαβόνα.",
+     "l2": "Vou a Lisboa.",
+     "hint": {
+      "el": "Προορισμός: 'a Lisboa'"
+     }
+    },
+    {
+     "l1": "Φτάνω στις οκτώ.",
+     "l2": "Chego às oito.",
+     "hint": {
+      "el": "Ώρα: 'às oito'"
+     }
+    },
+    {
+     "l1": "Πηγαίνω με τα πόδια.",
+     "l2": "Vou a pé.",
+     "hint": {
+      "el": "Τρόπος: 'a pé'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "a /   / a / s /   / o / i / t / o",
+    "correct": "à / s /   / o / i / t / o",
+    "why": {
+     "el": "Μην γράφεις 'a as oito'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'στις οκτώ' στα πορτογαλικά;"
+    },
+    "solution": "às oito"
+   },
+   "tags": [
+    "praepositionen",
+    "a",
+    "uhrzeit"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_004",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 40,
+   "title": {
+    "el": "Πρόθεση 'por': αιτία, διαδρομή, παράγοντας"
+   },
+   "summary": {
+    "el": "Το 'por' σημαίνει 'για, λόγω, μέσω' και γίνεται 'pelo, pela'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'μέσω του πάρκου', 'για σένα', 'λόγω του καιρού'. Στα πορτογαλικά το 'por' (για, λόγω, μέσω) χρησιμοποιείται για αιτία, διαδρομή ή σταθερές εκφράσεις: 'Passo pelo parque' (Περνώ μέσα από το πάρκο), 'por ti' (για σένα), 'por favor' (παρακαλώ). Με άρθρο γίνεται 'pelo' και 'pela'.\n\nΧρήσεις του 'por':\n- Διαδρομή | pelo parque\n- Αιτία | por causa do tempo\n- Έκφραση | por favor"
+   },
+   "contrast": {
+    "el": "Το por δηλώνει αιτία/διαδρομή και ενώνεται σε pelo/pela."
+   },
+   "examples": [
+    {
+     "l1": "Περνώ μέσα από το πάρκο.",
+     "l2": "Passo pelo parque.",
+     "hint": {
+      "el": "Διαδρομή: 'pelo parque'"
+     }
+    },
+    {
+     "l1": "Το κάνω για σένα.",
+     "l2": "Faço isto por ti.",
+     "hint": {
+      "el": "Αιτία: 'por ti'"
+     }
+    },
+    {
+     "l1": "Ένα καφέ, παρακαλώ.",
+     "l2": "Um café, por favor.",
+     "hint": {
+      "el": "Έκφραση: 'por favor'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "p / o / r /   / o /   / p / a / r / q / u / e",
+    "correct": "p / e / l / o /   / p / a / r / q / u / e",
+    "why": {
+     "el": "Μην γράφεις 'por o parque'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια είναι η συντομεύση για 'por + o';"
+    },
+    "solution": "pelo"
+   },
+   "tags": [
+    "praepositionen",
+    "por"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_005",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 50,
+   "title": {
+    "el": "Πρόθεση 'para': προορισμός και σκοπός"
+   },
+   "summary": {
+    "el": "Το 'para' δείχνει κατεύθυνση ή σκοπό: para Lisboa, para estudar."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'για το σπίτι', 'για σένα', 'για να δουλέψω'. Στα πορτογαλικά το 'para' (για, προς) δείχνει προορισμό ή σκοπό: 'Vou para casa' (Πηγαίνω στο σπίτι), 'Este livro é para ti' (Αυτό το βιβλίο είναι για σένα), 'Estudo para trabalhar' (Μελετώ για να δουλέψω).\n\nΧρήσεις του 'para':\n- Προορισμός | para casa\n- Σκοπός | para estudar\n- Πρόσωπο | para mim"
+   },
+   "contrast": {
+    "el": "Το para δηλώνει προορισμό/σκοπό και δεν ενώνεται με άρθρο."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό το βιβλίο είναι για σένα.",
+     "l2": "Este livro é para ti.",
+     "hint": {
+      "el": "Πρόσωπο: 'para ti'"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στο σπίτι.",
+     "l2": "Vou para casa.",
+     "hint": {
+      "el": "Προορισμός: 'para casa'"
+     }
+    },
+    {
+     "l1": "Μελετώ για να εργαστώ.",
+     "l2": "Estudo para trabalhar.",
+     "hint": {
+      "el": "Σκοπός: 'para trabalhar'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "p / a / r / a /   / e / u",
+    "correct": "p / a / r / a /   / m / i / m",
+    "why": {
+     "el": "Μην λες 'para eu' μετά από πρόθεση."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'για μένα' στα πορτογαλικά;"
+    },
+    "solution": "para mim"
+   },
+   "tags": [
+    "praepositionen",
+    "para"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_005",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "el": "Σύνδεσμοι: e, mas, porque, que"
+   },
+   "summary": {
+    "el": "Βασικοί σύνδεσμοι συνδέουν προτάσεις: e, mas, porque, que."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά χρησιμοποιούμε 'και', 'αλλά', 'επειδή', 'ότι'. Στα πορτογαλικά οι αντίστοιχοι σύνδεσμοι είναι 'e' (και), 'mas' (αλλά), 'porque' (επειδή), 'que' (ότι). Η σειρά των λέξεων μετά τον σύνδεσμο μένει συνήθως η ίδια: 'Falo grego e português' (Μιλώ ελληνικά και πορτογαλικά).\n\nΒασικοί σύνδεσμοι:\n- e | προσθήκη | Falo grego e português.\n- mas | αντίθεση | Quero, mas não posso.\n- porque | αιτία | Estudo porque trabalho.\n- que | δεύτερη πρόταση | Acho que sim."
+   },
+   "contrast": {
+    "el": "Οι σύνδεσμοι e, mas, porque, que — το porque γράφεται μαζί, το por que χωριστά σημαίνει «γιατί;»."
+   },
+   "examples": [
+    {
+     "l1": "Μιλώ ελληνικά και πορτογαλικά.",
+     "l2": "Falo grego e português.",
+     "hint": {
+      "el": "Σύνδεσμος: 'e'"
+     }
+    },
+    {
+     "l1": "Θέλω, αλλά δεν μπορώ.",
+     "l2": "Quero, mas não posso.",
+     "hint": {
+      "el": "Σύνδεσμος: 'mas'"
+     }
+    },
+    {
+     "l1": "Μελετώ επειδή εργάζομαι.",
+     "l2": "Estudo porque trabalho.",
+     "hint": {
+      "el": "Σύνδεσμος: 'porque'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "p / o / r /   / q / u / e /   / ( / γ / ι / α /   / α / ι / τ / ί / α / )",
+    "correct": "p / o / r / q / u / e",
+    "why": {
+     "el": "Μην χρησιμοποιείς 'por que' αντί για 'porque' σε αιτιολόγηση."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος σύνδεσμος σημαίνει 'επειδή';"
+    },
+    "solution": "porque"
+   },
+   "tags": [
+    "konjunktionen",
+    "porque"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_001",
+   "level": "A1",
+   "category": "ser_estar",
+   "order": 10,
+   "title": {
+    "el": "Ser και estar: δύο ρήματα για το 'είμαι'"
+   },
+   "summary": {
+    "el": "Το 'ser' εκφράζει μόνιμα χαρακτηριστικά, το 'estar' κατάσταση ή τόπο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'είμαι' και για μόνιμα και για προσωρινά νοήματα: είμαι Έλληνας, είμαι κουρασμένος. Στα πορτογαλικά υπάρχουν δύο ρήματα: ser (είμαι μόνιμα) και estar (είμαι προσωρινά ή σε τόπο). Το 'Sou grego' δηλώνει εθνικότητα, ενώ 'Estou cansado' δηλώνει κατάσταση. Στους πίνακες χρησιμοποιούμε τις μορφές eu / tu / ele-ela / nós / vocês-eles / elas· το 'vós' δεν είναι απαραίτητο στο Α1.\n\nΤα 'ser' και 'estar' στον ενεστώτα:\n- eu | sou | estou\n- tu | és | estás\n- ele-ela | é | está\n- nós | somos | estamos\n- vocês-eles | são | estão\n- elas | são | estão"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ένα «είμαι»· τα πορτογαλικά ser (μόνιμο) και estar (κατάσταση/τόπος)."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι Έλληνας.",
+     "l2": "Sou grego.",
+     "hint": {
+      "el": "Εθνικότητα: 'Sou grego'"
+     }
+    },
+    {
+     "l1": "Είμαι κουρασμένος.",
+     "l2": "Estou cansado.",
+     "hint": {
+      "el": "Κατάσταση: 'Estou cansado'"
+     }
+    },
+    {
+     "l1": "Είμαι στο σπίτι.",
+     "l2": "Estou em casa.",
+     "hint": {
+      "el": "Τόπος: 'Estou em casa'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / s / t / o / u /   / g / r / e / g / o /   / ( / μ / ό / ν / ι / μ / ο / )",
+    "correct": "s / o / u /   / g / r / e / g / o",
+    "why": {
+     "el": "Μην χρησιμοποιείς 'estou grego' για μόνιμο χαρακτηριστικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε χρησιμοποιούμε 'estar' αντί για 'ser';"
+    },
+    "solution": "Estou em casa. / Sou grego."
+   },
+   "tags": [
+    "ser",
+    "estar"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_002",
+   "level": "A1",
+   "category": "ser_estar",
+   "order": 20,
+   "title": {
+    "el": "Το 'ser' για ταυτότητα και επάγγελμα"
+   },
+   "summary": {
+    "el": "Το 'ser' χρησιμοποιείται για εθνικότητα, επάγγελμα και μόνιμη ιδιότητα."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'Είμαι καθηγητής' και 'Είμαι Έλληνας'. Στα πορτογαλικά χρησιμοποιούμε το 'ser' (είμαι) για αυτά: 'Sou professor' (Είμαι καθηγητής) χωρίς αόριστο άρθρο και 'Sou grego' (Είμαι Έλληνας) με πεζό γράμμα. Για μόνιμη ιδιότητα λέμε 'A casa é branca' (Το σπίτι είναι άσπρο). Η εθνικότητα και τα επαγγέλματα δεν γράφονται με κεφαλαίο στα πορτογαλικά.\n\nΧρήσεις του 'ser':\n- Εθνικότητα | Sou grego.\n- Επάγγελμα | Sou professor.\n- Μόνιμη ιδιότητα | A casa é branca."
+   },
+   "contrast": {
+    "el": "Στο επάγγελμα τα πορτογαλικά χρησιμοποιούν ser χωρίς άρθρο, όπως και τα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι καθηγητής.",
+     "l2": "Sou professor.",
+     "hint": {
+      "el": "Επάγγελμα: 'Sou professor'"
+     }
+    },
+    {
+     "l1": "Είμαι Έλληνας.",
+     "l2": "Sou grego.",
+     "hint": {
+      "el": "Εθνικότητα: 'Sou grego'"
+     }
+    },
+    {
+     "l1": "Η πόλη είναι μεγάλη.",
+     "l2": "A cidade é grande.",
+     "hint": {
+      "el": "Ιδιότητα: 'é grande'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "S / o / u /   / u / m /   / p / r / o / f / e / s / s / o / r",
+    "correct": "S / o / u /   / p / r / o / f / e / s / s / o / r / .",
+    "why": {
+     "el": "Μην βάζεις άρθρο στο επάγγελμα: όχι 'Sou um professor' σε απλή ταυτότητα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'Είμαι καθηγητής' στα πορτογαλικά;"
+    },
+    "solution": "Sou professor."
+   },
+   "tags": [
+    "ser",
+    "beruf"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_003",
+   "level": "A1",
+   "category": "ser_estar",
+   "order": 30,
+   "title": {
+    "el": "Το 'estar' για τόπο και προσωρινή κατάσταση"
+   },
+   "summary": {
+    "el": "Το 'estar' χρησιμοποιείται για τοποθεσία και προσωρινές καταστάσεις."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'είμαι στο σπίτι' ή 'είμαι κουρασμένος' με το ίδιο ρήμα. Στα πορτογαλικά χρησιμοποιούμε το 'estar' (είμαι) για τόπο και προσωρινή κατάσταση: 'Estou em casa' (Είμαι στο σπίτι), 'Estou no café' (Είμαι στο καφενείο), 'Estou cansado' (Είμαι κουρασμένος). Η θέση εκφράζεται συχνά με 'em' και συντομεύσεις 'no' και 'na'.\n\nΧρήσεις του 'estar':\n- Τόπος | Estou em casa.\n- Τόπος με άρθρο | Estou no café.\n- Κατάσταση | Estou cansado."
+   },
+   "contrast": {
+    "el": "Ο τόπος δηλώνεται με estar, όχι με ser — αντίθετα από τη συνήθεια του ελληνόφωνου."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι στο σπίτι.",
+     "l2": "Estou em casa.",
+     "hint": {
+      "el": "Τόπος: 'em casa'"
+     }
+    },
+    {
+     "l1": "Είμαι στο καφενείο.",
+     "l2": "Estou no café.",
+     "hint": {
+      "el": "Συντομεύση: 'no'"
+     }
+    },
+    {
+     "l1": "Η μητέρα είναι κουρασμένη.",
+     "l2": "A mãe está cansada.",
+     "hint": {
+      "el": "Γένος: 'cansada'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "S / o / u /   / e / m /   / c / a / s / a",
+    "correct": "E / s / t / o / u /   / e / m /   / c / a / s / a / .",
+    "why": {
+     "el": "Μην λες 'Sou em casa' για τόπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο ρήμα χρησιμοποιούμε για προσωρινή κατάσταση;"
+    },
+    "solution": "Estou em casa."
+   },
+   "tags": [
+    "estar",
+    "ort"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_004",
+   "level": "A1",
+   "category": "ser_estar",
+   "order": 40,
+   "title": {
+    "el": "Το 'ter' για κατοχή, ηλικία και αισθήματα"
+   },
+   "summary": {
+    "el": "Το 'ter' σημαίνει 'έχω' και αντικαθιστά ελληνικές εκφράσεις με 'είμαι' ή ρήματα αίσθησης."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'έχω ένα βιβλίο', αλλά για ηλικία λέμε 'είμαι είκοσι χρονών' και για αισθήματα λέμε 'πεινάω' ή 'κρυώνω'. Στα πορτογαλικά χρησιμοποιούμε συχνά το 'ter' (έχω): 'Tenho um livro' (Έχω ένα βιβλίο), 'Tenho vinte anos' (Είμαι είκοσι χρονών), 'Tenho fome' (Πεινάω), 'Tenho frio' (Κρυώνω), 'Tenho medo' (Φοβάμαι).\n\nΤο 'ter' στον ενεστώτα:\n- eu | tenho\n- tu | tens\n- ele-ela | tem\n- nós | temos\n- vocês-eles | têm\n- elas | têm"
+   },
+   "contrast": {
+    "el": "Ηλικία και κατοχή με ter: Tenho vinte anos."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα βιβλίο.",
+     "l2": "Tenho um livro.",
+     "hint": {
+      "el": "Κατοχή: 'Tenho um livro'"
+     }
+    },
+    {
+     "l1": "Είμαι είκοσι χρονών.",
+     "l2": "Tenho vinte anos.",
+     "hint": {
+      "el": "Ηλικία: 'vinte anos'"
+     }
+    },
+    {
+     "l1": "Πεινάω.",
+     "l2": "Tenho fome.",
+     "hint": {
+      "el": "Αίσθηση: 'Tenho fome'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "S / o / u /   / v / i / n / t / e /   / a / n / o / s",
+    "correct": "T / e / n / h / o /   / v / i / n / t / e /   / a / n / o / s / .",
+    "why": {
+     "el": "Μην λες 'Sou vinte anos' για ηλικία."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς εκφράζουμε την ηλικία στα πορτογαλικά;"
+    },
+    "solution": "Tenho vinte anos."
+   },
+   "tags": [
+    "ter",
+    "alter"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_005",
+   "level": "A1",
+   "category": "ser_estar",
+   "order": 50,
+   "title": {
+    "el": "Το 'há' για ύπαρξη: 'υπάρχει' και 'υπάρχουν'"
+   },
+   "summary": {
+    "el": "Το 'há' είναι απρόσωπο και μεταφράζει το 'υπάρχει' ή 'υπάρχουν'."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'υπάρχει ένα φαρμακείο' ή 'υπάρχουν δύο αυτοκίνητα'. Στα πορτογαλικά χρησιμοποιούμε το απρόσωπο 'há' (υπάρχει/υπάρχουν) και στον ενικό και στον πληθυντικό: 'Há uma farmácia' (Υπάρχει ένα φαρμακείο), 'Há dois carros' (Υπάρχουν δύο αυτοκίνητα). Στο Α1 δεν χρειάζεται να χρησιμοποιήσεις άλλη μορφή για ύπαρξη.\n\nΈκφραση ύπαρξης με 'haver':\n- Υπάρχει | Há\n- Υπάρχουν | Há\n- Δεν υπάρχει | Não há"
+   },
+   "contrast": {
+    "el": "Το «υπάρχει/υπάρχουν» είναι há, αμετάβλητο σε ενικό και πληθυντικό."
+   },
+   "examples": [
+    {
+     "l1": "Υπάρχει ένα φαρμακείο.",
+     "l2": "Há uma farmácia.",
+     "hint": {
+      "el": "Ύπαρξη: 'Há uma farmácia'"
+     }
+    },
+    {
+     "l1": "Υπάρχουν δύο αυτοκίνητα.",
+     "l2": "Há dois carros.",
+     "hint": {
+      "el": "Πληθυντικός: 'Há dois carros'"
+     }
+    },
+    {
+     "l1": "Δεν υπάρχει μετρό.",
+     "l2": "Não há metro.",
+     "hint": {
+      "el": "Άρνηση: 'Não há'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "H / ã / o /   / d / o / i / s /   / c / a / r / r / o / s",
+    "correct": "H / á /   / d / o / i / s /   / c / a / r / r / o / s / .",
+    "why": {
+     "el": "Μην λες 'Hão dois carros' για ύπαρξη στον πληθυντικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'υπάρχουν δύο αυτοκίνητα' στα πορτογαλικά;"
+    },
+    "solution": "Há dois carros."
+   },
+   "tags": [
+    "ha",
+    "existenz"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_dec_011",
+   "level": "A1",
+   "category": "numbers_time",
+   "order": 10,
+   "title": {
+    "el": "Αριθμητικά: um, uma, vinte e dois"
+   },
+   "summary": {
+    "el": "Τα αριθμητικά συνδέονται συχνά με 'e' και το 'um/uma' συμφωνεί σε γένος."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε 'είκοσι δύο' χωρίς σύνδεσμο. Στα πορτογαλικά γράφουμε 'vinte e dois' (είκοσι δύο) με το 'e' (και) ανάμεσα στις δεκάδες και τις μονάδες. Το 'um' και 'uma' συμφωνούν σε γένος: 'um livro', 'uma casa'. Το 'dois' είναι αρσενικό και 'duas' θηλυκό.\n\nΑριθμητικά και γένος:\n- 1 | um | uma\n- 2 | dois | duas\n- 21 | vinte e um | vinte e uma\n- 100 | cem | cem"
+   },
+   "contrast": {
+    "el": "Οι αριθμοί από το 21 γράφονται με e (vinte e um) — σε αντίθεση με τα ελληνικά «είκοσι ένα»."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα βιβλίο.",
+     "l2": "Tenho um livro.",
+     "hint": {
+      "el": "Αρσενικό: 'um'"
+     }
+    },
+    {
+     "l1": "Έχω δύο αδελφές.",
+     "l2": "Tenho duas irmãs.",
+     "hint": {
+      "el": "Θηλυκό: 'duas'"
+     }
+    },
+    {
+     "l1": "Είκοσι δύο μαθητές είναι εδώ.",
+     "l2": "Vinte e dois alunos estão aqui.",
+     "hint": {
+      "el": "Αριθμός: 'vinte e dois'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "d / o / i / s /   / c / a / s / a / s",
+    "correct": "d / u / a / s /   / c / a / s / a / s",
+    "why": {
+     "el": "Μην λες 'dois casas' για θηλυκό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γράφουμε τον αριθμό '21' στα πορτογαλικά;"
+    },
+    "solution": "vinte e um"
+   },
+   "tags": [
+    "zahlen"
+   ]
+  }
+ ]
+}

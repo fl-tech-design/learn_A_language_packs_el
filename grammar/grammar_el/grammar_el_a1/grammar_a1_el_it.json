@@ -1,0 +1,2281 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "el",
+  "l2": "it"
+ },
+ "ui_languages": [
+  "el"
+ ],
+ "l1_variant": "el-GR",
+ "l2_variant": "it-IT",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors"
+  ]
+ },
+ "field_docs": {
+  "id": "Σταθερό αναγνωριστικό μπλοκ, μορφή gr_a1_<l2>_<area>_<nnn> (κλειδί προόδου)",
+  "level": "Επίπεδο CEFR, π.χ. A1",
+  "category": "Κωδικός κατηγορίας από το categories",
+  "order": "Σειρά ταξινόμησης μέσα στην κατηγορία, ανά 10",
+  "title": "Τίτλος για το UI, ανά γλώσσα UI",
+  "summary": "Μία πρόταση για τη λίστα, ανά γλώσσα UI",
+  "explanation": "Λεπτομερής εξήγηση, ανά γλώσσα UI",
+  "contrast": "Βασική διαφορά L1 - L2, ανά γλώσσα UI",
+  "examples": "Λίστα από {l1, l2, hint?}; hint ανά γλώσσα UI",
+  "pitfall": "{wrong, correct, why}; wrong/correct στη L2, why ανά γλώσσα UI",
+  "quick_check": "{task (γλώσσα UI), solution (L2), accepted (L2, προαιρετικό)}",
+  "prerequisites": "προαιρετικό, IDs μπλοκ που πρέπει να διαβαστούν πρώτα",
+  "exam_focus": "προαιρετικό, υπόδειξη εξέτασης, ανά γλώσσα UI",
+  "tags": "ελεύθερες λέξεις-κλειδιά για φίλτρο/αναζήτηση"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "el": "Αρχάριος"
+   },
+   "can_do": {
+    "el": "Να κατανοεί και να σχηματίζει απλές προτάσεις για τον εαυτό του και την καθημερινή ζωή."
+   },
+   "exams": []
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Δομή πρότασης και σειρά λέξεων"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ερωτήσεις και άρνηση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 3,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ρήματα και χρόνοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 4,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ουσιαστικά και άρθρα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αντωνυμίες"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Επίθετα και σύγκριση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Προθέσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "essere_avere",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "essere, avere, andare, fare"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Τροπικά ρήματα (potere, volere, dovere)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "numbers_time",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αριθμοί"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_it_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "el": "Σειρά λέξεων και παράλειψη υποκειμένου"
+   },
+   "summary": {
+    "el": "Η κανονική σειρά είναι υποκείμενο-ρήμα-αντικείμενο, αλλά το υποκείμενο συχνά παραλείπεται."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά επιτρέπουν συχνά την παράλειψη του υποκειμένου: μένω στη Ρώμη. Τα ιταλικά κάνουν το ίδιο, επειδή η ρηματική κατάληξη δείχνει το πρόσωπο: Abito a Roma (Μένω στη Ρώμη), Lavoro ogni giorno (Δουλεύω κάθε μέρα). Η βασική σειρά είναι συνήθως υποκείμενο-ρήμα-αντικείμενο, αλλά το υποκείμενο δεν είναι υποχρεωτικό. Οι αντωνυμίες io (εγώ), tu (εσύ), lui/lei (αυτός/αυτή) εμφανίζονται για έμφαση: Io parlo greco (Εγώ μιλάω ελληνικά), ή για αντίθεση: Io lavoro e lei studia (Εγώ δουλεύω και αυτή σπουδάζει).\n\nΥποκείμενο και σειρά λέξεων:\n- χωρίς υποκείμενο | Abito a Roma. | η κατάληξη δείχνει πρόσωπο\n- χωρίς υποκείμενο | Lavoro ogni giorno. | κανονική αφήγηση\n- με έμφαση | Io parlo greco. | τονισμένο υποκείμενο\n- με αντίθεση | Io lavoro e lei studia. | σύγκριση προσώπων"
+   },
+   "contrast": {
+    "el": "Τα ιταλικά μπορούν να παραλείψουν το υποκείμενο όπως τα ελληνικά, γιατί το ρήμα δείχνει το πρόσωπο."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στη Ρώμη.",
+     "l2": "Abito a Roma.",
+     "hint": {
+      "el": "χωρίς io: abito"
+     }
+    },
+    {
+     "l1": "Δουλεύω κάθε μέρα.",
+     "l2": "Lavoro ogni giorno.",
+     "hint": {
+      "el": "χωρίς io: lavoro"
+     }
+    },
+    {
+     "l1": "Εγώ δουλεύω και αυτή σπουδάζει.",
+     "l2": "Io lavoro e lei studia.",
+     "hint": {
+      "el": "αντίθεση: io, lei"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "υ / π / ο / κ / ε / ί / μ / ε / ν / ο /   / σ / ε /   / κ / ά / θ / ε /   / π / ρ / ό / τ / α / σ / η",
+    "correct": "A / b / i / t / o /   / a /   / R / o / m / a / .",
+    "why": {
+     "el": "Μην βάζεις υποκείμενο σε κάθε πρόταση χωρίς λόγο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Γιατι μπορουμε να πουμε 'Abito a Roma' χωρις io;"
+    },
+    "solution": "Abito a Roma."
+   },
+   "tags": [
+    "wortstellung",
+    "subjekt"
+   ]
+  },
+  {
+   "id": "gr_a1_it_syn_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "el": "Ερωτήσεις με ?"
+   },
+   "summary": {
+    "el": "Οι ερωτήσεις γράφονται με ? στο τέλος και χωρίς αρχικό ¿."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά γράφουν ερώτηση με το ελληνικό ερωτηματικό στο τέλος: Μένεις στο Παρίσι; Στα ιταλικά, η ερώτηση γράφεται με λατινικό ? στο τέλος και χωρίς αρχικό σύμβολο όπως το ισπανικό ¿. Η σειρά των λέξεων συχνά δεν αλλάζει: Abiti a Roma? (Μένεις στη Ρώμη;). Για ερωτήσεις με ερωτηματική λέξη χρησιμοποιούμε chi (ποιος), che cosa (τι), dove (πού), quando (πότε), perché (γιατί): Dove abiti? (Πού μένεις;), Perché studi? (Γιατί σπουδάζεις;).\n\nΕρωτήσεις στα ιταλικά:\n- ναι/όχι | Abiti a Roma? | Μένεις στη Ρώμη;\n- ερωτηματική λέξη | Dove abiti? | Πού μένεις;\n- ερώτηση με γιατί | Perché studi? | Γιατί σπουδάζεις;"
+   },
+   "contrast": {
+    "el": "Οι ιταλικές ερωτήσεις δεν έχουν ανεστραμμένο ερωτηματικό· το ? μπαίνει μόνο στο τέλος."
+   },
+   "examples": [
+    {
+     "l1": "Μένεις στο Παρίσι;",
+     "l2": "Abiti a Parigi?",
+     "hint": {
+      "el": "? στο τέλος"
+     }
+    },
+    {
+     "l1": "Πού δουλεύεις;",
+     "l2": "Dove lavori?",
+     "hint": {
+      "el": "ερώτηση: dove"
+     }
+    },
+    {
+     "l1": "Τι τρως;",
+     "l2": "Che cosa mangi?",
+     "hint": {
+      "el": "che cosa"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "¿ /   / ι / σ / π / α / ν / ι / κ / ό",
+    "correct": "? /   / μ / ό / ν / ο /   / σ / τ / ο /   / τ / έ / λ / ο / ς",
+    "why": {
+     "el": "Μην χρησιμοποιείς '¿' στα ιταλικά."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το ? στην ιταλική ερώτηση;"
+    },
+    "solution": "?"
+   },
+   "tags": [
+    "fragen",
+    "satzzeichen"
+   ]
+  },
+  {
+   "id": "gr_a1_it_syn_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "el": "Άρνηση με non"
+   },
+   "summary": {
+    "el": "Το non μπαίνει αμέσως πριν από το ρήμα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν δεν πριν από το ρήμα: Δεν βλέπω τίποτα. Στα ιταλικά, η βασική άρνηση είναι απλούστερη: non (δεν) μπαίνει αμέσως πριν από το ρήμα. Έτσι το 'Δεν μιλάω ιταλικά' γίνεται Non parlo italiano (Δεν μιλάω ιταλικά). Σε αρνητικές εκφράσεις με ποτέ, κανείς, τίποτα, η άρνηση μπορεί να περιλαμβάνει δύο στοιχεία: Non mangio mai carne (Δεν τρώω ποτέ κρέας), Non vedo nessuno (Δεν βλέπω κανέναν), Non vedo nulla (Δεν βλέπω τίποτα).\n\nΆρνηση:\n- απλή | Non parlo italiano. | Δεν μιλάω ιταλικά.\n- ποτέ | Non mangio mai carne. | Δεν τρώω ποτέ κρέας.\n- τίποτα/κανείς | Non vedo nulla. | Δεν βλέπω τίποτα."
+   },
+   "contrast": {
+    "el": "Η άρνηση non μπαίνει πριν το ρήμα και δεν διπλασιάζεται όπως στα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Δεν βλέπω τίποτα.",
+     "l2": "Non vedo nulla.",
+     "hint": {
+      "el": "non + nulla"
+     }
+    },
+    {
+     "l1": "Δεν μιλάω ιταλικά.",
+     "l2": "Non parlo italiano.",
+     "hint": {
+      "el": "non πριν από parlo"
+     }
+    },
+    {
+     "l1": "Δεν πηγαίνω ποτέ στο σινεμά.",
+     "l2": "Non vado mai al cinema.",
+     "hint": {
+      "el": "non + mai"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "N / o / n /   / n / i / e / n / t / e /   / v / e / d / o",
+    "correct": "N / o / n /   / v / e / d / o /   / n / i / e / n / t / e / .",
+    "why": {
+     "el": "Μην λες 'Non niente vedo'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το non στην ιταλική πρόταση;"
+    },
+    "solution": "Non vedo niente."
+   },
+   "tags": [
+    "negation",
+    "non"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "el": "Ενεστώτας σε -are"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε -are έχουν καταλήξεις -o, -i, -a, -iamo, -ate, -ano."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν έξι πρόσωπα στο ρήμα: κάνω, κάνεις, κάνει, κάνουμε, κάνετε, κάνουν. Τα ιταλικά έχουν επίσης έξι πρόσωπα, αλλά η κατάληξη δείχνει συχνά το πρόσωπο, γι' αυτό το υποκείμενο μπορεί να παραλειφθεί. Για ρήματα σε -are όπως parlare (μιλώ), οι καταλήξεις είναι -o, -i, -a, -iamo, -ate, -ano. Έτσι το ελληνικό 'Μιλάω' γίνεται Parlo (Μιλάω) χωρίς απαραίτητα το io (εγώ). Το ίδιο ισχύει για lavorare (δουλεύω) και comprare (αγοράζω).\n\nΤο ρήμα parlare (μιλώ) στον ενεστώτα:\n- io | parlo\n- tu | parli\n- lui/lei | parla\n- noi | parliamo\n- voi | parlate\n- loro | parlano"
+   },
+   "contrast": {
+    "el": "Τα ιταλικά -are ρήματα έχουν καταλήξεις ανά πρόσωπο, όπως τα ελληνικά, αλλά άλλες μορφές (parlo, parli, parla)."
+   },
+   "examples": [
+    {
+     "l1": "Μιλάω ιταλικά.",
+     "l2": "Parlo italiano.",
+     "hint": {
+      "el": "χωρίς io: parlo"
+     }
+    },
+    {
+     "l1": "Ο Παόλο δουλεύει κάθε μέρα.",
+     "l2": "Paolo lavora ogni giorno.",
+     "hint": {
+      "el": "τρίτο πρόσωπο: lavora"
+     }
+    },
+    {
+     "l1": "Αγοράζουμε ψωμί.",
+     "l2": "Compriamo il pane.",
+     "hint": {
+      "el": "εμείς: compriamo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "i / o /   / p / a / r / l / a",
+    "correct": "i / o /   / p / a / r / l / o",
+    "why": {
+     "el": "Μην χρησιμοποιείς την κατάληξη 'parla' για το πρόσωπο 'io'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια είναι η κατάληξη για το noi σε ρήματα -are;"
+    },
+    "solution": "noi parliamo"
+   },
+   "tags": [
+    "praesens",
+    "are_verben",
+    "konjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "el": "Ενεστώτας σε -ere"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε -ere έχουν καταλήξεις -o, -i, -e, -iamo, -ete, -ono."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά, τα ρήματα αλλάζουν κατά πρόσωπο με σαφείς καταλήξεις. Στα ιταλικά, τα ρήματα σε -ere όπως leggere (διαβάζω) ακολουθούν το πρότυπο -o, -i, -e, -iamo, -ete, -ono. Όπως στα ελληνικά, κάθε πρόσωπο έχει δική του μορφή: leggo (διαβάζω), leggi (διαβάζεις), legge (διαβάζει). Η ελληνική φράση 'Διαβάζω ένα βιβλίο' γίνεται Leggo un libro (Διαβάζω ένα βιβλίο). Το ρήμα vedere (βλέπω) δείχνει επίσης ότι το αντικείμενο δεν παίρνει προσωπικό a: Vediamo il professore (Βλέπουμε τον καθηγητή).\n\nΤο ρήμα leggere (διαβάζω) στον ενεστώτα:\n- io | leggo\n- tu | leggi\n- lui/lei | legge\n- noi | leggiamo\n- voi | leggete\n- loro | leggono"
+   },
+   "contrast": {
+    "el": "Τα -ere ρήματα ακολουθούν άλλες καταλήξεις (leggo, leggi, legge) — δεν μεταφέρεται ο ελληνικός κανόνας."
+   },
+   "examples": [
+    {
+     "l1": "Διαβάζω ένα βιβλίο.",
+     "l2": "Leggo un libro.",
+     "hint": {
+      "el": "πρώτο πρόσωπο: leggo"
+     }
+    },
+    {
+     "l1": "Η Μαρία γράφει ένα γράμμα.",
+     "l2": "Maria scrive una lettera.",
+     "hint": {
+      "el": "τρίτο πρόσωπο: scrive"
+     }
+    },
+    {
+     "l1": "Βλέπουμε τον καθηγητή.",
+     "l2": "Vediamo il professore.",
+     "hint": {
+      "el": "χωρίς προσωπικό a"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / u / i /   / l / e / g / g / o",
+    "correct": "l / u / i /   / l / e / g / g / e",
+    "why": {
+     "el": "Μην λες 'leggo' για το πρόσωπο lui/lei."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς σχηματίζεται το noi για το leggere;"
+    },
+    "solution": "noi leggiamo"
+   },
+   "tags": [
+    "praesens",
+    "ere_verben"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_005",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "el": "Ενεστώτας σε -ire"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε -ire έχουν δύο πρότυπα: χωρίς και με -isc-."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά ρήματα σε -ίζω ή -άω έχουν διαφορετικές καταλήξεις. Στα ιταλικά, τα ρήματα σε -ire χωρίζονται σε δύο ομάδες. Η πρώτη όπως dormire (κοιμάμαι) προσθέτει -o, -i, -e, -iamo, -ite, -ono. Η δεύτερη όπως finire (τελειώνω) και capire (καταλαβαίνω) προσθέτει -isc- πριν από τις καταλήξεις στο ενικό και στο τρίτο πρόσωπο πληθυντικού: finisco (τελειώνω), finisce (τελειώνει), finiscono (τελειώνουν). Στο εμείς λέμε finiamo (τελειώνουμε), χωρίς -isc-, όπως στα ελληνικά τελειώνουμε.\n\nΔύο πρότυπα σε -ire:\n- io | dormo | finisco\n- tu | dormi | finisci\n- lui/lei | dorme | finisce\n- noi | dormiamo | finiamo\n- voi | dormite | finite\n- loro | dormono | finiscono"
+   },
+   "contrast": {
+    "el": "Μερικά -ire ρήματα παίρνουν -isc- (capisco), άλλα όχι (dormo) — στα ελληνικά δεν υπάρχει τέτοια διάκριση."
+   },
+   "examples": [
+    {
+     "l1": "Κοιμάμαι στις δέκα.",
+     "l2": "Dormo alle dieci.",
+     "hint": {
+      "el": "ώρα: alle dieci"
+     }
+    },
+    {
+     "l1": "Τελειώνω τη δουλειά.",
+     "l2": "Finisco il lavoro.",
+     "hint": {
+      "el": "με -isc: finisco"
+     }
+    },
+    {
+     "l1": "Καταλαβαίνουμε τα ιταλικά.",
+     "l2": "Capiamo l'italiano.",
+     "hint": {
+      "el": "χωρίς -isc: capiamo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "n / o / i /   / f / i / n / i / s / c / o",
+    "correct": "n / o / i /   / f / i / n / i / a / m / o",
+    "why": {
+     "el": "Μην λες 'finisco' για το noi; το σωστό είναι 'finiamo'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο από τα ρήματα dormire και capire θέλει -isc-;"
+    },
+    "solution": "capire → capisco, dormire → dormo"
+   },
+   "tags": [
+    "praesens",
+    "ire_verben",
+    "isc"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_011",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "el": "Αυτοπαθή ρήματα με -si"
+   },
+   "summary": {
+    "el": "Τα αυτοπαθή ρήματα χρησιμοποιούν mi, ti, si, ci, vi, si."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν αυτοπαθή ρήματα με δικές τους καταλήξεις: πλένομαι, σηκώνομαι, λέγομαι. Στα ιταλικά, το αυτοπαθές δείχνεται με αντωνυμίες πριν από το ρήμα: mi (μου/με), ti (σου/σε), si (του/της/του εαυτού), ci (μας), vi (σας), si (τους). Το ρήμα μένει στην ενεργητική μορφή. Έτσι το 'Πλένομαι' γίνεται Mi lavo (Πλένομαι), το 'Με λένε Άννα' γίνεται Mi chiamo Anna (Με λένε Άννα), και το 'Σηκώνομαι στις επτά' γίνεται Mi alzo alle sette (Σηκώνομαι στις επτά).\n\nΤο ρήμα alzarsi (σηκώνομαι) στον ενεστώτα:\n- io | mi alzo\n- tu | ti alzi\n- lui/lei | si alza\n- noi | ci alziamo\n- voi | vi alzate\n- loro | si alzano"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν μέση φωνή· τα ιταλικά χρησιμοποιούν αντωνυμία mi/ti/si πριν το ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Με λένε Άννα.",
+     "l2": "Mi chiamo Anna.",
+     "hint": {
+      "el": "όνομα: mi chiamo"
+     }
+    },
+    {
+     "l1": "Σηκώνομαι στις επτά.",
+     "l2": "Mi alzo alle sette.",
+     "hint": {
+      "el": "ώρα: alle sette"
+     }
+    },
+    {
+     "l1": "Πλενόμαστε.",
+     "l2": "Ci laviamo.",
+     "hint": {
+      "el": "εμείς: ci laviamo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "M / i /   / c / h / i / a / m / o /   / è /   / A / n / n / a",
+    "correct": "M / i /   / c / h / i / a / m / o /   / A / n / n / a / .",
+    "why": {
+     "el": "Μην λες 'Mi chiamo è Anna'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει η αυτοπαθής αντωνυμία στον ενεστώτα;"
+    },
+    "solution": "mi lavo"
+   },
+   "tags": [
+    "reflexiv",
+    "pronomen"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_013",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 50,
+   "title": {
+    "el": "Passato prossimo με avere και essere"
+   },
+   "summary": {
+    "el": "Το passato prossimo χρησιμοποιεί avere ή essere και μετοχή."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν συνήθως μία ρηματική μορφή για παρελθόν. Στα ιταλικά, το passato prossimo (πρόσφατο παρελθόν) σχηματίζεται με βοηθητικό ρήμα και μετοχή. Για πολλά ρήματα χρησιμοποιούμε avere (έχω): Ho mangiato (Έφαγα). Για ρήματα κίνησης ή αλλαγής κατάστασης χρησιμοποιούμε essere (είμαι): Sono andato (Πήγα, αρσενικό ομιλητή). Με το essere, η μετοχή συμφωνεί σε γένος και αριθμό: Sono andata (Πήγα, θηλυκό ομιλήτρια), Siamo andati (Πήγαμε), Anna è partita (Η Άννα έφυγε). Έτσι η επιλογή βοηθητικού είναι βασική διαφορά.\n\nPassato prossimo με avere και essere:\n- mangiare (τρώω) | avere | Ho mangiato.\n- andare (πηγαίνω) | essere | Sono andato/a.\n- partire (φεύγω) | essere | Anna è partita.\n- dormire (κοιμάμαι) | avere | Ho dormito."
+   },
+   "contrast": {
+    "el": "Ο ιταλικός passato prossimo θέλει avere ή essere: ρήματα κίνησης όπως andare παίρνουν essere."
+   },
+   "examples": [
+    {
+     "l1": "Έφαγα ψωμί.",
+     "l2": "Ho mangiato il pane.",
+     "hint": {
+      "el": "με avere"
+     }
+    },
+    {
+     "l1": "Πήγαμε στο σινεμά.",
+     "l2": "Siamo andati al cinema.",
+     "hint": {
+      "el": "συμφωνία: andati"
+     }
+    },
+    {
+     "l1": "Η Άννα έφυγε.",
+     "l2": "Anna è partita.",
+     "hint": {
+      "el": "θηλυκό: partita"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "H / o /   / a / n / d / a / t / o",
+    "correct": "S / o / n / o /   / a / n / d / a / t / o / .",
+    "why": {
+     "el": "Μην λες 'Ho andato'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο βοηθητικό χρησιμοποιεί το andare;"
+    },
+    "solution": "sono andato"
+   },
+   "tags": [
+    "passato_prossimo",
+    "essere",
+    "avere"
+   ]
+  },
+  {
+   "id": "gr_a1_it_syn_005",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 60,
+   "title": {
+    "el": "Χρονικά επιρρήματα και μέλλον"
+   },
+   "summary": {
+    "el": "Το αύριο μπορεί να εκφραστεί με ενεστώτα ή απλό μέλλοντα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν συχνά το θα για μέλλον: θα πάω, θα μάθω. Στα ιταλικά, το απλό μέλλον υπάρχει: studierò (θα μάθω), andrò (θα πάω). Σε προγραμματισμένες ή κοντινές ενέργειες, η ιταλική γλώσσα μπορεί να χρησιμοποιήσει τον ενεστώτα με χρονικό επίρρημα: Domani vado a Roma (Αύριο πηγαίνω στη Ρώμη). Τα χρονικά επιρρήματα όπως oggi (σήμερα), domani (αύριο), adesso (τώρα) μπαίνουν συχνά στο τέλος ή στην αρχή της πρότασης: Oggi lavoro (Σήμερα δουλεύω), Adesso mangio (Τώρα τρώω).\n\nΧρόνος και μέλλον:\n- σήμερα | Oggi lavoro. | ενεστώτας\n- αύριο με σχέδιο | Domani vado a Roma. | ενεστώτας με χρονικό δείκτη\n- μέλλοντας | Studierò domani. | απλός μέλλοντας\n- τώρα | Adesso mangio. | παρούσα στιγμή"
+   },
+   "contrast": {
+    "el": "Το μέλλον δηλώνεται συχνά με ενεστώτα + χρονικό επίρρημα (Domani vado), όπως και στα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Αύριο πηγαίνω στη Ρώμη.",
+     "l2": "Domani vado a Roma.",
+     "hint": {
+      "el": "σχέδιο: domani"
+     }
+    },
+    {
+     "l1": "Θα μελετήσω αύριο.",
+     "l2": "Studierò domani.",
+     "hint": {
+      "el": "μέλλοντας: studierò"
+     }
+    },
+    {
+     "l1": "Τώρα τρώω.",
+     "l2": "Adesso mangio.",
+     "hint": {
+      "el": "τώρα: adesso"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "D / o / m / a / n / i /   / i / o /   / v / a / d / o",
+    "correct": "D / o / m / a / n / i /   / v / a / d / o / .",
+    "why": {
+     "el": "Μην βάζεις πάντα 'Domani io vado' χωρίς λόγο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς μπορεί να εκφραστεί το αύριο χωρίς θα;"
+    },
+    "solution": "Domani vado."
+   },
+   "tags": [
+    "futur",
+    "praesens",
+    "adverbien"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "el": "Γένος ουσιαστικών: αρσενικό και θηλυκό"
+   },
+   "summary": {
+    "el": "Τα ιταλικά έχουν δύο γένη, χωρίς ουδέτερο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν τρία γένη: αρσενικό, θηλυκό και ουδέτερο, όπως ο άνθρωπος, η γυναίκα, το βιβλίο. Στα ιταλικά υπάρχουν μόνο δύο γένη: αρσενικό και θηλυκό. Δεν υπάρχει ουδέτερο, άρα κάθε ουσιαστικό πρέπει να μαθαίνεται με το γένος του. Συχνά η κατάληξη βοηθά: -o για αρσενικό, όπως il libro (το βιβλίο), -a για θηλυκό, όπως la casa (το σπίτι), και -e για αρσενικό ή θηλυκό, όπως il professore (ο καθηγητής) και la stazione (ο σταθμός).\n\nΓένη και καταλήξεις:\n- -o | αρσενικό | il libro\n- -a | θηλυκό | la casa\n- -e | αρσενικό ή θηλυκό | il professore / la stazione"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ουδέτερο· τα ιταλικά μόνο αρσενικό/θηλυκό, και το άρθρο εξαρτάται από το ουσιαστικό."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο είναι πάνω στο τραπέζι.",
+     "l2": "Il libro è sul tavolo.",
+     "hint": {
+      "el": "αρσενικό: il libro"
+     }
+    },
+    {
+     "l1": "Το σπίτι είναι μεγάλο.",
+     "l2": "La casa è grande.",
+     "hint": {
+      "el": "θηλυκό: la casa"
+     }
+    },
+    {
+     "l1": "Η πόλη είναι όμορφη.",
+     "l2": "La città è bella.",
+     "hint": {
+      "el": "θηλυκό: la città"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "ο / υ / δ / έ / τ / ε / ρ / ο /   / γ / έ / ν / ο / ς /   / ό / π / ω / ς /   / « / τ / ο / »",
+    "correct": "l / a /   / c / a / s / a /   / ( / μ / ό / ν / ο /   / α / ρ / σ / ε / ν / ι / κ / ό / / / θ / η / λ / υ / κ / ό / )",
+    "why": {
+     "el": "Μην ψάχνεις ουδέτερο γένος όπως το ελληνικό 'το'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο άρθρο ταιριάζει με το casa;"
+    },
+    "solution": "la casa"
+   },
+   "tags": [
+    "genus",
+    "artikel"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "el": "Ορισμένα άρθρα στον ενικό"
+   },
+   "summary": {
+    "el": "Τα οριστικά άρθρα είναι il, lo, la, l' και εξαρτώνται από γένος και ήχο."
+   },
+   "explanation": {
+    "el": "Η ελληνική οριστική άρθρωση κλίνεται σε πτώσεις: ο, τον, του. Τα ιταλικά δεν έχουν πτώσεις για ουσιαστικά, οπότε το άρθρο δείχνει μόνο γένος και αριθμό. Στον ενικό, τα βασικά αρσενικά είναι il και lo, και το θηλυκό είναι la. Πριν από φωνήεν εμφανίζεται η έλλειψη: l'amico (ο φίλος) και l'amica (η φίλη). Το lo χρησιμοποιείται πριν από ορισμένους ήχους, όπως lo studente (ο φοιτητής). Έτσι η ελληνική φράση 'ο φίλος' μπορεί να γίνει l'amico, όχι 'il amico'.\n\nΟριστικά άρθρα στον ενικό:\n- il | αρσενικό πριν από σύμφωνο | il libro\n- lo | αρσενικό πριν από z, s+σύμφωνο | lo studente\n- la | θηλυκό πριν από σύμφωνο | la casa\n- l' | αρσενικό ή θηλυκό πριν από φωνήεν | l'amico / l'amica"
+   },
+   "contrast": {
+    "el": "Το οριστικό άρθρο ποικίλλει: il/lo/l' στον ενικό και παίρνει απόστροφο πριν από φωνήεν."
+   },
+   "examples": [
+    {
+     "l1": "Ο φίλος είναι Ιταλός.",
+     "l2": "L'amico è italiano.",
+     "hint": {
+      "el": "έλλειψη: l'amico"
+     }
+    },
+    {
+     "l1": "Η φίλη είναι εδώ.",
+     "l2": "L'amica è qui.",
+     "hint": {
+      "el": "θηλυκό: l'amica"
+     }
+    },
+    {
+     "l1": "Ο φοιτητής διαβάζει.",
+     "l2": "Lo studente legge.",
+     "hint": {
+      "el": "lo: lo studente"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "i / l /   / a / m / i / c / o",
+    "correct": "l / ' / a / m / i / c / o",
+    "why": {
+     "el": "Μην λες 'il amico'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο άρθρο χρησιμοποιούμε πριν από θηλυκό με φωνήεν;"
+    },
+    "solution": "l'amica"
+   },
+   "tags": [
+    "artikel",
+    "lo",
+    "elision"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "el": "Αόριστα άρθρα: un, uno, una, un'"
+   },
+   "summary": {
+    "el": "Τα αόριστα άρθρα διαλέγονται σύμφωνα με γένος και ήχο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν αόριστο άρθρο: ένας, μία, ένα. Στα ιταλικά, το αόριστο άρθρο αλλάζει σύμφωνα με γένος και ήχο. Για αρσενικό πριν από σύμφωνο χρησιμοποιούμε un, όπως un libro (ένα βιβλίο). Πριν από ήχους όπως z ή s+σύμφωνο χρησιμοποιούμε uno, όπως uno studente (ένας φοιτητής). Για θηλυκό πριν από σύμφωνο χρησιμοποιούμε una, όπως una casa (ένα σπίτι). Πριν από φωνήεν χρησιμοποιούμε un', όπως un'amica (μία φίλη). Η έλλειψη είναι υποχρεωτική στη γραφή.\n\nΑόριστα άρθρα:\n- un | αρσενικό πριν από σύμφωνο | un libro\n- uno | αρσενικό πριν από z, s+σύμφωνο | uno studente\n- una | θηλυκό πριν από σύμφωνο | una casa\n- un' | θηλυκό πριν από φωνήεν | un'amica"
+   },
+   "contrast": {
+    "el": "Το αόριστο άρθρο είναι un/uno/un' — η μορφή un' με απόστροφο υπάρχει μόνο πριν από θηλυκό με φωνήεν."
+   },
+   "examples": [
+    {
+     "l1": "Έχω έναν αδελφό.",
+     "l2": "Ho un fratello.",
+     "hint": {
+      "el": "αρσενικό: un fratello"
+     }
+    },
+    {
+     "l1": "Αγοράζω ένα αυτοκίνητο.",
+     "l2": "Compro una macchina.",
+     "hint": {
+      "el": "θηλυκό: una macchina"
+     }
+    },
+    {
+     "l1": "Έχω μία φίλη.",
+     "l2": "Ho un'amica.",
+     "hint": {
+      "el": "έλλειψη: un'amica"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "u / n / a /   / a / m / i / c / o",
+    "correct": "u / n /   / a / m / i / c / o",
+    "why": {
+     "el": "Μην λες 'una amico'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε χρησιμοποιούμε το un' στα ιταλικά;"
+    },
+    "solution": "un'amica"
+   },
+   "tags": [
+    "artikel",
+    "un_uno_una"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_004",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 40,
+   "title": {
+    "el": "Πληθυντικός αριθμός και άρθρα"
+   },
+   "summary": {
+    "el": "Τα ουσιαστικά και τα άρθρα αλλάζουν σε αριθμό: i, gli, le."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αλλάζουν αριθμό σε ουσιαστικά και άρθρα: ο φίλος, οι φίλοι. Στα ιταλικά, ο πληθυντικός δείχνει με αλλαγή κατάληξης και άρθρου, όχι με πτώση. Τα αρσενικά σε -o κάνουν -i: il libro (το βιβλίο) γίνεται i libri (τα βιβλία). Τα θηλυκά σε -a κάνουν -e: la casa (το σπίτι) γίνεται le case (τα σπίτια). Τα αρσενικά με φωνήεν ή ορισμένα σύμφωνα παίρνουν gli: l'amico (ο φίλος) γίνεται gli amici (οι φίλοι). Τα θηλυκά σε φωνήεν παίρνουν le: l'amica (η φίλη) γίνεται le amiche (οι φίλες).\n\nΣχηματισμός πληθυντικού:\n- il libro | i libri | αρσενικό σε -o\n- la casa | le case | θηλυκό σε -a\n- il professore | i professori | αρσενικό σε -e\n- la stazione | le stazioni | θηλυκό σε -e\n- l'amico | gli amici | αρσενικό με gli\n- l'amica | le amiche | θηλυκό με le"
+   },
+   "contrast": {
+    "el": "Ο πληθυντικός αλλάζει το άρθρο (i/gli/le) και μερικές φορές το θέμα (amico → amici)."
+   },
+   "examples": [
+    {
+     "l1": "Τα βιβλία είναι νέα.",
+     "l2": "I libri sono nuovi.",
+     "hint": {
+      "el": "πληθυντικός: i libri"
+     }
+    },
+    {
+     "l1": "Τα σπίτια είναι μικρά.",
+     "l2": "Le case sono piccole.",
+     "hint": {
+      "el": "θηλυκό: le case"
+     }
+    },
+    {
+     "l1": "Οι φίλοι είναι εδώ.",
+     "l2": "Gli amici sono qui.",
+     "hint": {
+      "el": "αρσενικό: gli amici"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "i /   / a / m / i / c / i",
+    "correct": "g / l / i /   / a / m / i / c / i",
+    "why": {
+     "el": "Μην λες 'i amici'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο άρθρο ταιριάζει στο amici;"
+    },
+    "solution": "gli amici"
+   },
+   "tags": [
+    "plural",
+    "artikel",
+    "gli"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_008",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "el": "Προσωπικές αντωνυμίες υποκειμένου"
+   },
+   "summary": {
+    "el": "Τα ιταλικά έχουν έξι αντωνυμίες υποκειμένου, αλλά συχνά τις παραλείπουν."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αφήνουν συχνά το υποκείμενο, γιατί η κατάληξη του ρήματος δείχνει το πρόσωπο: μένω, μένεις, μένει. Τα ιταλικά κάνουν το ίδιο: Abito a Roma (Μένω στη Ρώμη), Lavoro ogni giorno (Δουλεύω κάθε μέρα). Οι αντωνυμίες υποκειμένου io (εγώ), tu (εσύ), lui/lei (αυτός/αυτή), noi (εμείς), voi (εσείς), loro (αυτοί/αυτές) χρησιμοποιούνται κυρίως για έμφαση ή αντίθεση. Για παράδειγμα, Io parlo greco (Εγώ μιλάω ελληνικά) τονίζει το πρόσωπο, και Io lavoro e lei studia (Εγώ δουλεύω και αυτή σπουδάζει) δείχνει αντίθεση.\n\nΑντωνυμίες υποκειμένου με παραδείγματα:\n- io (εγώ) | io | Io parlo greco.\n- tu (εσύ) | tu | Tu parli italiano.\n- lui/lei (αυτός/αυτή) | lui/lei | Lui lavora, lei studia.\n- noi (εμείς) | noi | Noi abitiamo a Roma.\n- voi (εσείς) | voi | Voi studiate?\n- loro (αυτοί/αυτές) | loro | Loro parlano."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά παραλείπουν πάντα το υποκείμενο· τα ιταλικά το παραλείπουν συνήθως αλλά το χρησιμοποιούν για έμφαση."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στη Ρώμη.",
+     "l2": "Abito a Roma.",
+     "hint": {
+      "el": "χωρίς io: abito"
+     }
+    },
+    {
+     "l1": "Εγώ μιλάω ελληνικά.",
+     "l2": "Io parlo greco.",
+     "hint": {
+      "el": "έμφαση: io"
+     }
+    },
+    {
+     "l1": "Εγώ δουλεύω και αυτή σπουδάζει.",
+     "l2": "Io lavoro e lei studia.",
+     "hint": {
+      "el": "αντίθεση: io, lei"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I / o /   / σ / ε /   / κ / ά / θ / ε /   / π / ρ / ό / τ / α / σ / η /   / χ / ω / ρ / ί / ς /   / έ / μ / φ / α / σ / η",
+    "correct": "P / a / r / l / o /   / i / t / a / l / i / a / n / o / . /   / ( / χ / ω / ρ / ί / ς /   / i / o / )",
+    "why": {
+     "el": "Μην βάζεις 'io' σε κάθε πρόταση χωρίς έμφαση."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε χρησιμοποιούμε την αντωνυμία io στα ιταλικά;"
+    },
+    "solution": "μόνο για έμφαση: Io parlo italiano."
+   },
+   "tags": [
+    "pronomen",
+    "subjekt",
+    "emphase"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_009",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "el": "Ευγενική αντωνυμία Lei"
+   },
+   "summary": {
+    "el": "Το Lei είναι ευγενική απεύθυνση και παίρνει τρίτο πρόσωπο ενικού."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά, εσύ και εσείς καλύπτουν ενικό, πληθυντικό και ευγένεια ανάλογα με το πλαίσιο. Στα ιταλικά, η ευγενική απεύθυνση είναι ξεχωριστή: tu (εσύ) χρησιμοποιείται με φίλους και το Lei (Εσείς ευγενείας) με άγνωστους ή επίσημα πρόσωπα. Το Lei παίρνει ρήμα τρίτου προσώπου ενικού και συχνά γράφεται με κεφαλαίο. Για παράδειγμα, Come stai? (Πώς είσαι;) είναι ανεπίσημο, ενώ Come sta, signora? (Πώς είστε, κυρία;) είναι ευγενικό. Η ερώτηση Lei è italiano? (Είστε Ιταλός;) είναι επίσης ευγενική.\n\ntu και Lei στην απεύθυνση:\n- ανεπίσημη | tu | Come stai?\n- ευγενική | Lei | Come sta, signora?\n- ευγενική ταυτότητα | Lei | Lei è italiano?"
+   },
+   "contrast": {
+    "el": "Η ευγενική μορφή Lei παίρνει ρήμα τρίτου ενικού, ενώ στα ελληνικά ο πληθυντικός ευγενείας παίρνει πληθυντικό."
+   },
+   "examples": [
+    {
+     "l1": "Πώς είστε, κυρία;",
+     "l2": "Come sta, signora?",
+     "hint": {
+      "el": "ευγενικά: come sta"
+     }
+    },
+    {
+     "l1": "Είστε Ιταλός;",
+     "l2": "Lei è italiano?",
+     "hint": {
+      "el": "ευγενικά: è"
+     }
+    },
+    {
+     "l1": "Εσύ είσαι φοιτητής.",
+     "l2": "Tu sei studente.",
+     "hint": {
+      "el": "ανεπίσημα: sei"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "C / o / m / e /   / s / t / a / i /   / ( / σ / ε /   / ά / γ / ν / ω / σ / τ / ο / )",
+    "correct": "C / o / m / e /   / s / t / a / ?",
+    "why": {
+     "el": "Μην λες 'Come stai' σε άγνωστο πρόσωπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Τι ρηματικό πρόσωπο παίρνει το Lei;"
+    },
+    "solution": "Come sta?"
+   },
+   "tags": [
+    "lei",
+    "hoeflichkeit",
+    "konjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_007",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "el": "Κτητικά με άρθρο"
+   },
+   "summary": {
+    "el": "Τα κτητικά στέκονται πριν από το ουσιαστικό και συνήθως με άρθρο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε το βιβλίο μου, με το κτητικό μετά το ουσιαστικό. Στα ιταλικά, το κτητικό μπαίνει πριν από το ουσιαστικό και συνήθως συνοδεύεται από οριστικό άρθρο: il mio libro (το βιβλίο μου), la mia casa (το σπίτι μου). Η συμφωνία γίνεται με το ουσιαστικό: il mio amico (ο φίλος μου), la mia amica (η φίλη μου), i miei libri (τα βιβλία μου). Με ορισμένα ονόματα οικογένειας στον ενικό, το άρθρο μπορεί να παραλειφθεί: mio padre (ο πατέρας μου).\n\nΚτητικά με άρθρο:\n- io | il mio | la mia\n- tu | il tuo | la tua\n- lui/lei | il suo | la sua\n- noi | il nostro | la nostra\n- voi | il vostro | la vostra\n- loro | il loro | la loro"
+   },
+   "contrast": {
+    "el": "Τα ιταλικά κτητικά παίρνουν άρθρο (il mio libro) — αντίθετα από τα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο μου είναι εδώ.",
+     "l2": "Il mio libro è qui.",
+     "hint": {
+      "el": "κτητικό πριν: mio"
+     }
+    },
+    {
+     "l1": "Το σπίτι της είναι μεγάλο.",
+     "l2": "La sua casa è grande.",
+     "hint": {
+      "el": "θηλυκό: sua"
+     }
+    },
+    {
+     "l1": "Ο πατέρας μου δουλεύει.",
+     "l2": "Mio padre lavora.",
+     "hint": {
+      "el": "οικογένεια: mio padre"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / i / b / r / o /   / m / i / o",
+    "correct": "i / l /   / m / i / o /   / l / i / b / r / o",
+    "why": {
+     "el": "Μην λες 'libro mio' χωρίς άρθρο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το mio στη φράση 'το βιβλίο μου';"
+    },
+    "solution": "il mio libro"
+   },
+   "tags": [
+    "possessiv",
+    "artikel"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_008",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 40,
+   "title": {
+    "el": "Δεικτικά questo και quello"
+   },
+   "summary": {
+    "el": "Τα δεικτικά αυτό και εκείνο συμφωνούν σε γένος και αριθμό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν δεικτικά όπως αυτός, αυτή, αυτό και εκείνος, εκείνη, εκείνο. Στα ιταλικά, τα βασικά δεικτικά είναι questo (αυτό, κοντά) και quello (εκείνο, μακριά). Συμφωνούν σε γένος και αριθμό με το ουσιαστικό: questo libro (αυτό το βιβλίο), questa casa (αυτή η κατοικία), questi amici (αυτοί οι φίλοι), queste amiche (αυτές οι φίλες). Για το εκείνο χρησιμοποιούμε quello, quella, quelli, quelle: quello studente (εκείνος ο φοιτητής), quella casa (εκείνη η κατοικία).\n\nΔεικτικά αυτό και εκείνο:\n- κοντά, ενικός | questo | questa\n- κοντά, πληθυντικός | questi | queste\n- μακριά, ενικός | quello | quella\n- μακριά, πληθυντικός | quelli | quelle"
+   },
+   "contrast": {
+    "el": "Τα δεικτικά questo/quello συμφωνούν με το ουσιαστικό (questa casa), ενώ το ελληνικό «αυτό» μένει ίδιο."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό το βιβλίο είναι νέο.",
+     "l2": "Questo libro è nuovo.",
+     "hint": {
+      "el": "κοντά: questo"
+     }
+    },
+    {
+     "l1": "Εκείνη η κατοικία είναι μεγάλη.",
+     "l2": "Quella casa è grande.",
+     "hint": {
+      "el": "μακριά: quella"
+     }
+    },
+    {
+     "l1": "Αυτοί οι φίλοι είναι Ιταλοί.",
+     "l2": "Questi amici sono italiani.",
+     "hint": {
+      "el": "πληθυντικός: questi"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "q / u / e / s / t / o /   / c / a / s / a",
+    "correct": "q / u / e / s / t / a /   / c / a / s / a",
+    "why": {
+     "el": "Μην λες 'questo casa'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια είναι η θηλυκή μορφή του questo;"
+    },
+    "solution": "questa casa"
+   },
+   "tags": [
+    "demonstrativ",
+    "questo",
+    "kongruenz"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_009",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 50,
+   "title": {
+    "el": "Υποκείμενο και τονισμένες αντωνυμίες"
+   },
+   "summary": {
+    "el": "Μετά από πρόθεση χρησιμοποιούμε τονισμένες αντωνυμίες όπως me, te, lui."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν εγώ, εσύ, εμείς και τονισμένες μορφές μετά από προθέσεις. Στα ιταλικά, οι αντωνυμίες υποκειμένου είναι io (εγώ), tu (εσύ), lui/lei (αυτός/αυτή), noi (εμείς), voi (εσείς), loro (αυτοί/αυτές). Μετά από πρόθεση χρησιμοποιούμε τις τονισμένες μορφές: me (εμένα), te (εσένα), lui, lei, noi, voi, loro. Λέμε con me (μαζί μου), per te (για σένα), da me (σε μένα/από μένα). Για ταυτότητα ή αντίθεση λέμε sono io (είμαι εγώ), sei tu (είσαι εσύ).\n\nΥποκείμενο και τονισμένη μορφή:\n- io | io | me\n- tu | tu | te\n- lui/lei | lui/lei | lui/lei\n- noi | noi | noi\n- voi | voi | voi\n- loro | loro | loro"
+   },
+   "contrast": {
+    "el": "Μετά από πρόθεση τα ιταλικά χρησιμοποιούν τονισμένες αντωνυμίες (con me), όχι io."
+   },
+   "examples": [
+    {
+     "l1": "Έλα μαζί μου.",
+     "l2": "Vieni con me.",
+     "hint": {
+      "el": "πρόθεση: con me"
+     }
+    },
+    {
+     "l1": "Αυτό είναι για σένα.",
+     "l2": "Questo è per te.",
+     "hint": {
+      "el": "πρόθεση: per te"
+     }
+    },
+    {
+     "l1": "Είμαι εγώ.",
+     "l2": "Sono io.",
+     "hint": {
+      "el": "ταυτότητα: sono io"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "c / o / n /   / i / o",
+    "correct": "c / o / n /   / m / e",
+    "why": {
+     "el": "Μην λες 'con io'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή χρησιμοποιούμε μετά από πρόθεση για το εγώ;"
+    },
+    "solution": "con me"
+   },
+   "tags": [
+    "pronomen",
+    "tonische_pronomen"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_010",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 60,
+   "title": {
+    "el": "Αντωνυμίες άμεσου αντικειμένου"
+   },
+   "summary": {
+    "el": "Οι αντωνυμίες άμεσου αντικειμένου είναι mi, ti, lo, la, ci, vi, li, le."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν το αντικείμενο σε αιτιατική: Βλέπω τον Γιάννη. Στα ιταλικά δεν υπάρχει προσωπικό a για πρόσωπα: Vedo Paolo (Βλέπω τον Παόλο), Ascolto mio padre (Ακούω τον πατέρα μου). Οι αδύναμες αντωνυμίες άμεσου αντικειμένου είναι mi (με), ti (σε), lo (τον/το), la (την/τη), ci (μας), vi (σας), li (τους), le (τις). Μπαίνουν πριν από το ρήμα: Ti vedo (Σε βλέπω), Lo vedo (Τον βλέπω), La vedo (Τη βλέπω), Li vedo (Τους βλέπω).\n\nΑντωνυμίες άμεσου αντικειμένου:\n- io | mi | Mi vedi?\n- tu | ti | Ti vedo.\n- lui | lo | Lo vedo.\n- lei | la | La vedo.\n- noi | ci | Ci chiama.\n- voi | vi | Vi ascolto.\n- loro αρσενικό | li | Li vedo.\n- loro θηλυκό | le | Le vedo."
+   },
+   "contrast": {
+    "el": "Τα άμεσα αντικείμενα είναι mi/ti/lo/la/ci/vi/li/le και μπαίνουν πριν το ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Βλέπω την Άννα.",
+     "l2": "Vedo Anna.",
+     "hint": {
+      "el": "χωρίς προσωπικό a"
+     }
+    },
+    {
+     "l1": "Τον βλέπω.",
+     "l2": "Lo vedo.",
+     "hint": {
+      "el": "αρσενικό: lo"
+     }
+    },
+    {
+     "l1": "Τις βλέπω.",
+     "l2": "Le vedo.",
+     "hint": {
+      "el": "θηλυκό πληθυντικό: le"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "V / e / d / o /   / a /   / P / a / o / l / o",
+    "correct": "V / e / d / o /   / P / a / o / l / o / .",
+    "why": {
+     "el": "Μην λες 'Vedo a Paolo'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια αντωνυμία χρησιμοποιούμε για θηλυκό ενικό αντικείμενο;"
+    },
+    "solution": "la (La vedo.)"
+   },
+   "tags": [
+    "objektpronomen",
+    "direkt"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_011",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 70,
+   "title": {
+    "el": "Αντωνυμίες έμμεσου αντικειμένου"
+   },
+   "summary": {
+    "el": "Οι αντωνυμίες έμμεσου αντικειμένου είναι mi, ti, gli, le, ci, vi, gli."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά εκφράζουν το έμμεσο αντικείμενο με πτώση ή με σε: δίνω το βιβλίο στον Γιάννη. Στα ιταλικά, το έμμεσο αντικείμενο μπορεί να γραφτεί με a + ουσιαστικό: Do il libro a Paolo (Δίνω το βιβλίο στον Παόλο). Οι αδύναμες αντωνυμίες είναι mi (σε μένα), ti (σε σένα), gli (σε αυτόν), le (σε αυτήν), ci (σε μας), vi (σε σας), gli (σε αυτούς/αυτές). Μπαίνουν πριν από το ρήμα: Gli do il libro (Του δίνω το βιβλίο), Le scrivo (Της γράφω).\n\nΑντωνυμίες έμμεσου αντικειμένου:\n- a me | mi | Mi dai il libro?\n- a te | ti | Ti scrivo.\n- a lui | gli | Gli do il libro.\n- a lei | le | Le scrivo.\n- a noi | ci | Ci parla.\n- a voi | vi | Vi chiamo.\n- a loro | gli | Gli parlo."
+   },
+   "contrast": {
+    "el": "Τα έμμεσα αντικείμενα είναι mi/ti/gli/le/ci/vi/gli — το gli για αρσενικό ενικό, το le για θηλυκό."
+   },
+   "examples": [
+    {
+     "l1": "Δίνω το βιβλίο στον Παόλο.",
+     "l2": "Do il libro a Paolo.",
+     "hint": {
+      "el": "a + πρόσωπο"
+     }
+    },
+    {
+     "l1": "Του δίνω το βιβλίο.",
+     "l2": "Gli do il libro.",
+     "hint": {
+      "el": "αρσενικό: gli"
+     }
+    },
+    {
+     "l1": "Της γράφω.",
+     "l2": "Le scrivo.",
+     "hint": {
+      "el": "θηλυκό: le"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "L / e /   / d / o /   / i / l /   / l / i / b / r / o /   / ( / γ / ι / α /   / ά / ν / τ / ρ / α / )",
+    "correct": "G / l / i /   / d / o /   / i / l /   / l / i / b / r / o / .",
+    "why": {
+     "el": "Μην λες 'Le do il libro' για άντρα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια αντωνυμία χρησιμοποιούμε για άντρα ως έμμεσο αντικείμενο;"
+    },
+    "solution": "gli (Gli do il libro.)"
+   },
+   "tags": [
+    "objektpronomen",
+    "indirekt",
+    "gli"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_012",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 80,
+   "title": {
+    "el": "Αυτοπαθείς αντωνυμίες"
+   },
+   "summary": {
+    "el": "Οι αυτοπαθείς αντωνυμίες είναι mi, ti, si, ci, vi, si."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αυτοπαθή ρήματα έχουν δική τους μορφή: πλένομαι, σηκώνομαι. Στα ιταλικά, η αυτοπάθεια δείχνει με αντωνυμίες που μπαίνουν πριν από το ρήμα. Οι μορφές είναι mi (εμένα), ti (εσένα), si (εαυτό του/εαυτό της), ci (εμάς), vi (εσάς), si (εαυτό τους). Έτσι το 'Πλένομαι' γίνεται Mi lavo (Πλένομαι), το 'Σηκώνεσαι' γίνεται Ti alzi (Σηκώνεσαι), και το 'Σηκωνόμαστε' γίνεται Ci alziamo (Σηκωνόμαστε). Με απαρέμφατο ή προστακτικό, η αντωνυμία μπορεί να ενωθεί: Alzati (Σήκω).\n\nΑυτοπαθείς αντωνυμίες:\n- io | mi | Mi lavo.\n- tu | ti | Ti alzi.\n- lui/lei | si | Si chiama Anna.\n- noi | ci | Ci alziamo.\n- voi | vi | Vi chiamate?\n- loro | si | Si coricano."
+   },
+   "contrast": {
+    "el": "Οι αυτοπαθείς αντωνυμίες mi/ti/si/nos/vi/si μπαίνουν πριν το κλιτό ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Πλένομαι κάθε πρωί.",
+     "l2": "Mi lavo ogni mattina.",
+     "hint": {
+      "el": "αυτοπαθές: mi"
+     }
+    },
+    {
+     "l1": "Σηκώνεσαι νωρίς.",
+     "l2": "Ti alzi presto.",
+     "hint": {
+      "el": "δεύτερο πρόσωπο: ti"
+     }
+    },
+    {
+     "l1": "Σηκωνόμαστε στις επτά.",
+     "l2": "Ci alziamo alle sette.",
+     "hint": {
+      "el": "πληθυντικός: ci"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "L / a / v / o /   / m / i",
+    "correct": "M / i /   / l / a / v / o / .",
+    "why": {
+     "el": "Μην λες 'Lavo mi'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει η αυτοπαθής αντωνυμία στον ενεστώτα;"
+    },
+    "solution": "mi lavo"
+   },
+   "tags": [
+    "reflexiv",
+    "stellung"
+   ]
+  },
+  {
+   "id": "gr_a1_it_syn_004",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 90,
+   "title": {
+    "el": "Θέση αδύναμων αντωνυμιών"
+   },
+   "summary": {
+    "el": "Οι αδύναμες αντωνυμίες μπαίνουν πριν από το ρήμα ή ενώνονται μετά."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν τις αδύναμες αντωνυμίες πριν από το ρήμα: μου το δίνει. Στα ιταλικά, οι αδύναμες αντωνυμίες μπαίνουν επίσης πριν από πεπερασμένο ρήμα: Mi chiama (Με καλεί), Ti vedo (Σε βλέπω), Me lo dà (Μου το δίνει). Με απαρέμφατο ή καταφατικό προστακτικό, η αντωνυμία ενώνεται στο τέλος: Chiamami (Κάλεσέ με), Dammi il libro (Δώσε μου το βιβλίο), Alzati (Σήκω). Όταν η αντωνυμία mi συναντά το lo, γίνεται me: Me lo dà.\n\nΘέση αδύναμων αντωνυμιών:\n- ενεστώτας | πριν από το ρήμα | Mi chiama.\n- καταφατικός προστακτικός | ενωμένη στο τέλος | Chiamami.\n- απαρέμφατο | ενωμένη στο τέλος | Puoi chiamarmi.\n- συνδυασμός | πριν από το ρήμα | Me lo dà."
+   },
+   "contrast": {
+    "el": "Στην κατάφαση οι αδύναμες αντωνυμίες μπαίνουν πριν το ρήμα· στο απαρέμφατο και την προστακτική κολλάνε μετά."
+   },
+   "examples": [
+    {
+     "l1": "Μου το δίνει.",
+     "l2": "Me lo dà.",
+     "hint": {
+      "el": "πριν από dà"
+     }
+    },
+    {
+     "l1": "Δώσε μου το βιβλίο.",
+     "l2": "Dammi il libro.",
+     "hint": {
+      "el": "ενωμένο: dammi"
+     }
+    },
+    {
+     "l1": "Σήκω.",
+     "l2": "Alzati.",
+     "hint": {
+      "el": "ενωμένο: alzati"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "M / i /   / d / à /   / l / o",
+    "correct": "M / e /   / l / o /   / d / à / .",
+    "why": {
+     "el": "Μην λες 'Mi dà lo' για 'μου το δίνει'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει η αντωνυμία στη μορφή 'Chiamami';"
+    },
+    "solution": "me lo dà"
+   },
+   "tags": [
+    "pronomen",
+    "stellung",
+    "enklise"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_005",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "el": "Συμφωνία επιθέτων"
+   },
+   "summary": {
+    "el": "Το επίθετο συμφωνεί σε γένος και αριθμό με το ουσιαστικό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά επίθετα συμφωνούν με το ουσιαστικό σε γένος, αριθμό και πτώση. Στα ιταλικά, η συμφωνία γίνεται σε γένος και αριθμό, χωρίς πτώσεις. Ένα επίθετο σε -o έχει τέσσερις μορφές: -o, -a, -i, -e. Έτσι il libro nuovo (το καινούργιο βιβλίο) γίνεται i libri nuovi (τα καινούργια βιβλία), και la casa bianca (το λευκό σπίτι) γίνεται le case bianche (τα λευκά σπίτια). Επίθετα σε -e έχουν λιγότερες διαφορές: il treno grande (το μεγάλο τρένο), i treni grandi (τα μεγάλα τρένα).\n\nΚαταλήξεις επιθέτων:\n- Αρσενικό ενικός | -o | il libro nuovo\n- Αρσενικό πληθυντικός | -i | i libri nuovi\n- Θηλυκό ενικός | -a | la casa bianca\n- Θηλυκό πληθυντικός | -e | le case bianche\n- Επίθετο σε -e | -e/-i | il treno grande, i treni grandi"
+   },
+   "contrast": {
+    "el": "Τα ιταλικά επίθετα συμφωνούν σε γένος/αριθμό όπως τα ελληνικά, αλλά με καταλήξεις -o/-a/-i/-e."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο είναι νέο.",
+     "l2": "Il libro è nuovo.",
+     "hint": {
+      "el": "αρσενικό: nuovo"
+     }
+    },
+    {
+     "l1": "Η πόλη είναι μεγάλη.",
+     "l2": "La città è grande.",
+     "hint": {
+      "el": "επίθετο σε -e: grande"
+     }
+    },
+    {
+     "l1": "Τα μαγαζιά είναι ακριβά.",
+     "l2": "I negozi sono cari.",
+     "hint": {
+      "el": "πληθυντικός: cari"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / a /   / c / a / s / a /   / b / i / a / n / c / o",
+    "correct": "l / a /   / c / a / s / a /   / b / i / a / n / c / a",
+    "why": {
+     "el": "Μην λες 'la casa bianco'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς συμφωνεί το νέο με θηλυκό ενικό;"
+    },
+    "solution": "la casa bianca"
+   },
+   "tags": [
+    "adjektiv",
+    "kongruenz"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_006",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "el": "Θέση του επιθέτου"
+   },
+   "summary": {
+    "el": "Το επίθετο μπαίνει συνήθως μετά το ουσιαστικό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά, το επίθετο μπορεί να σταθεί πριν από το ουσιαστικό, συχνά με άρθρο: ο καλός άνθρωπος, η καλή γυναίκα. Στα ιταλικά, το επίθετο συμφωνεί επίσης, αλλά συνήθως μπαίνει μετά το ουσιαστικό: l'uomo gentile (ο ευγενικός άνθρωπος), la casa bianca (η λευκή κατοικία). Μερικά πολύ συχνά επίθετα, όπως buon (καλός), μπορούν να μπουν πριν: un buon libro (ένα καλό βιβλίο). Για το χρώμα και την περιγραφή, η κανονική σειρά είναι ουσιαστικό + επίθετο: una macchina rossa (ένα κόκκινο αυτοκίνητο).\n\nΣυνηθισμένη θέση επιθέτων:\n- ουσιαστικό + επίθετο | la casa bianca | κανονική περιγραφή\n- ουσιαστικό + επίθετο | una macchina rossa | χρώμα\n- επίθετο + ουσιαστικό | un buon libro | συχνό επίθετο"
+   },
+   "contrast": {
+    "el": "Τα ιταλικά επίθετα συνήθως έπονται (l'uomo gentile), ενώ στα ελληνικά προηγούνται συνήθως."
+   },
+   "examples": [
+    {
+     "l1": "Ο άνθρωπος είναι ευγενικός.",
+     "l2": "L'uomo è gentile.",
+     "hint": {
+      "el": "επίθετο μετά: gentile"
+     }
+    },
+    {
+     "l1": "Η λευκή κατοικία είναι μικρή.",
+     "l2": "La casa bianca è piccola.",
+     "hint": {
+      "el": "σειρά: casa bianca"
+     }
+    },
+    {
+     "l1": "Έχω ένα καλό βιβλίο.",
+     "l2": "Ho un buon libro.",
+     "hint": {
+      "el": "πριν: buon"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "i / l /   / g / e / n / t / i / l / e /   / u / o / m / o",
+    "correct": "l / ' / u / o / m / o /   / g / e / n / t / i / l / e",
+    "why": {
+     "el": "Μην λες 'il gentile uomo' ως ουδέτερη σειρά."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει συνήθως το επίθετο στα ιταλικά;"
+    },
+    "solution": "l'uomo gentile"
+   },
+   "tags": [
+    "adjektiv",
+    "stellung"
+   ]
+  },
+  {
+   "id": "gr_a1_it_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "el": "Απλές προθέσεις"
+   },
+   "summary": {
+    "el": "Οι κύριες απλές προθέσεις είναι di, a, da, in, con, su, per, tra/fra."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν συχνά μία πρόθεση όπως σε, από, με για πολλές σημασίες. Στα ιταλικά, οι απλές προθέσεις είναι πιο διακριτές: di (για κατοχή ή καταγωγή), a (για πόλη ή κατεύθυνση), da (για προέλευση ή άτομο), in (για χώρα ή μεταφορά), con (με), su (πάνω σε), per (για), tra ή fra (μεταξύ). Η πρόθεση μπορεί να αλλάξει τη σημασία: il libro di Anna (το βιβλίο της Άννας), vado a Roma (πηγαίνω στη Ρώμη), vengo dalla Grecia (έρχομαι από την Ελλάδα).\n\nΑπλές προθέσεις:\n- di | κατοχή | il libro di Anna\n- a | πόλη | vado a Roma\n- da | προέλευση | vengo dalla Grecia\n- in | χώρα | vado in Italia\n- con | συντροφιά | con me\n- su | επάνω | sul tavolo\n- per | σκοπός | per te\n- tra / fra | μεταξύ | tra due case"
+   },
+   "contrast": {
+    "el": "Οι απλές προθέσεις di/a/da/in/con/su/tra/fra δεν αντιστοιχούν one-to-one στα ελληνικά «σε/από»."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο της Άννας.",
+     "l2": "Il libro di Anna.",
+     "hint": {
+      "el": "κατοχή: di Anna"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στο σινεμά.",
+     "l2": "Vado al cinema.",
+     "hint": {
+      "el": "κατεύθυνση: al"
+     }
+    },
+    {
+     "l1": "Έρχομαι από την Ελλάδα.",
+     "l2": "Vengo dalla Grecia.",
+     "hint": {
+      "el": "προέλευση: dalla"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "a /   / γ / ι / α /   / ό / λ / α",
+    "correct": "d / i /   / ( / d / e / l / l / a /   / A / n / n / a /   / = /   / κ / α / τ / ο / χ / ή / )",
+    "why": {
+     "el": "Μην χρησιμοποιείς πάντα 'a' όπως το ελληνικό 'σε'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση δείχνει κατοχή στη φράση della Άννας;"
+    },
+    "solution": "di (della Anna = κατοχή)"
+   },
+   "tags": [
+    "praepositionen",
+    "di"
+   ]
+  },
+  {
+   "id": "gr_a1_it_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "el": "Προθέσεις με άρθρο"
+   },
+   "summary": {
+    "el": "Οι προθέσεις di, a, da, in, su ενώνονται με το άρθρο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά μπορούν να ενώνουν προθέσεις με άρθρα: σε + το = στο. Στα ιταλικά, οι προθέσεις di, a, da, in, su ενώνονται υποχρεωτικά με οριστικά άρθρα και δίνουν συντετμημένες μορφές. Για παράδειγμα, di + il γίνεται del (του/από το), a + il γίνεται al (στο), da + la γίνεται dalla (από την), in + il γίνεται nel (στον), su + il γίνεται sul (πάνω στον). Με φωνήεν, η έλλειψη παραμένει: di + l' γίνεται dell', όπως dell'acqua (νερό/λίγο νερό).\n\nΠροθέσεις με άρθρο:\n- di + il | del | del pane\n- a + il | al | al cinema\n- da + la | dalla | dalla Grecia\n- in + il | nel | nel libro\n- su + il | sul | sul tavolo\n- di + l' | dell' | dell'acqua"
+   },
+   "contrast": {
+    "el": "Πρόθεση + άρθρο ενώνονται: a + il → al, di + la → della — δεν υπάρχει αντίστοιχο στα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Υπάρχει γάλα.",
+     "l2": "C'è del latte.",
+     "hint": {
+      "el": "di + il: del"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στο σινεμά.",
+     "l2": "Vado al cinema.",
+     "hint": {
+      "el": "a + il: al"
+     }
+    },
+    {
+     "l1": "Έρχομαι από την Ελλάδα.",
+     "l2": "Vengo dalla Grecia.",
+     "hint": {
+      "el": "da + la: dalla"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "a /   / i / l /   / c / i / n / e / m / a",
+    "correct": "a / l /   / c / i / n / e / m / a",
+    "why": {
+     "el": "Μην λες 'a il cinema'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γίνεται a + il στα ιταλικά;"
+    },
+    "solution": "al"
+   },
+   "tags": [
+    "praepositionen",
+    "kontraktion",
+    "al"
+   ]
+  },
+  {
+   "id": "gr_a1_it_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "el": "Προθέσεις τόπου: a, in, da"
+   },
+   "summary": {
+    "el": "Χρησιμοποιούμε a για πόλεις, in για χώρες και da για προέλευση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν συχνά το σε τόσο για τόπο όσο και για κατεύθυνση: είμαι στο σπίτι, πάω στο σπίτι. Στα ιταλικά, η επιλογή πρόθεσης εξαρτάται από τον τύπο του τόπου. Για πόλεις χρησιμοποιούμε a: Sono a Roma (Είμαι στη Ρώμη), Vado a Roma (Πηγαίνω στη Ρώμη). Για χώρες χρησιμοποιούμε in: Sono in Grecia (Είμαι στην Ελλάδα), Vado in Italia (Πηγαίνω στην Ιταλία). Για προέλευση χρησιμοποιούμε da: Vengo dalla Grecia (Έρχομαι από την Ελλάδα), Vengo da Roma (Έρχομαι από τη Ρώμη).\n\nΠροθέσεις τόπου:\n- πόλη | a | Sono a Roma.\n- χώρα | in | Vado in Italia.\n- προέλευση | da | Vengo dalla Grecia.\n- πρόσωπο | da | Vado da Paolo."
+   },
+   "contrast": {
+    "el": "Τόπος: a για πόλεις, in για χώρες/περιοχές, da για πρόσωπα — τα ελληνικά χρησιμοποιούν «σε»."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι στη Ρώμη.",
+     "l2": "Sono a Roma.",
+     "hint": {
+      "el": "τόπος: a Roma"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στην Ιταλία.",
+     "l2": "Vado in Italia.",
+     "hint": {
+      "el": "χώρα: in Italia"
+     }
+    },
+    {
+     "l1": "Έρχομαι από την Ελλάδα.",
+     "l2": "Vengo dalla Grecia.",
+     "hint": {
+      "el": "προέλευση: dalla"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "v / a / d / o /   / i / n /   / R / o / m / a",
+    "correct": "v / a / d / o /   / a /   / R / o / m / a",
+    "why": {
+     "el": "Μην λες 'vado in Roma'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση χρησιμοποιούμε με χώρες μετά το andare;"
+    },
+    "solution": "in (vado in Italia)"
+   },
+   "tags": [
+    "praepositionen",
+    "ort",
+    "in"
+   ]
+  },
+  {
+   "id": "gr_a1_it_prp_004",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 40,
+   "title": {
+    "el": "Προθέσεις χρόνου"
+   },
+   "summary": {
+    "el": "Για ώρες λέμε alle, για μήνες a, για ημέρες χωρίς άρθρο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε στις οκτώ, τη Δευτέρα, τον Ιανουάριο. Στα ιταλικά, οι χρόνοι έχουν δικές τους εκφράσεις. Για ώρες χρησιμοποιούμε alle: alle sette (στις επτά), alle otto e mezza (στις οκτώμισι). Για ημέρες συχνά δεν βάζουμε άρθρο: lunedì (τη Δευτέρα), και οι ημέρες γράφονται με μικρό γράμμα. Για μήνες χρησιμοποιούμε a: a gennaio (τον Ιανουάριο). Για εποχές χρησιμοποιούμε in: in primavera (την άνοιξη). Οι μήνες και οι εποχές γράφονται επίσης με μικρό γράμμα.\n\nΧρονικές εκφράσεις:\n- ώρα | alle | alle sette\n- ώρα με μισή | alle | alle otto e mezza\n- ημέρα | χωρίς άρθρο | lunedì\n- μήνας | a | a gennaio\n- εποχή | in | in primavera"
+   },
+   "contrast": {
+    "el": "Χρόνος: alle otto, il lunedì — και οι ημέρες γράφονται με πεζό."
+   },
+   "examples": [
+    {
+     "l1": "Σηκώνομαι στις επτά.",
+     "l2": "Mi alzo alle sette.",
+     "hint": {
+      "el": "ώρα: alle sette"
+     }
+    },
+    {
+     "l1": "Τη Δευτέρα δουλεύω.",
+     "l2": "Lunedì lavoro.",
+     "hint": {
+      "el": "πεζό: lunedì"
+     }
+    },
+    {
+     "l1": "Τον Ιανουάριο κάνει κρύο.",
+     "l2": "A gennaio fa freddo.",
+     "hint": {
+      "el": "μήνας: a gennaio"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "L / u / n / e / d / ì /   / ( / κ / ε / φ / α / λ / α / ί / ο / )",
+    "correct": "l / u / n / e / d / ì /   / ( / π / ε / ζ / ό / )",
+    "why": {
+     "el": "Μην γράφεις 'Lunedì' με κεφαλαίο εκτός από την αρχή της πρότασης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'στις οκτώ' στα ιταλικά;"
+    },
+    "solution": "alle otto"
+   },
+   "tags": [
+    "praepositionen",
+    "zeit"
+   ]
+  },
+  {
+   "id": "gr_a1_it_prp_005",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 50,
+   "title": {
+    "el": "Μέσα μεταφοράς"
+   },
+   "summary": {
+    "el": "Για μέσα μεταφοράς χρησιμοποιούμε συνήθως in ή a."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν με για μέσα μεταφοράς: με το λεωφορείο, με τα πόδια. Στα ιταλικά, οι προθέσεις είναι διαφορετικές. Για τα πόδια λέμε a piedi (με τα πόδια). Για τα περισσότερα μέσα με κλειστό χώρο ή δίκτυο λέμε in: in autobus (με το λεωφορείο), in treno (με τρένο), in macchina (με αυτοκίνητο). Σε ορισμένες εκφράσεις με πρόσωπο χρησιμοποιούμε con: con Paolo (με τον Παόλο), αλλά η κανονική έκφραση για μέσο είναι in ή a.\n\nΜέσα μεταφοράς:\n- πόδια | a | a piedi\n- αυτοκίνητο | in | in macchina\n- λεωφορείο | in | in autobus\n- τρένο | in | in treno\n- ποδήλατο | in | in bicicletta"
+   },
+   "contrast": {
+    "el": "Μέσα: in autobus, in treno, a piedi — όχι con όπως στα ελληνικά «με»."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στη δουλειά με το λεωφορείο.",
+     "l2": "Vado al lavoro in autobus.",
+     "hint": {
+      "el": "μέσο: in autobus"
+     }
+    },
+    {
+     "l1": "Πηγαίνω με τα πόδια.",
+     "l2": "Vado a piedi.",
+     "hint": {
+      "el": "πόδια: a piedi"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στο Μιλάνο με τρένο.",
+     "l2": "Vado a Milano in treno.",
+     "hint": {
+      "el": "τρένο: in treno"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "c / o / n /   / a / u / t / o / b / u / s",
+    "correct": "i / n /   / a / u / t / o / b / u / s",
+    "why": {
+     "el": "Μην λες 'con autobus' για κανονικό μέσο μεταφοράς."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'με τα πόδια' στα ιταλικά;"
+    },
+    "solution": "a piedi"
+   },
+   "tags": [
+    "praepositionen",
+    "verkehrsmittel"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_001",
+   "level": "A1",
+   "category": "essere_avere",
+   "order": 10,
+   "title": {
+    "el": "Ρήμα essere: είμαι"
+   },
+   "summary": {
+    "el": "Το essere είναι το ρήμα 'είμαι' και κλίνεται κατά πρόσωπο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε ένα ρήμα για πολλές καταστάσεις: είμαι, είσαι, είναι. Στα ιταλικά το ρήμα essere (είμαι) χρησιμοποιείται επίσης για ταυτότητα, εθνικότητα, επάγγελμα και τόπο. Όπως στα ελληνικά, το επάγγελμα μπορεί να μπει χωρίς άρθρο: Sono professore (Είμαι δάσκαλος). Η διαφορά είναι ότι τα ιταλικά απαιτούν σωστή συμφωνία προσώπου: sono (είμαι), sei (είσαι), è (είναι). Έτσι η ελληνική φράση 'Είμαι Έλληνας' γίνεται Sono greco (Είμαι Έλληνας), και η ελληνική φράση 'Είμαι στο σπίτι' γίνεται Sono a casa (Είμαι στο σπίτι).\n\nΤο ρήμα essere (είμαι) στον ενεστώτα:\n- io (εγώ) | sono\n- tu (εσύ) | sei\n- lui/lei (αυτός/αυτή) | è\n- noi (εμείς) | siamo\n- voi (εσείς) | siete\n- loro (αυτοί/αυτές) | sono"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά «είμαι» και τα ιταλικά essere συμπίπτουν, αλλά το ιταλικό απαιτεί πάντα αντωνυμία ή σαφές πρόσωπο και δεν παίρνει άρθρο στο επάγγελμα."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι δάσκαλος.",
+     "l2": "Sono professore.",
+     "hint": {
+      "el": "χωρίς άρθρο: professore"
+     }
+    },
+    {
+     "l1": "Είμαι Έλληνας.",
+     "l2": "Sono greco.",
+     "hint": {
+      "el": "εθνικότητα: greco"
+     }
+    },
+    {
+     "l1": "Είμαι στο σπίτι.",
+     "l2": "Sono a casa.",
+     "hint": {
+      "el": "τόπος: a casa"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "S / o / n / o /   / u / n /   / p / r / o / f / e / s / s / o / r / e",
+    "correct": "S / o / n / o /   / p / r / o / f / e / s / s / o / r / e / .",
+    "why": {
+     "el": "Μην λες 'Sono un professore' όταν δηλώνεις επάγγελμα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'Είμαι στο σπίτι' στα ιταλικά;"
+    },
+    "solution": "Sono a casa."
+   },
+   "tags": [
+    "essere",
+    "praesens"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_002",
+   "level": "A1",
+   "category": "essere_avere",
+   "order": 20,
+   "title": {
+    "el": "Ρήμα avere: έχω"
+   },
+   "summary": {
+    "el": "Το avere χρησιμοποιείται για κατοχή, ηλικία και αισθήσεις."
+   },
+   "explanation": {
+    "el": "Η ελληνική γλώσσα χρησιμοποιεί το έχω για κατοχή, αλλά για ηλικία λέει 'είμαι είκοσι χρονών' και για αισθήσεις ρήματα όπως κρυώνω, πεινάω, διψάω. Στα ιταλικά, η κατοχή και πολλές φυσικές καταστάσεις εκφράζονται με το avere (έχω). Για κατοχή λέμε Ho un libro (Έχω ένα βιβλίο). Για ηλικία λέμε Ho ventidue anni (Είμαι είκοσι δύο χρονών). Για αισθήσεις χρησιμοποιούμε avere + ουσιαστικό: Ho freddo (Κρυώνω), Ho fame (Πεινάω), Ho sete (Διψάω), Ho paura (Φοβάμαι).\n\nΤο ρήμα avere (έχω) στον ενεστώτα:\n- io (εγώ) | ho\n- tu (εσύ) | hai\n- lui/lei (αυτός/αυτή) | ha\n- noi (εμείς) | abbiamo\n- voi (εσείς) | avete\n- loro (αυτοί/αυτές) | hanno"
+   },
+   "contrast": {
+    "el": "Την ηλικία τα ελληνικά τη λένε με «είμαι»· τα ιταλικά με avere: Ho ventidue anni."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα βιβλίο.",
+     "l2": "Ho un libro.",
+     "hint": {
+      "el": "κατοχή: un libro"
+     }
+    },
+    {
+     "l1": "Είμαι είκοσι δύο χρονών.",
+     "l2": "Ho ventidue anni.",
+     "hint": {
+      "el": "ηλικία με avere"
+     }
+    },
+    {
+     "l1": "Κρυώνω.",
+     "l2": "Ho freddo.",
+     "hint": {
+      "el": "αίσθηση: ho freddo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "S / o / n / o /   / v / e / n / t / i / d / u / e /   / a / n / n / i",
+    "correct": "H / o /   / v / e / n / t / i / d / u / e /   / a / n / n / i / .",
+    "why": {
+     "el": "Μην λες 'Sono ventidue anni' για την ηλικία."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Με ποιο ρήμα λέμε την ηλικία στα ιταλικά;"
+    },
+    "solution": "Ho ventidue anni."
+   },
+   "tags": [
+    "avere",
+    "alter"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_006",
+   "level": "A1",
+   "category": "essere_avere",
+   "order": 30,
+   "title": {
+    "el": "Ρήμα andare: πηγαίνω"
+   },
+   "summary": {
+    "el": "Το andare είναι ανώμαλο και συνδυάζεται με a, in, da."
+   },
+   "explanation": {
+    "el": "Το ελληνικό πηγαίνω συνδυάζεται συχνά με το σε: πάω στο σχολείο, πάω στην πόλη. Στα ιταλικά, το andare (πηγαίνω) είναι ανώμαλο και αλλάζει πρόθεση ανάλογα με τον προορισμό. Χρησιμοποιούμε a για πόλεις: Vado a Roma (Πηγαίνω στη Ρώμη). Χρησιμοποιούμε in για χώρες: Vado in Italia (Πηγαίνω στην Ιταλία). Χρησιμοποιούμε da για προέλευση ή πρόσωπο: Vengo dalla Grecia (Έρχομαι από την Ελλάδα). Οι τύποι του ρήματος είναι vado (πηγαίνω), vai (πηγαίνεις), va (πηγαίνει), andiamo (πηγαίνουμε), andate (πηγαίνετε), vanno (πηγαίνουν).\n\nΤο ρήμα andare (πηγαίνω) στον ενεστώτα:\n- io | vado\n- tu | vai\n- lui/lei | va\n- noi | andiamo\n- voi | andate\n- loro | vanno"
+   },
+   "contrast": {
+    "el": "Η κίνηση προς πόλη γίνεται με a, όχι με in όπως συχνά περιμένει ο ελληνόφωνος."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στο σχολείο.",
+     "l2": "Vado a scuola.",
+     "hint": {
+      "el": "a για τόπο"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στη Ρώμη.",
+     "l2": "Vado a Roma.",
+     "hint": {
+      "el": "πόλη: a Roma"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στην Ιταλία.",
+     "l2": "Vado in Italia.",
+     "hint": {
+      "el": "χώρα: in Italia"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "v / a / d / o /   / i / n /   / R / o / m / a",
+    "correct": "v / a / d / o /   / a /   / R / o / m / a",
+    "why": {
+     "el": "Μην λες 'vado in Roma' όταν μιλάς για πόλη."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση χρησιμοποιούμε με πόλεις μετά το andare;"
+    },
+    "solution": "vado a Roma"
+   },
+   "tags": [
+    "andare",
+    "richtung",
+    "a"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_007",
+   "level": "A1",
+   "category": "essere_avere",
+   "order": 40,
+   "title": {
+    "el": "Ρήμα fare και καιρός"
+   },
+   "summary": {
+    "el": "Το fare είναι ανώμαλο και χρησιμοποιείται για καιρό και ώρα."
+   },
+   "explanation": {
+    "el": "Το ελληνικό κάνω χρησιμοποιείται και για τον καιρό: κάνει κρύο, κάνει ζέστη. Στα ιταλικά, το fare (κάνω) είναι ανώμαλο: faccio (κάνω), fai (κάνεις), fa (κάνει), facciamo (κάνουμε), fate (κάνετε), fanno (κάνουν). Για τον καιρό λέμε Fa freddo (Κάνει κρύο), Fa caldo (Κάνει ζέστη), Fa bel tempo (Κάνει καλό καιρό). Μπορούμε επίσης να πούμε C'è il sole (Έχει λιακάδα), Piove (Βρέχει), Nevica (Χιονίζει). Για την ώρα, τα ιταλικά χρησιμοποιούν απρόσωπες εκφράσεις: È l'una (Είναι μία ώρα), Sono le otto (Είναι οκτώ).\n\nΤο ρήμα fare (κάνω) στον ενεστώτα:\n- io | faccio\n- tu | fai\n- lui/lei | fa\n- noi | facciamo\n- voi | fate\n- loro | fanno"
+   },
+   "contrast": {
+    "el": "Ο καιρός στα ελληνικά λέγεται χωρίς υποκείμενο· στα ιταλικά με fa (Fa caldo) ή με ρήμα (Piove)."
+   },
+   "examples": [
+    {
+     "l1": "Τι κάνεις;",
+     "l2": "Che cosa fai?",
+     "hint": {
+      "el": "ερώτηση: che cosa fai"
+     }
+    },
+    {
+     "l1": "Κάνει κρύο.",
+     "l2": "Fa freddo.",
+     "hint": {
+      "el": "καιρός: fa freddo"
+     }
+    },
+    {
+     "l1": "Είναι οκτώ.",
+     "l2": "Sono le otto.",
+     "hint": {
+      "el": "ώρα: le otto"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "F / a /   / i / l /   / f / r / e / d / d / o",
+    "correct": "F / a /   / f / r / e / d / d / o / .",
+    "why": {
+     "el": "Μην λες 'Fa il freddo' για τον καιρό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'Κάνει ζέστη' στα ιταλικά;"
+    },
+    "solution": "Fa caldo."
+   },
+   "tags": [
+    "fare",
+    "wetter"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_012",
+   "level": "A1",
+   "category": "essere_avere",
+   "order": 50,
+   "title": {
+    "el": "Υπάρχει: c'è και ci sono"
+   },
+   "summary": {
+    "el": "Το esserci έχει c'è για ενικό και ci sono για πληθυντικό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε υπάρχει και υπάρχουν, αλλάζοντας αριθμό: υπάρχει ένα φαρμακείο, υπάρχουν δύο μαγαζιά. Στα ιταλικά, το esserci (υπάρχω/βρίσκομαι) έχει δύο συχνές μορφές: c'è (υπάρχει) για ενικό και ci sono (υπάρχουν) για πληθυντικό. Η μορφή c'è δείχνει έλλειψη: υπάρχει ένας χώρος, ένα αντικείμενο ή κάτι αόριστο. Για παράδειγμα, C'è una farmacia (Υπάρχει ένα φαρμακείο), Ci sono due negozi (Υπάρχουν δύο μαγαζιά), και C'è del latte (Υπάρχει γάλα). Η άρνηση γίνεται με non: Non ci sono biglietti (Δεν υπάρχουν εισιτήρια).\n\nΒασικές μορφές του esserci:\n- Ενικός | c'è | C'è una farmacia.\n- Πληθυντικός | ci sono | Ci sono due negozi.\n- Άρνηση | non c'è / non ci sono | Non ci sono biglietti."
+   },
+   "contrast": {
+    "el": "Το «υπάρχει» είναι c'è (ενικός) και ci sono (πληθυντικός) — δύο τύποι, ενώ τα ελληνικά έχουν ένα ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Υπάρχει ένα φαρμακείο;",
+     "l2": "C'è una farmacia?",
+     "hint": {
+      "el": "ενικός: c'è"
+     }
+    },
+    {
+     "l1": "Υπάρχουν δύο μαγαζιά.",
+     "l2": "Ci sono due negozi.",
+     "hint": {
+      "el": "πληθυντικός: ci sono"
+     }
+    },
+    {
+     "l1": "Υπάρχει γάλα.",
+     "l2": "C'è del latte.",
+     "hint": {
+      "el": "αόριστη ποσότητα: del latte"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "C / i /   / s / o / n / o /   / u / n / a /   / f / a / r / m / a / c / i / a",
+    "correct": "C / ' / è /   / u / n / a /   / f / a / r / m / a / c / i / a / .",
+    "why": {
+     "el": "Μην λες 'Ci sono una farmacia'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή χρησιμοποιούμε με πληθυντικό;"
+    },
+    "solution": "ci sono"
+   },
+   "tags": [
+    "c_e",
+    "ci_sono",
+    "existenz"
+   ]
+  },
+  {
+   "id": "gr_a1_it_vrb_010",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "el": "Δυναμικά ρήματα potere, volere, dovere"
+   },
+   "summary": {
+    "el": "Τα potere, volere, dovere ακολουθούνται από απαρέμφατο χωρίς να."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν να μετά από μπορώ, θέλω, πρέπει: μπορώ να πάω, θέλω να φάω. Στα ιταλικά, τα δυναμικά ρήματα potere (μπορώ), volere (θέλω) και dovere (πρέπει) ακολουθούνται απευθείας από απαρέμφατο, χωρίς να ή πρόθεση. Έτσι το 'Μπορώ να πάω' γίνεται Posso andare (Μπορώ να πάω), το 'Θέλω να κοιμηθώ' γίνεται Voglio dormire (Θέλω να κοιμηθώ), και το 'Πρέπει να δουλέψω' γίνεται Devo lavorare (Πρέπει να δουλέψω). Οι τύποι αλλάζουν κατά πρόσωπο: posso (μπορώ), voglio (θέλω), devo (πρέπει).\n\nΤρία δυναμικά ρήματα στον ενεστώτα:\n- io | posso | voglio | devo\n- tu | puoi | vuoi | devi\n- lui/lei | può | vuole | deve\n- noi | possiamo | vogliamo | dobbiamo\n- voi | potete | volete | dovete\n- loro | possono | vogliono | devono"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «να» + υποτακτική· τα ιταλικά βάζουν το απαρέμφατο απευθείας μετά το potere/volere/dovere."
+   },
+   "examples": [
+    {
+     "l1": "Μπορώ να πάω στη Ρώμη.",
+     "l2": "Posso andare a Roma.",
+     "hint": {
+      "el": "χωρίς να: andare"
+     }
+    },
+    {
+     "l1": "Θέλω να κοιμηθώ.",
+     "l2": "Voglio dormire.",
+     "hint": {
+      "el": "απαρέμφατο: dormire"
+     }
+    },
+    {
+     "l1": "Πρέπει να δουλέψω.",
+     "l2": "Devo lavorare.",
+     "hint": {
+      "el": "devo + lavorare"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "P / o / s / s / o /   / d / i /   / a / n / d / a / r / e",
+    "correct": "P / o / s / s / o /   / a / n / d / a / r / e / .",
+    "why": {
+     "el": "Μην λες 'Posso di andare'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'Πρέπει να δουλέψω' στα ιταλικά;"
+    },
+    "solution": "Devo lavorare."
+   },
+   "tags": [
+    "modalverben",
+    "infinitiv"
+   ]
+  },
+  {
+   "id": "gr_a1_it_dec_013",
+   "level": "A1",
+   "category": "numbers_time",
+   "order": 10,
+   "title": {
+    "el": "Αριθμητικά και αριθμοί"
+   },
+   "summary": {
+    "el": "Πολλοί αριθμοί γράφονται ως μία λέξη και το uno έχει γένη."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αριθμητικά γράφονται συχνά σε δύο λέξεις: είκοσι δύο. Στα ιταλικά, πολλοί αριθμοί γράφονται ως μία λέξη: ventidue (είκοσι δύο), ventuno (είκοσι ένα), trentacinque (τριάντα πέντε). Τα βασικά αριθμητικά είναι αμετάβλητα: due (δύο), tre (τρία), dieci (δέκα). Το uno (ένα) έχει γένη: uno (αρσενικό), una (θηλυκό), και πριν από φωνήεν un' για θηλυκό. Για αριθμό αντικειμένων χρησιμοποιούμε το ουσιαστικό στον κατάλληλο αριθμό: due negozi (δύο μαγαζιά), tre libri (τρία βιβλία).\n\nΒασικοί αριθμοί:\n- 1 | uno / una | έχει γένος\n- 2 | due | αμετάβλητο\n- 10 | dieci | αμετάβλητο\n- 20 | venti | βασικός αριθμός\n- 22 | ventidue | μία λέξη\n- 100 | cento | αμετάβλητο"
+   },
+   "contrast": {
+    "el": "Οι ιταλικοί αριθμοί γράφονται σε μία λέξη (ventidue), ενώ στα ελληνικά χωρίζονται σε δύο λέξεις."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι είκοσι δύο χρονών.",
+     "l2": "Ho ventidue anni.",
+     "hint": {
+      "el": "μία λέξη: ventidue"
+     }
+    },
+    {
+     "l1": "Υπάρχουν δύο μαγαζιά.",
+     "l2": "Ci sono due negozi.",
+     "hint": {
+      "el": "αμετάβλητο: due"
+     }
+    },
+    {
+     "l1": "Υπάρχει ένα βιβλίο.",
+     "l2": "C'è un libro.",
+     "hint": {
+      "el": "αρσενικό: un"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "v / e / n / t / i /   / d / u / e",
+    "correct": "v / e / n / t / i / d / u / e",
+    "why": {
+     "el": "Μην γράφεις 'venti due' ως δύο λέξεις."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γράφεται το 22 στα ιταλικά;"
+    },
+    "solution": "ventidue"
+   },
+   "tags": [
+    "zahlen"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2300 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "el",
+  "l2": "es"
+ },
+ "ui_languages": [
+  "el"
+ ],
+ "l1_variant": "el-GR",
+ "l2_variant": "es-ES",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors"
+  ]
+ },
+ "field_docs": {
+  "id": "Σταθερό αναγνωριστικό μπλοκ, μορφή gr_a1_<l2>_<area>_<nnn> (κλειδί προόδου)",
+  "level": "Επίπεδο CEFR, π.χ. A1",
+  "category": "Κωδικός κατηγορίας από το categories",
+  "order": "Σειρά ταξινόμησης μέσα στην κατηγορία, ανά 10",
+  "title": "Τίτλος για το UI, ανά γλώσσα UI",
+  "summary": "Μία πρόταση για τη λίστα, ανά γλώσσα UI",
+  "explanation": "Λεπτομερής εξήγηση, ανά γλώσσα UI",
+  "contrast": "Βασική διαφορά L1 - L2, ανά γλώσσα UI",
+  "examples": "Λίστα από {l1, l2, hint?}; hint ανά γλώσσα UI",
+  "pitfall": "{wrong, correct, why}; wrong/correct στη L2, why ανά γλώσσα UI",
+  "quick_check": "{task (γλώσσα UI), solution (L2), accepted (L2, προαιρετικό)}",
+  "prerequisites": "προαιρετικό, IDs μπλοκ που πρέπει να διαβαστούν πρώτα",
+  "exam_focus": "προαιρετικό, υπόδειξη εξέτασης, ανά γλώσσα UI",
+  "tags": "ελεύθερες λέξεις-κλειδιά για φίλτρο/αναζήτηση"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "el": "Αρχάριος"
+   },
+   "can_do": {
+    "el": "Να κατανοεί και να σχηματίζει απλές προτάσεις για τον εαυτό του και την καθημερινή ζωή."
+   },
+   "exams": []
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Δομή πρότασης και σειρά λέξεων"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ερωτήσεις, άρνηση και σημεία στίξης"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 3,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ρήματα και χρόνοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 4,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ουσιαστικά, άρθρα και ποσότητα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αντωνυμίες"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Επίθετα, επιρρήματα, σύγκριση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Προθέσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Σύνδεσμοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "ser_estar",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "ser και estar (είμαι, βρίσκομαι)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Τροπικά ρήματα (poder, querer, deber)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "numbers_time",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αριθμοί, ώρα και ημερομηνία"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_es_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "el": "Σειρά λέξεων στην πρόταση"
+   },
+   "summary": {
+    "el": "Η ουδέτερη σειρά είναι υποκείμενο, ρήμα, αντικείμενο, το επίθετο μπαίνει μετά το ουσιαστικό και ο τόπος πριν από τον χρόνο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν ελεύθερη σειρά, Βλέπω τον άντρα και Τον άντρα βλέπω. Τα ισπανικά επίσης επιτρέπουν αλλαγές, αλλά η ουδέτερη σειρά είναι υποκείμενο, ρήμα, αντικείμενο: Vivo en Berna (Μένω στη Βέρνη), Veo al hombre (Βλέπω τον άντρα), Trabaja en una tienda (Δουλεύει σε ένα μαγαζί). Το υποκείμενο συνήθως παραλείπεται, όπως στα ελληνικά. Το επίθετο μπαίνει μετά το ουσιαστικό, un coche rojo (ένα κόκκινο αυτοκίνητο), και ο τόπος πριν από τον χρόνο, Voy a Berlín el lunes (Πάω στο Βερολίνο τη Δευτέρα). Τα siempre (πάντα) και nunca (ποτέ) μπαίνουν πριν ή μετά το ρήμα, Siempre me levanto a las siete και Me levanto siempre a las siete (Σηκώνομαι πάντα στις επτά). Δεν χρειάζεται αντωνυμία γεμιστήρας: Llueve (Βρέχει), Hace frío (Κάνει κρύο), Son las ocho (Είναι οκτώ), Hay pan (Υπάρχει ψωμί), ακριβώς όπως τα ελληνικά βρέχει και κάνει κρύο.\n\nΘέση των στοιχείων της πρότασης:\n- υποκείμενο | συνήθως παραλείπεται | Vivo en Berna.\n- ρήμα | μετά το υποκείμενο ή στην αρχή | Trabaja en una tienda.\n- αντικείμενο | μετά το ρήμα | Veo al hombre.\n- ρήμα σε -ar | ενεστώτας για συνήθεια | Compro pan cada día.\n- επίθετο | μετά το ουσιαστικό | Tengo un coche rojo.\n- τόπος και χρόνος | πρώτα τόπος, μετά χρόνος | Voy a Berlín el lunes.\n- siempre | πριν ή μετά το ρήμα | Siempre me levanto a las siete. Me levanto siempre a las siete.\n- nunca | πριν ή μετά το ρήμα | Nunca como carne. No como carne nunca.\n- απρόσωπο ρήμα | χωρίς υποκείμενο | Llueve. Hace frío. Son las ocho. Hay pan."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ελεύθερη σειρά· τα ισπανικά συνήθως SVO, με το επίθετο μετά το ουσιαστικό και χωρίς αντωνυμία για τον καιρό."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στη Βέρνη.",
+     "l2": "Vivo en Berna.",
+     "hint": {
+      "el": "χωρίς υποκείμενο: vivo"
+     }
+    },
+    {
+     "l1": "Πάω στο Βερολίνο τη Δευτέρα.",
+     "l2": "Voy a Berlín el lunes.",
+     "hint": {
+      "el": "τόπος πριν τον χρόνο"
+     }
+    },
+    {
+     "l1": "Βρέχει.",
+     "l2": "Llueve.",
+     "hint": {
+      "el": "απρόσωπο: llueve"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "u / n /   / r / o / j / o /   / c / o / c / h / e /   / / /   / e / l / l / o /   / l / l / u / e / v / e",
+    "correct": "u / n /   / c / o / c / h / e /   / r / o / j / o /   / / /   / l / l / u / e / v / e",
+    "why": {
+     "el": "Το επίθετο μπαίνει μετά το ουσιαστικό, άρα το 'un rojo coche' είναι λάθος, και δεν χρειάζεται αντωνυμία για τον καιρό, άρα το 'ello llueve' είναι επίσης λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει ο τόπος σε σχέση με τον χρόνο;"
+    },
+    "solution": "Llueve."
+   },
+   "tags": [
+    "wortstellung",
+    "svo"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "el": "Άρνηση: no και διπλή άρνηση"
+   },
+   "summary": {
+    "el": "Το no μπαίνει πριν από το ρήμα και οι λέξεις nada, nadie, nunca, ningún επιτρέπουν δεύτερη άρνηση, όπως στα ελληνικά."
+   },
+   "explanation": {
+    "el": "Εδώ υπάρχει μεγάλη ανακούφιση: τα ελληνικά λένε Δεν βλέπω τίποτα, Δεν ήρθε κανείς, Δεν πήγα ποτέ, με δύο αρνήσεις, και τα ισπανικά κάνουν το ίδιο, No veo nada (Δεν βλέπω τίποτα), No viene nadie (Δεν έρχεται κανείς), No voy nunca (Δεν πάω ποτέ). Ο κανόνας μίας μόνο άρνησης άλλων γλωσσών δεν ισχύει εδώ. Το no μπαίνει πάντα πριν από το ρήμα: No trabajo (Δεν δουλεύω), No estoy cansado (Δεν είμαι κουρασμένος), No puedo ir (Δεν μπορώ να πάω), No tengo ningún libro (Δεν έχω κανένα βιβλίο), No hay nada (Δεν υπάρχει τίποτα). Αν η αρνητική λέξη μπει στην αρχή, το no φεύγει: Nadie viene (Κανείς δεν έρχεται), Nunca voy a Berlín (Ποτέ δεν πάω στο Βερολίνο). Για συμφωνία στην άρνηση υπάρχει το tampoco (ούτε), Yo tampoco (Ούτε εγώ), απέναντι στο también (επίσης). Τα algo (κάτι) και alguien (κάποιος) μένουν στην κατάφαση.\n\nΜοτίβα άρνησης και η θέση τους:\n- no | πριν το ρήμα | No trabajo.\n- no | πριν το estar | No estoy cansado.\n- no | πριν το poder | No puedo ir.\n- no ... nada | no πριν, nada μετά | No veo nada.\n- no ... nadie | no πριν, nadie μετά | No viene nadie.\n- no ... nunca | no πριν, nunca μετά | No voy nunca.\n- no ... ningún | no πριν, ningún πριν το ουσιαστικό | No tengo ningún libro.\n- no hay nada | άρνηση ύπαρξης | No hay nada.\n- nadie στην αρχή | χωρίς no | Nadie viene.\n- nunca στην αρχή | χωρίς no | Nunca voy a Berlín.\n- tampoco | συμφωνία στην άρνηση | Yo tampoco.\n- algo, alguien | μόνο σε κατάφαση | Veo algo. Viene alguien."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά επιτρέπουν διπλή άρνηση· τα ισπανικά επίσης (no veo nada), αλλά το nada/nadie μπροστά στο ρήμα δεν παίρνει no."
+   },
+   "examples": [
+    {
+     "l1": "Δεν βλέπω τίποτα.",
+     "l2": "No veo nada.",
+     "hint": {
+      "el": "διπλή άρνηση: no nada"
+     }
+    },
+    {
+     "l1": "Δεν έρχεται κανείς.",
+     "l2": "No viene nadie.",
+     "hint": {
+      "el": "διπλή άρνηση: no nadie"
+     }
+    },
+    {
+     "l1": "Ποτέ δεν πάω στο Βερολίνο.",
+     "l2": "Nunca voy a Berlín.",
+     "hint": {
+      "el": "στην αρχή χωρίς no: nunca"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "n / o /   / v / e / o /   / a / l / g / o /   / / /   / n / o /   / v / i / e / n / e /   / a / l / g / u / i / e / n /   / / /   / n / a / d / i / e /   / n / o /   / v / i / e / n / e",
+    "correct": "N / o /   / v / e / o /   / n / a / d / a / . /   / / /   / N / a / d / i / e /   / v / i / e / n / e / .",
+    "why": {
+     "el": "Η διπλή άρνηση είναι σωστή, άρα το 'no veo algo' και το 'no viene alguien' είναι λάθος, και το 'nadie no viene' επίσης, σωστό είναι 'Nadie viene'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Τι γίνεται με το no όταν το nunca μπαίνει στην αρχή;"
+    },
+    "solution": "No veo nada. / Nadie viene."
+   },
+   "tags": [
+    "negation",
+    "doppelte_negation"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "el": "Ερωτήσεις με άνοιγμα και κλείσιμο"
+   },
+   "summary": {
+    "el": "Η ερώτηση ξεκινά με ανοιχτό ερωτηματικό και τελειώνει με κλειστό, η σειρά λέξεων μένει ίδια και οι ερωτηματικές λέξεις παίρνουν γραπτό τόνο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά ρωτούν με τον επιτονισμό και βάζουν μόνο ένα ερωτηματικό στο τέλος, Μένεις στο Βερολίνο; Τα ισπανικά κρατούν την ίδια σειρά λέξεων αλλά θέλουν δύο σημεία, άνοιγμα και κλείσιμο: ¿Vives en Berlín? (Μένεις στο Βερολίνο;), ¿Trabaja aquí? (Δουλεύει εδώ;), ¿Estás cansado? (Είσαι κουρασμένος;), ¿Hay una farmacia? (Υπάρχει φαρμακείο;). Δεν υπάρχει βοηθητικό ρήμα όπως σε άλλες γλώσσες. Οι ερωτηματικές λέξεις παίρνουν γραπτό τόνο: dónde (πού), qué (τι), cuánto (πόσο), cuándo (πότε), quién (ποιος), cómo (πώς), άρα ¿Dónde vives? (Πού μένεις;), ¿Cómo te llamas? (Πώς σε λένε;), ¿Cuántos años tienes? (Πόσων χρονών είσαι;). Στην ερώτηση γράφεις por qué (γιατί) σε δύο λέξεις με τόνο και στην απάντηση porque (γιατί) σε μία χωρίς. Οι σύντομες απαντήσεις επαναλαμβάνουν το ρήμα: Sí, vivo aquí (Ναι, μένω εδώ), No, no vivo aquí (Όχι, δεν μένω εδώ).\n\nΕίδη ερώτησης, ερωτηματικές λέξεις και σύντομες απαντήσεις:\n- ναι ή όχι | ίδια σειρά, δύο σημεία | ¿Vives en Berlín?\n- ναι ή όχι | τρίτο πρόσωπο | ¿Trabaja aquí?\n- παρελθόν | αόριστος | ¿Fuiste a Atenas?\n- κατάσταση | estar | ¿Estás cansado?\n- ύπαρξη | hay | ¿Hay una farmacia?\n- βοήθεια | poder | ¿Puedes ayudarme?\n- τόπος | dónde | ¿Dónde vives?\n- σημασία | qué | ¿Qué significa esto?\n- τιμή | cuánto | ¿Cuánto cuesta?\n- χρόνος | cuándo | ¿Cuándo sale el tren?\n- αιτία | por qué | ¿Por qué aprendes español?\n- καταγωγή | de dónde | ¿De dónde eres?\n- ώρα | a qué hora | ¿A qué hora te levantas?\n- επιλογή | qué με ουσιαστικό | ¿Qué libro quieres?\n- ποσότητα | cuántos | ¿Cuántos libros tienes?\n- κτήτορας | de quién | ¿De quién es este libro?\n- πρόσωπο | quién | ¿Quién vive aquí?\n- όνομα | cómo | ¿Cómo te llamas?\n- ηλικία | cuántos años | ¿Cuántos años tienes?\n- απάντηση αιτίας | porque | Porque trabajo aquí.\n- σύντομη κατάφαση | sí με ρήμα | Sí, vivo aquí. Sí, soy griego.\n- σύντομη άρνηση | no no με ρήμα | No, no vivo aquí. No, no estoy cansado."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «;»· τα ισπανικά ανοίγουν με ¿ και κλείνουν με ?."
+   },
+   "examples": [
+    {
+     "l1": "Μένεις στο Βερολίνο;",
+     "l2": "¿Vives en Berlín?",
+     "hint": {
+      "el": "σημεία ερώτησης: ¿Vives en Berlín?"
+     }
+    },
+    {
+     "l1": "Πού μένεις;",
+     "l2": "¿Dónde vives?",
+     "hint": {
+      "el": "ερωτηματική με τόνο: dónde"
+     }
+    },
+    {
+     "l1": "Γιατί μαθαίνεις ισπανικά;",
+     "l2": "¿Por qué aprendes español?",
+     "hint": {
+      "el": "αιτία: por qué"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "V / i / v / e / s /   / e / n /   / B / e / r / l / í / n / ? /   / / /   / ¿ / V / i / v / e / s /   / e / n /   / B / e / r / l / í / n / ;",
+    "correct": "¿ / V / i / v / e / s /   / e / n /   / B / e / r / l / í / n / ?",
+    "why": {
+     "el": "Η ερώτηση θέλει και τα δύο σημεία, άρα το 'Vives en Berlín?' χωρίς άνοιγμα είναι λάθος και το '¿Vives en Berlín;' με ελληνικό ερωτηματικό επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ξεχωρίζει το por qué από το porque;"
+    },
+    "solution": "¿Vives en Berlín?"
+   },
+   "tags": [
+    "fragen",
+    "satzzeichen"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "el": "Ενεστώτας: ρήματα σε -ar"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε -ar παίρνουν τις καταλήξεις -o, -as, -a, -amos, -áis, -an, και η αντωνυμία παραλείπεται συνήθως όπως στα ελληνικά."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το ρήμα σε κάθε πρόσωπο και παραλείπουν συνήθως την αντωνυμία: το μένω σημαίνει ήδη εγώ μένω. Τα ισπανικά κάνουν το ίδιο: hablar (μιλάω) δίνει hablo, hablas, habla, hablamos, habláis, hablan, και το hablo σημαίνει από μόνο του εγώ μιλώ. Η αντωνυμία yo (εγώ) μπαίνει μόνο για έμφαση ή αντίθεση: Yo hablo griego (Εγώ μιλώ ελληνικά). Προσοχή στον πληθυντικό της παρέας: τα ελληνικά έχουν ένα εσείς για όλους, ενώ τα ισπανικά της Ισπανίας έχουν vosotros για φίλους και οικογένεια, vosotros habláis (μιλάτε), και ustedes για ευγένεια, με τύπο τρίτου πληθυντικού, ustedes hablan (μιλάτε, ευγενικά). Ο απλός ενεστώτας δηλώνει συνήθεια: Trabajo cada día (Δουλεύω κάθε μέρα), και μπορεί να δηλώσει και το τώρα, ενώ για έμφαση στη διάρκεια υπάρχει η μορφή estoy trabajando (Δουλεύω αυτή τη στιγμή).\n\nΕνεστώτας των hablar (μιλάω) και trabajar (δουλεύω), έξι πρόσωπα με vosotros:\n- yo | hablo | trabajo\n- tú | hablas | trabajas\n- él/ella/usted | habla | trabaja\n- nosotros/nosotras | hablamos | trabajamos\n- vosotros/vosotras | habláis | trabajáis\n- ellos/ellas/ustedes | hablan | trabajan"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά το ρήμα κλίνεται με καταλήξεις· στα ισπανικά τα -ar ρήματα έχουν δικές τους καταλήξεις και το υποκείμενο συχνά παραλείπεται."
+   },
+   "examples": [
+    {
+     "l1": "Μιλώ ελληνικά.",
+     "l2": "Hablo griego.",
+     "hint": {
+      "el": "χωρίς αντωνυμία: hablo"
+     }
+    },
+    {
+     "l1": "Δουλεύει κάθε μέρα.",
+     "l2": "Trabaja cada día.",
+     "hint": {
+      "el": "τρίτο ενικό: trabaja"
+     }
+    },
+    {
+     "l1": "Μιλάτε ισπανικά;",
+     "l2": "¿Habláis español?",
+     "hint": {
+      "el": "vosotros: habláis"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "v / o / s / o / t / r / o / s /   / h / a / b / l / a",
+    "correct": "v / o / s / o / t / r / o / s /   / h / a / b / l / á / i / s",
+    "why": {
+     "el": "Η αντωνυμία δεν είναι υποχρεωτική, αλλά το vosotros θέλει δική του κατάληξη, άρα το 'vosotros habla' είναι λάθος και το 'vosotros habláis' σωστό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο τύπος του vosotros για το hablar;"
+    },
+    "solution": "vosotros habláis"
+   },
+   "tags": [
+    "verb",
+    "presente",
+    "ar_verben"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "el": "Ενεστώτας: ρήματα σε -er και -ir"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε -er και σε -ir έχουν σχεδόν ίδιες καταλήξεις και ξεχωρίζουν μόνο στο nosotros και στο vosotros."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά τα ρήματα σε -ω χωρίζονται σε ομάδες όπως το τρώω και το ζω, και η κατάληξη δείχνει το πρόσωπο. Στα ισπανικά ισχύει το ίδιο με δύο ομάδες: comer (τρώω) και vivir (μένω). Οι καταλήξεις είναι -o, -es, -e, -emos, -éis, -en για το comer και -o, -es, -e, -imos, -ís, -en για το vivir, άρα η διαφορά φαίνεται μόνο στο nosotros και στο vosotros: comemos (τρώμε) και coméis (τρώτε) απέναντι σε vivimos (μένουμε) και vivís (μένετε). Το escribir (γράφω) ακολουθεί το vivir. Στην ίδια ομάδα πάνε τα bebo (πίνω), aprendo (μαθαίνω), leo (διαβάζω), comprendo (καταλαβαίνω) και τα abro (ανοίγω), salgo (βγαίνω). Όπως στο ελληνικό τρώω, έτσι και στο como (τρώω) δεν χρειάζεται αντωνυμία, και το vosotros κρατά δική του κατάληξη.\n\nΕνεστώτας των comer (τρώω), vivir (μένω) και escribir (γράφω):\n- yo | como | vivo | escribo\n- tú | comes | vives | escribes\n- él/ella/usted | come | vive | escribe\n- nosotros/nosotras | comemos | vivimos | escribimos\n- vosotros/vosotras | coméis | vivís | escribís\n- ellos/ellas/ustedes | comen | viven | escriben"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά ξεχωρίζουν συζυγίες σε -ω/-άω· τα ισπανικά σε -ar/-er/-ir, με διαφορετικές καταλήξεις στον πληθυντικό."
+   },
+   "examples": [
+    {
+     "l1": "Τρώω ψωμί το πρωί.",
+     "l2": "Como pan en el desayuno.",
+     "hint": {
+      "el": "πρώτο ενικό: como"
+     }
+    },
+    {
+     "l1": "Μένουμε στη Βέρνη.",
+     "l2": "Vivimos en Berna.",
+     "hint": {
+      "el": "nosotros: vivimos"
+     }
+    },
+    {
+     "l1": "Γράφετε ένα γράμμα;",
+     "l2": "¿Escribís una carta?",
+     "hint": {
+      "el": "vosotros: escribís"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "n / o / s / o / t / r / o / s /   / v / i / v / e / m / o / s",
+    "correct": "n / o / s / o / t / r / o / s /   / v / i / v / i / m / o / s / , /   / v / o / s / o / t / r / o / s /   / v / i / v / í / s",
+    "why": {
+     "el": "Οι δύο ομάδες ξεχωρίζουν μόνο στον πληθυντικό, άρα το 'nosotros vivemos' είναι λάθος και σωστό είναι 'vivimos', ενώ το vosotros θέλει 'vivís'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιες δύο καταλήξεις ξεχωρίζουν το comer από το vivir;"
+    },
+    "solution": "comer → comemos, vivir → vivimos; vosotros vivís"
+   },
+   "tags": [
+    "verb",
+    "presente",
+    "er_ir"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "el": "Ενεστώτας: αλλαγή θέματος και τύποι yo"
+   },
+   "summary": {
+    "el": "Πολλά ρήματα αλλάζουν το φωνήεν του θέματος στους τονισμένους τύπους, ενώ το nosotros και το vosotros κρατούν το αρχικό θέμα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αλλάζουν θέμα, βλέπω και είδα, αλλά σε άλλους χρόνους. Στα ισπανικά η αλλαγή γίνεται στον ενεστώτα και μόνο στους τονισμένους τύπους: querer (θέλω) δίνει quiero, quieres, quiere, queremos, queréis, quieren, poder (μπορώ) δίνει puedo, puedes, puede, podemos, podéis, pueden, pedir (ζητώ) δίνει pido, pides, pide, pedimos, pedís, piden και jugar (παίζω) δίνει juego, juegas, juega, jugamos, jugáis, juegan. Το nosotros και το vosotros μένουν χωρίς αλλαγή. Άλλα παραδείγματα: empiezo (αρχίζω), entiendo (καταλαβαίνω), prefiero (προτιμώ), pienso (σκέφτομαι), duermo (κοιμάμαι), vuelvo (γυρίζω), encuentro (βρίσκω), digo (λέω), sigue (συνεχίζει). Ξεχωριστή είναι μόνο η μορφή yo σε ρήματα όπως tengo (έχω), hago (κάνω), pongo (βάζω), salgo (βγαίνω), vengo (έρχομαι), doy (δίνω), sé (ξέρω), voy (πάω).\n\nΑλλαγή θέματος στα querer (θέλω), poder (μπορώ), pedir (ζητώ) και tener (έχω):\n- yo | quiero | puedo | pido | tengo\n- tú | quieres | puedes | pides | tienes\n- él/ella/usted | quiere | puede | pide | tiene\n- nosotros/nosotras | queremos | podemos | pedimos | tenemos\n- vosotros/vosotras | queréis | podéis | pedís | tenéis\n- ellos/ellas/ustedes | quieren | pueden | piden | tienen"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά η αλλαγή θέματος δεν υπάρχει· στα ισπανικά το querer αλλάζει σε ie αλλά όχι στο nosotros/vosotros."
+   },
+   "examples": [
+    {
+     "l1": "Θέλω έναν καφέ.",
+     "l2": "Quiero un café.",
+     "hint": {
+      "el": "αλλαγή θέματος: quiero"
+     }
+    },
+    {
+     "l1": "Μπορείς να με βοηθήσεις;",
+     "l2": "¿Puedes ayudarme?",
+     "hint": {
+      "el": "αλλαγή θέματος: puedes"
+     }
+    },
+    {
+     "l1": "Ζητάμε βοήθεια.",
+     "l2": "Pedimos ayuda.",
+     "hint": {
+      "el": "χωρίς αλλαγή: pedimos"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "n / o / s / o / t / r / o / s /   / q / u / i / e / r / e / m / o / s",
+    "correct": "n / o / s / o / t / r / o / s /   / q / u / e / r / e / m / o / s / , /   / v / o / s / o / t / r / o / s /   / p / o / d / é / i / s",
+    "why": {
+     "el": "Η αλλαγή δεν πιάνει όλους τους τύπους, άρα το 'nosotros quieremos' είναι λάθος και σωστό είναι 'queremos', όπως και 'podéis' αντί για λάθος τύπο με αλλαγή."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιοι δύο τύποι του querer κρατούν το αρχικό θέμα;"
+    },
+    "solution": "nosotros queremos, vosotros podéis"
+   },
+   "tags": [
+    "verb",
+    "presente",
+    "stammwechsel"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_007",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "el": "estar με τη μορφή σε -ando και -iendo"
+   },
+   "summary": {
+    "el": "Το estar με τη μορφή σε -ando ή -iendo τονίζει ότι κάτι γίνεται αυτή τη στιγμή."
+   },
+   "explanation": {
+    "el": "Το ελληνικό διαβάζω καλύπτει και τη συνήθεια και το τώρα. Τα ισπανικά το ίδιο, αλλά έχουν και μια μορφή που τονίζει τη διάρκεια: estar με τη μορφή σε -ando για τα -ar και σε -iendo για τα -er και -ir. Έτσι Leo cada día (Διαβάζω κάθε μέρα) είναι συνήθεια, ενώ Estoy leyendo ahora (Διαβάζω τώρα) είναι δράση σε εξέλιξη. Παραδείγματα: estoy hablando (μιλάω τώρα), estás comiendo (τρώς τώρα), está viviendo (μένει τώρα), estamos leyendo (διαβάζουμε τώρα), están durmiendo (κοιμούνται τώρα). Προσοχή στην ορθογραφία: leyendo (διαβάζοντας), durmiendo (κοιμάμενος), yendo (πηγαίνοντας), diciendo (λέγοντας), άρα voy yendo (πηγαίνω τώρα) και está diciendo (λέει τώρα). Η μορφή αυτή δεν δηλώνει μέλλον, για το αύριο λες Mañana voy a Berlín (Αύριο πάω στο Βερολίνο).\n\nestar (είμαι) με τη μορφή σε -ando και -iendo, έξι πρόσωπα:\n- yo | estoy | hablando | Estoy hablando.\n- tú | estás | comiendo | Estás comiendo.\n- él/ella/usted | está | viviendo | Está viviendo en Berna.\n- nosotros/nosotras | estamos | leyendo | Estamos leyendo.\n- vosotros/vosotras | estáis | escribiendo | Estáis escribiendo.\n- ellos/ellas/ustedes | están | durmiendo | Están durmiendo."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν έναν ενεστώτα· τα ισπανικά ξεχωρίζουν τη συνήθεια (ενεστώτας) από τη στιγμιαία δράση (estar + -ando/-iendo)."
+   },
+   "examples": [
+    {
+     "l1": "Διαβάζω κάθε μέρα.",
+     "l2": "Leo cada día.",
+     "hint": {
+      "el": "συνήθεια: leo"
+     }
+    },
+    {
+     "l1": "Διαβάζω τώρα.",
+     "l2": "Estoy leyendo ahora.",
+     "hint": {
+      "el": "τώρα: estoy leyendo"
+     }
+    },
+    {
+     "l1": "Τρώτε τώρα;",
+     "l2": "¿Estáis comiendo ahora?",
+     "hint": {
+      "el": "vosotros: estáis comiendo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / s / t / o / y /   / y / e / n / d / o /   / m / a / ñ / a / n / a",
+    "correct": "M / a / ñ / a / n / a /   / v / o / y /   / a /   / B / e / r / l / í / n / .",
+    "why": {
+     "el": "Η μορφή σε -ando δεν δηλώνει μέλλον, άρα το 'estoy yendo mañana' είναι λάθος και σωστό είναι 'Mañana voy a Berlín'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ξεχωρίζεις τη συνήθεια από τη δράση που γίνεται τώρα;"
+    },
+    "solution": "Estoy leyendo."
+   },
+   "tags": [
+    "gerundio",
+    "estar",
+    "verlauf"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_008",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 50,
+   "title": {
+    "el": "Αυτοπαθητικά ρήματα με αντωνυμία"
+   },
+   "summary": {
+    "el": "Τα αυτοπαθητικά ρήματα θέλουν αντωνυμία me, te, se, nos, os, se πριν από τον κλιτό τύπο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά δηλώνουν την αυτοπάθεια με κατάληξη, πλένομαι, σηκώνομαι, ξυπνάω. Τα ισπανικά βάζουν ξεχωριστή αντωνυμία πριν από το ρήμα: me, te, se, nos, os, se. Έτσι llamarse (ονομάζομαι) δίνει Me llamo Ana (Με λένε Άννα), levantarse (σηκώνομαι) δίνει Me levanto a las siete (Σηκώνομαι στις επτά), lavarse (πλένομαι) δίνει Me lavo (Πλένομαι) και Os laváis (Πλένεστε), irse (φεύγω) δίνει Nos vamos (Φεύγουμε), acostarse (πλαγιάζω) δίνει Se acuestan (Πλαγιάζουν), ponerse (βάζω ρούχο) δίνει Se pone el jersey (Βάζει το πουλόβερ). Στην ίδια ομάδα ανήκουν τα ducharse (κάνω ντους), vestirse (ντύνομαι), quitarse (βγάζω ρούχο), sentarse (κάθομαι), quedarse (μένω), despertarse (ξυπνάω). Στο τρίτο πρόσωπο, ενικό και πληθυντικό, η αντωνυμία είναι πάντα se, και στο απαρέμφατο κολλιέται στο τέλος, όπως στο llamarse.\n\nΑυτοπαθητικά llamarse (ονομάζομαι) και levantarse (σηκώνομαι) σε έξι πρόσωπα:\n- yo | me llamo | me levanto | Me llamo Ana.\n- tú | te llamas | te levantas | Te levantas a las siete.\n- él/ella/usted | se llama | se levanta | Se llama Juan.\n- nosotros/nosotras | nos llamamos | nos levantamos | Nos levantamos temprano.\n- vosotros/vosotras | os llamáis | os levantáis | Os llamáis Ana y Juan.\n- ellos/ellas/ustedes | se llaman | se levantan | Se levantan a las ocho."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά αυτοπαθή έχουν δικές τους καταλήξεις· τα ισπανικά χρησιμοποιούν αντωνυμία me/te/se/nos/os/se πριν το ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Με λένε Άννα.",
+     "l2": "Me llamo Ana.",
+     "hint": {
+      "el": "αντωνυμία πριν: me llamo"
+     }
+    },
+    {
+     "l1": "Σηκώνομαι στις επτά.",
+     "l2": "Me levanto a las siete.",
+     "hint": {
+      "el": "ώρα με a las: a las siete"
+     }
+    },
+    {
+     "l1": "Πλένεστε το πρωί.",
+     "l2": "Os laváis por la mañana.",
+     "hint": {
+      "el": "vosotros: os laváis"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / l / a / m / o /   / m / e /   / / /   / l / a / v / o /   / m / e",
+    "correct": "m / e /   / l / l / a / m / o /   / / /   / m / e /   / l / a / v / o",
+    "why": {
+     "el": "Η αντωνυμία δεν μπαίνει μετά από τον κλιτό τύπο, άρα το 'llamo me' και το 'lavo me' είναι λάθος, σωστό είναι 'me llamo' και 'me lavo'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια αντωνυμία παίρνει το levantarse στο vosotros;"
+    },
+    "solution": "me llamo, nos levantamos; vosotros os levantáis"
+   },
+   "tags": [
+    "reflexiv",
+    "pronomen"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_009",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 60,
+   "title": {
+    "el": "Αόριστος: ομαλά ρήματα"
+   },
+   "summary": {
+    "el": "Ο αόριστος δηλώνει τελειωμένη πράξη σε κλειστό χρόνο και παίρνει -é, -aste, -ó στα -ar και -í, -iste, -ió στα -er και -ir."
+   },
+   "explanation": {
+    "el": "Ο ελληνικός αόριστος δούλεψα, έγραψα είναι μία λέξη και δείχνει τελειωμένη πράξη. Το ίδιο κάνει και ο ισπανικός αόριστος: hablé (μίλησα), comí (έφαγα), viví (έζησα). Τα ρήματα σε -ar παίρνουν -é, -aste, -ó, -amos, -asteis, -aron, και τα σε -er και -ir παίρνουν -í, -iste, -ió, -imos, -isteis, -ieron, άρα οι δύο ομάδες έχουν ίδιες καταλήξεις μεταξύ τους. Προσοχή: στο -ar και στο -ir το nosotros έχει τον ίδιο τύπο με τον ενεστώτα, hablamos και vivimos, και ξεχωρίζει μόνο ο χρόνος από το ayer (χθες) ή το hoy (σήμερα). Η ορθογραφία αλλάζει στο yo: busqué (έψαξα), llegué (έφτασα), empecé (άρχισα), almorcé (γευμάτισα), και στο τρίτο πρόσωπο leyó (διάβασε), durmió (κοιμήθηκε), pidió (ζήτησε).\n\nΑόριστος των hablar (μιλάω), comer (τρώω) και vivir (μένω):\n- yo | hablé | comí | viví\n- tú | hablaste | comiste | viviste\n- él/ella/usted | habló | comió | vivió\n- nosotros/nosotras | hablamos | comimos | vivimos\n- vosotros/vosotras | hablasteis | comisteis | vivisteis\n- ellos/ellas/ustedes | hablaron | comieron | vivieron"
+   },
+   "contrast": {
+    "el": "Ο ελληνικός αόριστος έχει δικούς τύπους· ο ισπανικός pretérito indefinido έχει τονισμένους τύπους (hablé) για -ar ρήματα."
+   },
+   "examples": [
+    {
+     "l1": "Χθες δούλεψα στο σπίτι.",
+     "l2": "Ayer trabajé en casa.",
+     "hint": {
+      "el": "αόριστος: trabajé"
+     }
+    },
+    {
+     "l1": "Φάγαμε στις οκτώ.",
+     "l2": "Comimos a las ocho.",
+     "hint": {
+      "el": "nosotros: comimos"
+     }
+    },
+    {
+     "l1": "Μιλήσατε με τον δάσκαλο;",
+     "l2": "¿Hablasteis con el profesor?",
+     "hint": {
+      "el": "vosotros: hablasteis"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "A / y / e / r /   / h / a / b / l / o /   / g / r / i / e / g / o",
+    "correct": "A / y / e / r /   / h / a / b / l / é /   / g / r / i / e / g / o / .",
+    "why": {
+     "el": "Το 'Ayer hablo griego' είναι λάθος, γιατί το ayer θέλει αόριστο: Ayer hablé griego."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια κατάληξη παίρνει το yo στα ρήματα σε -ar στον αόριστο;"
+    },
+    "solution": "hablé"
+   },
+   "tags": [
+    "preterito",
+    "ar_verben"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_010",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 70,
+   "title": {
+    "el": "Αόριστος: ανώμαλα ρήματα"
+   },
+   "summary": {
+    "el": "Πολλά συχνά ρήματα αλλάζουν θέμα στον αόριστο και οι τύποι τους γράφονται χωρίς γραπτό τόνο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν ανώμαλους αορίστους, πήγα, ήρθα, είδα, και το ίδιο ισχύει στα ισπανικά, μόνο που οι τύποι πρέπει να μαθευτούν απέξω. Το ir (πάω) και το ser (είμαι) μοιράζονται τύπους: fui, fuiste, fue, fuimos, fuisteis, fueron, άρα Fui a Atenas (Πήγα στην Αθήνα). Άλλοι σημαντικοί: estuve (ήμουν), tuve (είχα), hice και hizo (έκανα και έκανε), dije και dijeron (είπα και είπαν), vine (ήρθα), puse (έβαλα), supe (έμαθα), pude (μπόρεσα), quise (θέλησα), di (έδωσα), vi (είδα), traje και trajo (έφερα και έφερε), leí (διάβασα). Η διαφορά από τα ομαλά ρήματα είναι ότι αυτοί οι τύποι δεν παίρνουν γραπτό τόνο, άρα γράφεις fui, di και vi χωρίς οξεία, ενώ το ομαλό habló (μίλησε) την έχει.\n\nΑνώμαλοι αόριστοι με τους τύπους yo και él/ella:\n- ir | fui | fue | Fui a Atenas.\n- ser | fui | fue | Fue profesor.\n- estar | estuve | estuvo | Estuve en casa.\n- tener | tuve | tuvo | Tuve tiempo.\n- hacer | hice | hizo | Hizo la cena.\n- decir | dije | dijo | Dije la verdad.\n- venir | vine | vino | Vine de Atenas.\n- poner | puse | puso | Puse el libro en la mesa.\n- saber | supe | supo | Supe la respuesta.\n- poder | pude | pudo | Pude abrir la puerta.\n- querer | quise | quiso | Quise ayudarte.\n- dar | di | dio | Di el libro a Ana.\n- ver | vi | vio | Vi a Ana.\n- traer | traje | trajo | Traje pan.\n- leer | leí | leyó | Leí el libro."
+   },
+   "contrast": {
+    "el": "Τα ισπανικά ανώμαλα του αορίστου (hacer → hizo) δεν παίρνουν γραπτό τόνο στους μονοσύλλαβους τύπους fui/di."
+   },
+   "examples": [
+    {
+     "l1": "Χθες πήγα στην Αθήνα.",
+     "l2": "Ayer fui a Atenas.",
+     "hint": {
+      "el": "ανώμαλος αόριστος: fui"
+     }
+    },
+    {
+     "l1": "Είδα την Άννα.",
+     "l2": "Vi a Ana.",
+     "hint": {
+      "el": "προσωπικό a: a Ana"
+     }
+    },
+    {
+     "l1": "Τι είπατε;",
+     "l2": "¿Qué dijisteis?",
+     "hint": {
+      "el": "vosotros: dijisteis"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "f / u / í /   / / /   / d / í",
+    "correct": "f / u / i /   / / /   / d / i",
+    "why": {
+     "el": "Αυτοί οι τύποι δεν παίρνουν γραπτό τόνο, άρα το 'fuí' και το 'dí' είναι λάθος και σωστά είναι 'fui' και 'di'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος τύπος του hacer αντιστοιχεί στο έκανε;"
+    },
+    "solution": "hizo"
+   },
+   "tags": [
+    "preterito",
+    "irregular"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_011",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 80,
+   "title": {
+    "el": "Παρακείμενος: haber και μετοχή"
+   },
+   "summary": {
+    "el": "Ο παρακείμενος γίνεται με το haber και τη μετοχή και στην Ισπανία συνδέει την πράξη με το σήμερα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε έχω δουλέψει, και τα ισπανικά φτιάχνουν τον ίδιο χρόνο με το haber και τη μετοχή: he trabajado (έχω δουλέψει). Το haber δίνει he, has, ha, hemos, habéis, han, και η μετοχή γίνεται σε -ado για τα -ar, όπως hablado, και σε -ido για τα -er και -ir, όπως comido και vivido. Ανώμαλες μετοχές: hecho (έχω κάνει), dicho (έχω πει), visto (έχω δει), escrito (έχω γράψει), puesto (έχω βάλει), vuelto (έχω γυρίσει), abierto (έχω ανοίξει), roto (έχω σπάσει). Στην Ισπανία ο παρακείμενος πάει με hoy (σήμερα), esta semana (αυτή την εβδομάδα), este año (φέτος), ya (ήδη) και todavía no (ακόμα όχι), ενώ ο αόριστος πάει με ayer (χθες) και anoche (χθες το βράδυ): Hoy he ido a Atenas (Σήμερα πήγα στην Αθήνα) απέναντι σε Ayer fui a Atenas (Χθες πήγα στην Αθήνα). Η διάρκεια μένει σε ενεστώτα, όπως στα ελληνικά εδώ και δύο χρόνια μένω: Hace dos años que vivo aquí (Μένω εδώ δύο χρόνια).\n\nΜετοχές και παρακείμενος με τις λέξεις-σήματα:\n- hablar | hablado | Hoy he hablado con Ana. | hoy\n- comer | comido | Ya he comido. | ya\n- vivir | vivido | He vivido en Berna. | este año\n- trabajar | trabajado | Hoy he trabajado. | hoy\n- hacer | hecho | He hecho la cena. | hoy\n- decir | dicho | He dicho la verdad. | ya\n- ver | visto | Esta semana he visto a Ana. | esta semana\n- escribir | escrito | He escrito una carta. | hoy\n- poner | puesto | He puesto la mesa. | ya\n- volver | vuelto | He vuelto a casa. | hoy\n- abrir | abierto | He abierto la ventana. | ya\n- romper | roto | He roto el vaso. | hoy\n- estar | estado | ¿Alguna vez has estado en Londres? | alguna vez\n- terminar | terminado | Todavía no he terminado. | todavía no\n- ir | ido | Hoy he ido a Atenas. | hoy\n- comer | comido | Nunca he comido eso. | nunca"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν αόριστο για το «χθες»· στην Ισπανία το ayer θέλει indefinido, ενώ το hoy παίρνει pretérito perfecto (he ido)."
+   },
+   "examples": [
+    {
+     "l1": "Σήμερα δούλεψα στο σπίτι.",
+     "l2": "Hoy he trabajado en casa.",
+     "hint": {
+      "el": "σήμα hoy: he trabajado"
+     }
+    },
+    {
+     "l1": "Δεν έχω τελειώσει ακόμα.",
+     "l2": "Todavía no he terminado.",
+     "hint": {
+      "el": "άρνηση: todavía no"
+     }
+    },
+    {
+     "l1": "Έχεις πάει ποτέ στο Λονδίνο;",
+     "l2": "¿Alguna vez has estado en Londres?",
+     "hint": {
+      "el": "εμπειρία: has estado"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "A / y / e / r /   / h / e /   / i / d / o /   / a /   / A / t / e / n / a / s",
+    "correct": "A / y / e / r /   / f / u / i /   / a /   / A / t / e / n / a / s / .",
+    "why": {
+     "el": "Στην Ισπανία το χθες δεν πάει με παρακείμενο, άρα το 'Ayer he ido a Atenas' είναι λάθος και σωστό είναι 'Ayer fui a Atenas', ενώ η διάρκεια μένει σε ενεστώτα: Hace dos años que vivo aquí."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος χρόνος ταιριάζει με το hoy και ποιος με το ayer;"
+    },
+    "solution": "Ayer fui a Atenas. / Hoy he ido a Atenas."
+   },
+   "tags": [
+    "perfecto",
+    "indefinido",
+    "zeitangaben"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_012",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 90,
+   "title": {
+    "el": "Μέλλον: ir a, απλός μέλλοντας, ενεστώτας"
+   },
+   "summary": {
+    "el": "Το μέλλον δηλώνεται με ir a και απαρέμφατο, με απλό μέλλοντα ή με ενεστώτα για προγραμματισμένο ραντεβού."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά θέλουν πάντα θα, θα μάθω, θα πάω. Τα ισπανικά έχουν τρεις δρόμους: ir a με απαρέμφατο για το κοντινό μέλλον, Voy a estudiar mañana (Θα διαβάσω αύριο), απλό μέλλοντα για ουδέτερη δήλωση ή υπόσχεση, Estudiaré mañana (Θα διαβάσω αύριο), και ενεστώτα για προγραμματισμένο ραντεβού, Mañana voy a Berlín (Αύριο πάω στο Βερολίνο). Το ir στον ενεστώτα είναι voy, vas, va, vamos, vais, van. Ο απλός μέλλοντας έχει τις καταλήξεις -ré, -rás, -rá, -remos, -réis, -rán, με ανώμαλα θέματα όπως tendré (θα έχω), haré (θα κάνω), podré (θα μπορώ), diré (θα πω), saldré (θα βγω), vendré (θα έρθω), pondré (θα βάλω). Μετά το si δεν μπαίνει μέλλοντας, όπως και στα ελληνικά δεν μπαίνει θα στον όρο: Si tengo tiempo, iré (Αν έχω χρόνο, θα έρθω).\n\nΤρεις τρόποι για το μέλλον και οι ανώμαλοι μέλλοντες:\n- ir a με απαρέμφατο | κοντινό, καθημερινό μέλλον | Voy a estudiar mañana.\n- ενεστώτας | προγραμματισμένο ραντεβού | Mañana voy a Berlín.\n- hablaré | απλός μέλλοντας σε -ar | Hablaré con Ana.\n- comeré | απλός μέλλοντας σε -er | Comeré a las ocho.\n- viviré | απλός μέλλοντας σε -ir | Viviré en Berna.\n- tendré | ανώμαλος μέλλοντας του tener | Tendré tiempo.\n- haré | ανώμαλος μέλλοντας του hacer | Haré la cena.\n- podré | ανώμαλος μέλλοντας του poder | Podré ir.\n- diré | ανώμαλος μέλλοντας του decir | Diré la verdad.\n- saldré | ανώμαλος μέλλοντας του salir | Saldré a las ocho.\n- vendré | ανώμαλος μέλλοντας του venir | Vendré mañana.\n- pondré | ανώμαλος μέλλοντας του poner | Pondré la mesa.\n- si με ενεστώτα | όχι μέλλοντας μετά το si | Si tengo tiempo, iré."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «θα» + ρήμα· τα ισπανικά έχουν ir a + απαρέμφατο, απλό μέλλοντα και ενεστώτα με χρονική λέξη."
+   },
+   "examples": [
+    {
+     "l1": "Θα διαβάσω αύριο.",
+     "l2": "Voy a estudiar mañana.",
+     "hint": {
+      "el": "κοντινό μέλλον: voy a"
+     }
+    },
+    {
+     "l1": "Αύριο πάω στο Βερολίνο.",
+     "l2": "Mañana voy a Berlín.",
+     "hint": {
+      "el": "ραντεβού σε ενεστώτα: voy"
+     }
+    },
+    {
+     "l1": "Αν έχω χρόνο, θα έρθω.",
+     "l2": "Si tengo tiempo, iré.",
+     "hint": {
+      "el": "χωρίς μέλλοντα: si tengo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "S / i /   / t / e / n / d / r / é /   / t / i / e / m / p / o",
+    "correct": "S / i /   / t / e / n / g / o /   / t / i / e / m / p / o / , /   / i / r / é / .",
+    "why": {
+     "el": "Μετά το si δεν μπαίνει μέλλοντας, άρα το 'Si tendré tiempo' είναι λάθος και σωστό είναι 'Si tengo tiempo, iré'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιους τρεις τρόπους έχεις για να μιλήσεις για το αύριο;"
+    },
+    "solution": "Si tengo tiempo, iré."
+   },
+   "tags": [
+    "futur",
+    "ir_a",
+    "futuro_simple"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_013",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 100,
+   "title": {
+    "el": "Προστακτική και ευγενικές παρακλήσεις"
+   },
+   "summary": {
+    "el": "Η προστακτική έχει ξεχωριστούς τύπους για tú, usted και vosotros, και η ευγένεια γίνεται με usted ή με ευγενική ερώτηση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν ένα εσείς για όλους, μιλήστε. Τα ισπανικά της Ισπανίας ξεχωρίζουν: tú habla (μίλα, σε φίλο), usted hable (μιλήστε, ευγενικά, τρίτο ενικό) και vosotros hablad (μιλήστε, σε παρέα). Άλλοι τύποι του tú: come (φάε), escribe (γράψε), escucha (άκου), mira (κοίτα), ven (έλα), ten (έχε), haz (κάνε), pon (βάλε), sal (βγες), di (πες), sé (γίνε), και στο usted coma και escriba, στο vosotros comed και escribid. Η αντωνυμία κολλιέται: levántate (σήκω), siéntate (κάθισε), llámame (πάρε με), dime (πες μου). Η άρνηση αλλάζει τύπο και μαθαίνεται ως σταθερή φράση: no hables (μη μιλάς), no hagas (μη κάνεις), no te levantes (μη σηκώνεσαι). Ευγένεια γίνεται και με ερώτηση: ¿Puede abrir la ventana, por favor? (Μπορείτε να ανοίξετε το παράθυρο, παρακαλώ;), ¿Podría ayudarme? (Θα μπορούσατε να με βοηθήσετε;), Me gustaría un café (Θα ήθελα έναν καφέ).\n\nΠροστακτική σε tú και usted και οι σταθερές αρνητικές φράσεις:\n- hablar | habla | hable | no hables\n- comer | come | coma | no comas\n- escribir | escribe | escriba | no escribas\n- escuchar | escucha | escuche | no escuches\n- mirar | mira | mire | no mires\n- venir | ven | venga | no vengas\n- hacer | haz | haga | no hagas\n- poner | pon | ponga | no pongas\n- salir | sal | salga | no salgas\n- decir | di | diga | no digas\n- levantarse | levántate | levántese | no te levantes"
+   },
+   "contrast": {
+    "el": "Η ελληνική προστακτική έχει δικούς τύπους· η ισπανική έχει ξεχωριστή αρνητική μορφή (no hables) με υποτακτική."
+   },
+   "examples": [
+    {
+     "l1": "Μίλα πιο αργά, παρακαλώ.",
+     "l2": "Habla más despacio, por favor.",
+     "hint": {
+      "el": "tύπος tú: habla"
+     }
+    },
+    {
+     "l1": "Μιλήστε ισπανικά, παρακαλώ.",
+     "l2": "Hable español, por favor.",
+     "hint": {
+      "el": "ευγένεια: hable"
+     }
+    },
+    {
+     "l1": "Πες μου την ώρα.",
+     "l2": "Dime la hora.",
+     "hint": {
+      "el": "αντωνυμία κολλητή: dime"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "n / o /   / h / a / b / l / a /   / ( / α / π / α / γ / ό / ρ / ε / υ / σ / η / )",
+    "correct": "n / o /   / h / a / b / l / e / s",
+    "why": {
+     "el": "Η άρνηση δεν κρατά τον τύπο της κατάφασης, άρα το 'no habla' για απαγόρευση σε φίλο είναι λάθος και σωστό είναι 'no hables'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιον τύπο παίρνει το ρήμα όταν μιλάς ευγενικά σε έναν άγνωστο;"
+    },
+    "solution": "no hables"
+   },
+   "tags": [
+    "imperativ",
+    "negativer_imperativ"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "el": "Γένος των ουσιαστικών: δύο γένη"
+   },
+   "summary": {
+    "el": "Κάθε ισπανικό ουσιαστικό είναι αρσενικό ή θηλυκό, δεν υπάρχει ουδέτερο, και το άρθρο δείχνει το γένος."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν τρία γένη και ουδέτερο, το βιβλίο, το σπίτι. Τα ισπανικά έχουν δύο και κανένα ουδέτερο: el libro (το βιβλίο), la casa (το σπίτι), άρα το γένος μαθαίνεται μαζί με τη λέξη. Συνήθως το -o είναι αρσενικό, el coche (το αυτοκίνητο), και το -a θηλυκό, la mesa (το τραπέζι). Υπάρχουν όμως εξαιρέσεις: el día (η μέρα), el mapa (ο χάρτης), el problema (το πρόβλημα), el tema (το θέμα), el programa (το πρόγραμμα) είναι αρσενικά, ενώ la mano (το χέρι), la foto (η φωτογραφία), la moto (η μοτοσικλέτα) είναι θηλυκά. Οι καταλήξεις -ción, -sión, -dad, -umbre είναι θηλυκές: la canción (το τραγούδι), la ciudad (η πόλη), la verdad (η αλήθεια), la costumbre (η συνήθεια). Οι καταλήξεις -e, -l, -z, -ista είναι ανοιχτές: la clase (η τάξη), el color (το χρώμα), la flor (το λουλούδι), el lápiz (το μολύβι), la luz (το φως), el estudiante και la estudiante (ο σπουδαστής και η σπουδάστρια).\n\nΓένος και άρθρο με τα συχνά μοτίβα και τις εξαιρέσεις:\n- libro | el | κατάληξη -o, αρσενικό | το βιβλίο, ουδέτερο στα ελληνικά\n- casa | la | κατάληξη -a, θηλυκό | το σπίτι, ουδέτερο\n- coche | el | κατάληξη -e, αρσενικό εδώ | το αυτοκίνητο\n- clase | la | κατάληξη -e, θηλυκό εδώ | η τάξη\n- película | la | κατάληξη -a, θηλυκό | η ταινία\n- día | el | εξαίρεση σε -a | η μέρα\n- mapa | el | εξαίρεση σε -a | ο χάρτης\n- problema | el | εξαίρεση σε -a | το πρόβλημα\n- tema | el | εξαίρεση σε -a | το θέμα\n- programa | el | εξαίρεση σε -a | το πρόγραμμα\n- mano | la | εξαίρεση σε -o | το χέρι\n- foto | la | σύντμηση θηλυκού ουσιαστικού | η φωτογραφία\n- moto | la | σύντμηση θηλυκού ουσιαστικού | η μοτοσικλέτα\n- canción | la | κατάληξη -ción | το τραγούδι\n- ciudad | la | κατάληξη -dad | η πόλη\n- verdad | la | κατάληξη -dad | η αλήθεια\n- lápiz | el | κατάληξη -z, αρσενικό εδώ | το μολύβι\n- luz | la | κατάληξη -z, θηλυκό εδώ | το φως\n- color | el | κατάληξη -l, αρσενικό | το χρώμα\n- flor | la | κατάληξη -l, θηλυκό | το λουλούδι\n- estudiante | el, la | κοινό γένος, το άρθρο ξεχωρίζει | ο σπουδαστής και η σπουδάστρια"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν τρία γένη· τα ισπανικά μόνο αρσενικό/θηλυκό, και το άρθρο εξαρτάται από το ουσιαστικό (el problema, la mano)."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο είναι καινούριο.",
+     "l2": "El libro es nuevo.",
+     "hint": {
+      "el": "αρσενικό: el libro"
+     }
+    },
+    {
+     "l1": "Η πόλη είναι μεγάλη.",
+     "l2": "La ciudad es grande.",
+     "hint": {
+      "el": "θηλυκό: la ciudad"
+     }
+    },
+    {
+     "l1": "Το πρόβλημα είναι μικρό.",
+     "l2": "El problema es pequeño.",
+     "hint": {
+      "el": "εξαίρεση: el problema"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / a /   / p / r / o / b / l / e / m / a /   / / /   / e / l /   / m / a / n / o",
+    "correct": "e / l /   / p / r / o / b / l / e / m / a /   / / /   / l / a /   / m / a / n / o",
+    "why": {
+     "el": "Το ουδέτερο δεν υπάρχει, άρα το 'la problema' και το 'el mano' είναι λάθος, σωστά είναι 'el problema' και 'la mano'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Τι γένος έχουν τα día, mano και problema;"
+    },
+    "solution": "el problema, la mano"
+   },
+   "tags": [
+    "genus",
+    "artikel",
+    "nomen"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "el": "Άρθρα και συντομογραφίες al και del"
+   },
+   "summary": {
+    "el": "Το άρθρο συμφωνεί σε γένος και αριθμό χωρίς πτώσεις, και μόνο το a με el γίνεται al και το de με el γίνεται del."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το άρθρο, ο, τον, του. Τα ισπανικά δεν έχουν πτώσεις, μόνο γένος και αριθμό: el, la, los, las για ορισμένο και un, una, unos, unas για αόριστο, άρα el libro (το βιβλίο), la casa (το σπίτι), los libros (τα βιβλία), las casas (τα σπίτια). Μόνο δύο συντομογραφίες υπάρχουν, όπως το ελληνικό στο: a και el γίνονται al, voy al médico (Πάω στον γιατρό), και de και el γίνονται del, el libro del profesor (Το βιβλίο του δασκάλου). Στο επάγγελμα δεν μπαίνει άρθρο, όπως στα ελληνικά Είμαι δάσκαλος: Soy profesor (Είμαι δάσκαλος). Στα ονόματα όμως τα ισπανικά δεν βάζουν άρθρο, ενώ τα ελληνικά λένε ο Γιάννης: Juan vive en Berlín (Ο Γιάννης μένει στο Βερολίνο). Γενική δήλωση θέλει άρθρο, Me gustan los libros (Μου αρέσουν τα βιβλία), Los libros son caros (Τα βιβλία είναι ακριβά), και οι ημέρες το ίδιο, el lunes (τη Δευτέρα), los lunes (τις Δευτέρες).\n\nΟριστικά και αόριστα άρθρα, συντομογραφίες και χρήση χωρίς άρθρο:\n- el | οριστικό αρσενικό ενικό | el libro | ο, τον, του χωρίς πτώσεις\n- la | οριστικό θηλυκό ενικό | la casa | η, την, της\n- los | οριστικό αρσενικό πληθυντικό | los libros | οι, τους, των\n- las | οριστικό θηλυκό πληθυντικό | las casas | οι, τις, των\n- un | αόριστο αρσενικό ενικό | un libro | ένα βιβλίο\n- una | αόριστο θηλυκό ενικό | una casa | ένα σπίτι\n- unos | αόριστο αρσενικό πληθυντικό | unos libros | μερικά βιβλία\n- unas | αόριστο θηλυκό πληθυντικό | unas casas | μερικά σπίτια\n- al | a και el μαζί | Voy al médico. | στο, από σε και το\n- del | de και el μαζί | el libro del profesor | του δασκάλου\n- χωρίς άρθρο | επάγγελμα και κύριο όνομα | Soy profesor. Juan vive en Berlín. | Είμαι δάσκαλος, αλλά ο Γιάννης\n- el με ημέρα | ημέρα της εβδομάδας | el lunes, los lunes | τη Δευτέρα, τις Δευτέρες"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν άρθρο και στα ονόματα· τα ισπανικά όχι, και μόνο a/de ενώνονται με το el σε al/del."
+   },
+   "examples": [
+    {
+     "l1": "Πάω στον γιατρό.",
+     "l2": "Voy al médico.",
+     "hint": {
+      "el": "σύντμηση: al"
+     }
+    },
+    {
+     "l1": "Το βιβλίο του δασκάλου είναι εδώ.",
+     "l2": "El libro del profesor está aquí.",
+     "hint": {
+      "el": "σύντμηση: del"
+     }
+    },
+    {
+     "l1": "Μου αρέσουν τα βιβλία.",
+     "l2": "Me gustan los libros.",
+     "hint": {
+      "el": "γενική δήλωση: los libros"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / l /   / J / u / a / n /   / v / i / v / e /   / e / n /   / B / e / r / l / í / n /   / / /   / s / o / y /   / u / n /   / p / r / o / f / e / s / o / r",
+    "correct": "J / u / a / n /   / v / i / v / e /   / e / n /   / B / e / r / l / í / n /   / / /   / s / o / y /   / p / r / o / f / e / s / o / r",
+    "why": {
+     "el": "Τα ελληνικά βάζουν άρθρο στα ονόματα, αλλά το 'el Juan vive en Berlín' είναι λάθος και σωστό είναι 'Juan vive en Berlín', όπως και το 'soy un profesor' αντί για 'Soy profesor'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιες δύο μόνο συντομογραφίες έχει το άρθρο στα ισπανικά;"
+    },
+    "solution": "al, del"
+   },
+   "tags": [
+    "artikel",
+    "kontraktion"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "el": "Πληθυντικός των ουσιαστικών"
+   },
+   "summary": {
+    "el": "Ο πληθυντικός γίνεται με -s μετά από φωνήεν και με -es μετά από σύμφωνο, ενώ το -z γίνεται -ces."
+   },
+   "explanation": {
+    "el": "Ο ελληνικός πληθυντικός σε -οι, -ες, -α θέλει μάθηση ανά κλίση. Ο ισπανικός είναι πιο απλός: -s μετά από φωνήεν, libros (βιβλία), casas (σπίτια), coches (αυτοκίνητα), και -es μετά από σύμφωνο, ciudades (πόλεις), paredes (τοίχοι), mujeres (γυναίκες). Το -z γίνεται -ces: lápiz και lápices (μολύβια), luz και luces (φώτα), pez και peces (ψάρια). Ο γραπτός τόνος αλλάζει: canción και canciones (τραγούδια) τον χάνουν, alemán και alemanes (Γερμανοί) επίσης, ενώ joven και jóvenes (νέοι) τον παίρνουν. Μένουν αμετάβλητα το lunes, el lunes και los lunes, και το crisis, la crisis και las crisis. Πάντα σε πληθυντικό λέγονται los pantalones (το παντελόνι), las gafas (τα γυαλιά), las tijeras (το ψαλίδι). Το άρθρο και το επίθετο ακολουθούν: los libros nuevos (τα καινούρια βιβλία), και άλλα παραδείγματα είναι hombres (άντρες), niños (παιδιά), personas (πρόσωπα), ratones (ποντίκια), ovejas (πρόβατα).\n\nΣχηματισμός πληθυντικού και συμπεριφορά του γραπτού τόνου:\n- libro | libros | -s μετά από φωνήεν\n- casa | casas | -s μετά από φωνήεν\n- coche | coches | -s μετά από φωνήεν\n- clase | clases | -s μετά από φωνήεν\n- ciudad | ciudades | -es μετά από σύμφωνο\n- pared | paredes | -es μετά από σύμφωνο\n- mujer | mujeres | -es μετά από σύμφωνο\n- niño | niños | -s μετά από φωνήεν\n- lápiz | lápices | το -z γίνεται -ces\n- luz | luces | το -z γίνεται -ces\n- canción | canciones | χάνει τον γραπτό τόνο\n- alemán | alemanes | χάνει τον γραπτό τόνο\n- joven | jóvenes | παίρνει γραπτό τόνο\n- ratón | ratones | -es και χάνει τον τόνο\n- lunes | lunes | αμετάβλητο, αλλάζει το άρθρο\n- pantalón | pantalones | συνήθως πληθυντικός, los pantalones\n- gafa | gafas | συνήθως πληθυντικός, las gafas\n- tijera | tijeras | συνήθως πληθυντικός, las tijeras\n- móvil | móviles | -es, ο τόνος μένει\n- ordenador | ordenadores | -es μετά από σύμφωνο\n- vídeo | vídeos | -s, ο τόνος μένει\n- bolígrafo | bolígrafos | -s, ο τόνος μένει\n- patata | patatas | -s μετά από φωνήεν\n- judía | judías | -s μετά από φωνήεν\n- melocotón | melocotones | -es και χάνει τον τόνο\n- galleta | galletas | -s μετά από φωνήεν\n- caramelo | caramelos | -s μετά από φωνήεν\n- zapatilla | zapatillas | -s μετά από φωνήεν\n- correo | correos | -s μετά από φωνήεν\n- código postal | códigos postales | σύνθετο, κλίνονται και τα δύο μέρη"
+   },
+   "contrast": {
+    "el": "Ο ελληνικός πληθυντικός έχει καταλήξεις· ο ισπανικός -s/-es, και άρθρο/επίθετο ακολουθούν τον αριθμό."
+   },
+   "examples": [
+    {
+     "l1": "Έχω δύο βιβλία.",
+     "l2": "Tengo dos libros.",
+     "hint": {
+      "el": "πληθυντικός: libros"
+     }
+    },
+    {
+     "l1": "Οι πόλεις είναι μεγάλες.",
+     "l2": "Las ciudades son grandes.",
+     "hint": {
+      "el": "πληθυντικός σε -es: ciudades"
+     }
+    },
+    {
+     "l1": "Τα μολύβια είναι στο τραπέζι.",
+     "l2": "Los lápices están en la mesa.",
+     "hint": {
+      "el": "κατάληξη -ces: lápices"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / o / s /   / l / i / b / r / o /   / / /   / d / o / s /   / l / i / b / r / o",
+    "correct": "l / o / s /   / l / i / b / r / o / s /   / / /   / d / o / s /   / l / i / b / r / o / s",
+    "why": {
+     "el": "Το άρθρο και το επίθετο ακολουθούν τον αριθμό, άρα το 'los libro' και το 'dos libro' είναι λάθος, σωστά είναι 'los libros' και 'dos libros'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γίνεται ο πληθυντικός του lápiz και του canción;"
+    },
+    "solution": "lápiz → lápices, canción → canciones"
+   },
+   "tags": [
+    "plural",
+    "endungen"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_012",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 50,
+   "title": {
+    "el": "Ποσότητα: mucho, muy, todo, cada"
+   },
+   "summary": {
+    "el": "Το mucho συμφωνεί με ουσιαστικό, το muy πάει με επίθετο ή επίρρημα, το todo συμφωνεί και το cada μένει άκλιτο με ενικό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν ένα πολύ για όλα. Τα ισπανικά χωρίζουν: mucho με ουσιαστικό, που συμφωνεί, mucho dinero (πολλά χρήματα), mucha agua (πολύ νερό), muchos libros (πολλά βιβλία), muchas casas (πολλά σπίτια), και muy με επίθετο ή επίρρημα, muy alto (πολύ ψηλός), muy bien (πολύ καλά). Το poco συμφωνεί επίσης, poco tiempo (λίγος χρόνος), pocos libros (λίγα βιβλία). Το todo συμφωνεί και θέλει άρθρο, todo el día (όλη τη μέρα), todos los días (όλες τις μέρες), toda la casa (όλο το σπίτι), todas las casas (όλα τα σπίτια), ενώ το cada μένει άκλιτο με ενικό, cada día (κάθε μέρα), cada niño (κάθε παιδί). Σε άρνηση λέμε ningún libro (κανένα βιβλίο) και ninguna casa (κανένα σπίτι), και τα algo (κάτι), nada (τίποτα), alguien (κάποιος), nadie (κανείς) επιτρέπουν διπλή άρνηση, No veo nada (Δεν βλέπω τίποτα), No viene nadie (Δεν έρχεται κανείς).\n\nΔείκτες ποσότητας, συμφωνία και ελληνική σύγκριση:\n- mucho | με ουσιαστικό, συμφωνεί | mucho dinero, mucha agua | πολύ για όλα\n- muchos | μετρήσιμος πληθυντικός | muchos libros, muchas casas | πολλά βιβλία\n- muchas | θηλυκός πληθυντικός | muchas patatas fritas | πολλές πατάτες τηγανητές\n- muy | με επίθετο ή επίρρημα | muy alto, muy bien | πολύ ψηλός\n- poco | λίγο, συμφωνεί | poco tiempo, pocos libros | λίγος χρόνος\n- todo | συμφωνεί, με άρθρο | todo el día, toda la casa | όλη τη μέρα\n- todos | πληθυντικός | todos los días, todas las casas | όλες τις μέρες\n- cada | άκλιτο, μόνο ενικός | cada día, cada niño | κάθε μέρα\n- algún | κάποιο, αρσενικό ενικό | algún libro, algún día | κάποιο βιβλίο\n- ningún | κανένα, με άρνηση | ningún libro, ninguna casa | κανένα βιβλίο\n- ambos | και τα δύο | ambos libros | και τα δύο βιβλία\n- otro | άλλο, συμφωνεί | otro libro, otra casa | άλλο βιβλίο\n- demasiado | πάρα πολύ | demasiado trabajo | πάρα πολλή δουλειά\n- algo de | λίγο από μη μετρήσιμο | algo de agua | λίγο νερό\n- nada de | καθόλου | nada de agua, nada de zumo | καθόλου νερό\n- algo, alguien | μόνο σε κατάφαση | Veo algo. Viene alguien. | κάτι, κάποιος\n- nada, nadie | σε άρνηση, διπλή άρνηση | No veo nada. No viene nadie. | Δεν βλέπω τίποτα"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «πολύ» για όλα· τα ισπανικά muy πριν από επίθετο και mucho πριν από ουσιαστικό/ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Έχω πολλά βιβλία.",
+     "l2": "Tengo muchos libros.",
+     "hint": {
+      "el": "συμφωνία: muchos"
+     }
+    },
+    {
+     "l1": "Το σπίτι είναι πολύ μεγάλο.",
+     "l2": "La casa es muy grande.",
+     "hint": {
+      "el": "με επίθετο: muy"
+     }
+    },
+    {
+     "l1": "Δουλεύω όλη τη μέρα.",
+     "l2": "Trabajo todo el día.",
+     "hint": {
+      "el": "συμφωνία: todo el día"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "m / u / y /   / d / i / n / e / r / o /   / / /   / m / u / c / h / o /   / a / l / t / o /   / / /   / c / a / d / a /   / d / í / a / s",
+    "correct": "m / u / c / h / o /   / d / i / n / e / r / o /   / / /   / m / u / y /   / a / l / t / o /   / / /   / c / a / d / a /   / d / í / a",
+    "why": {
+     "el": "Το πολύ δεν είναι μία λέξη για όλα, άρα το 'muy dinero' και το 'mucho alto' είναι λάθος, και το 'cada días' θέλει 'cada día'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια λέξη βάζεις πριν από επίθετο και ποια πριν από ουσιαστικό;"
+    },
+    "solution": "muy alto, mucho dinero, cada día"
+   },
+   "tags": [
+    "quantitaet",
+    "muy_mucho"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_006",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "el": "Αντωνυμίες υποκειμένου και ευγένεια"
+   },
+   "summary": {
+    "el": "Η αντωνυμία υποκειμένου συνήθως παραλείπεται, το usted και το ustedes παίρνουν τρίτο πρόσωπο και το vosotros είναι ο ανεπίσημος πληθυντικός της Ισπανίας."
+   },
+   "explanation": {
+    "el": "Όπως τα ελληνικά λένε μένω χωρίς εγώ, έτσι και τα ισπανικά: Vivo en Berlín (Μένω στο Βερολίνο), Trabajo cada día (Δουλεύω κάθε μέρα). Η αντωνυμία yo (εγώ) μπαίνει για έμφαση, Yo hablo griego (Εγώ μιλώ ελληνικά), ή για αντίθεση, Yo trabajo y ella estudia (Εγώ δουλεύω και αυτή διαβάζει). Η μεγάλη διαφορά είναι στην ευγένεια: τα ελληνικά έχουν ένα εσείς, τα ισπανικά της Ισπανίας έχουν vosotros και vosotras για φίλους, ¿Habláis griego? (Μιλάτε ελληνικά;), και ustedes για ευγένεια με τρίτο πληθυντικό, ενώ το usted παίρνει τρίτο ενικό, ¿Habla usted español? (Μιλάτε ισπανικά;) και ¿Puede ayudarme, por favor? (Μπορείτε να με βοηθήσετε, παρακαλώ;). Μετά από πρόθεση οι τύποι αλλάζουν: mí, ti, él, ella, nosotros, vosotros, ellos, άρα para mí (για μένα), a ti (σε σένα), conmigo (μαζί μου), contigo (μαζί σου).\n\nΑντωνυμίες υποκειμένου, χρήση και ευγένεια σε έξι πρόσωπα:\n- yo | yo | έμφαση ή αντίθεση | Yo hablo griego.\n- tú | tú | ανεπίσημο ενικό | Tú trabajas aquí.\n- él/ella/usted | él, ella, usted | τρίτο πρόσωπο και ευγένεια με τρίτο ενικό | ¿Habla usted español?\n- nosotros/nosotras | nosotros, nosotras | ομάδα μεικτή ή ανδρών, ομάδα μόνο γυναικών | Nosotros vivimos en Berna.\n- vosotros/vosotras | vosotros, vosotras | ανεπίσημος πληθυντικός στην Ισπανία | Vosotros sois griegos.\n- ellos/ellas/ustedes | ellos, ellas, ustedes | τρίτος πληθυντικός και ευγενικός πληθυντικός | Ustedes hablan español."
+   },
+   "contrast": {
+    "el": "Οι ελληνικές αντωνυμίες δεν αλλάζουν τη μορφή του ρήματος· το usted παίρνει τρίτο πρόσωπο ενικού, το ustedes τρίτο πληθυντικό."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στο Βερολίνο.",
+     "l2": "Vivo en Berlín.",
+     "hint": {
+      "el": "χωρίς αντωνυμία: vivo"
+     }
+    },
+    {
+     "l1": "Μιλάτε ισπανικά;",
+     "l2": "¿Habla usted español?",
+     "hint": {
+      "el": "ευγένεια: habla usted"
+     }
+    },
+    {
+     "l1": "Εσείς είστε Έλληνες;",
+     "l2": "¿Vosotros sois griegos?",
+     "hint": {
+      "el": "ανεπίσημος πληθυντικός: sois"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "u / s / t / e / d / e / s /   / s / o / i / s /   / / /   / v / o / s / o / t / r / o / s /   / s / o / n",
+    "correct": "u / s / t / e / d / e / s /   / s / o / n /   / / /   / v / o / s / o / t / r / o / s /   / s / o / i / s",
+    "why": {
+     "el": "Το ustedes δεν είναι φιλικός πληθυντικός στην Ισπανία και δεν παίρνει δεύτερο πληθυντικό, άρα το 'ustedes sois' και το 'vosotros son' είναι λάθος, σωστά είναι 'ustedes son' και 'vosotros sois'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο πρόσωπο του ρήματος παίρνει το usted;"
+    },
+    "solution": "usted habla, ustedes hablan"
+   },
+   "tags": [
+    "pronomen",
+    "usted",
+    "hoeflichkeit"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_007",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "el": "Αντωνυμίες αντικειμένου και προσωπικό a"
+   },
+   "summary": {
+    "el": "Οι αντωνυμίες αντικειμένου μπαίνουν πριν από τον κλιτό τύπο, το le γίνεται se πριν από lo, la, los, las, και τα πρόσωπα ως αντικείμενο παίρνουν a."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά δείχνουν το αντικείμενο με την αιτιατική, Βλέπω τον Γιάννη. Τα ισπανικά βάζουν προσωπικό a μπροστά σε πρόσωπα: Veo a Ana (Βλέπω την Άννα), Veo al profesor (Βλέπω τον δάσκαλο), Escucho a mi madre (Ακούω τη μητέρα μου), αλλά όχι σε πράγματα, Veo el libro (Βλέπω το βιβλίο). Οι αντωνυμίες άμεσου αντικειμένου είναι me, te, lo, la, nos, os, los, las: Te veo (Σε βλέπω), La veo (Τη βλέπω), Los veo (Τους βλέπω), Me llamas (Με καλείς). Του έμμεσου είναι me, te, le, nos, os, les: Le doy el libro (Του δίνω το βιβλίο), Les escribo (Τους γράφω). Μπαίνουν πριν από το ρήμα, όπως τα ελληνικά μου το δίνει: Me lo da (Μου το δίνει), Te lo digo (Σου το λέω). Όταν το le ή το les βρεθεί πριν από lo, la, los, las, γίνεται se: Se lo doy (Του το δίνω), Se la digo (Του τη λέω). Αυτοπαθές είναι το me, te, se, nos, os, se.\n\nΆμεσο, έμμεσο και αυτοπαθές αντικείμενο σε έξι πρόσωπα:\n- yo | me | me | me | Me llamas.\n- tú | te | te | te | Te veo.\n- él/ella/usted | lo, la | le | se | Le doy el libro.\n- nosotros/nosotras | nos | nos | nos | Nos escriben.\n- vosotros/vosotras | os | os | os | Os veo.\n- ellos/ellas/ustedes | los, las | les | se | Les escribo."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν αντωνυμία σε γενική/αιτιατική· τα ισπανικά χρησιμοποιούν le/lo/la πριν το ρήμα, με se πριν από lo/la, και προσωπικό a για πρόσωπα."
+   },
+   "examples": [
+    {
+     "l1": "Βλέπω την Άννα.",
+     "l2": "Veo a Ana.",
+     "hint": {
+      "el": "προσωπικό a: a Ana"
+     }
+    },
+    {
+     "l1": "Μου το δίνει.",
+     "l2": "Me lo da.",
+     "hint": {
+      "el": "σειρά: me lo"
+     }
+    },
+    {
+     "l1": "Του το δίνω.",
+     "l2": "Se lo doy.",
+     "hint": {
+      "el": "le γίνεται se: se lo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / o /   / l / e /   / d / o / y /   / / /   / l / e /   / l / o /   / d / o / y /   / / /   / v / e / o /   / a /   / e / l /   / l / i / b / r / o",
+    "correct": "s / e /   / l / o /   / d / o / y /   / / /   / v / e / o /   / e / l /   / l / i / b / r / o",
+    "why": {
+     "el": "Δεν λέγεται 'lo le doy' ούτε 'le lo doy', σωστό είναι 'se lo doy', και στα πράγματα δεν μπαίνει a, άρα το 'veo a el libro' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε το le γίνεται se και πότε μπαίνει το προσωπικό a;"
+    },
+    "solution": "se lo doy"
+   },
+   "tags": [
+    "objektpronomen",
+    "se_lo",
+    "personal_a"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_008",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "el": "gustar, encantar και doler"
+   },
+   "summary": {
+    "el": "Στο gustar ο άνθρωπος μπαίνει σε έμμεση αντωνυμία και το πράγμα είναι υποκείμενο που ορίζει τον ενικό ή τον πληθυντικό."
+   },
+   "explanation": {
+    "el": "Εδώ οι δύο γλώσσες πηγαίνουν μαζί, και αυτό είναι ανακούφιση: το ελληνικό Μου αρέσει το βιβλίο και Μου αρέσουν τα βιβλία γίνεται Me gusta el libro (Μου αρέσει το βιβλίο) και Me gustan los libros (Μου αρέσουν τα βιβλία). Ο άνθρωπος δεν είναι υποκείμενο, μπαίνει σε έμμεση αντωνυμία me, te, le, nos, os, les, και το πράγμα είναι υποκείμενο που ορίζει ενικό ή πληθυντικό. Έτσι λες ¿Te gusta la música? (Σου αρέσει η μουσική;), No me gusta el café (Δεν μου αρέσει ο καφές), Me encanta el chocolate (Μου αρέσει πολύ η σοκολάτα), A Ana le gusta el té (Στην Άννα αρέσει το τσάι), A mí me gusta (Σε μένα αρέσει), Nos gusta la ciudad (Μας αρέσει η πόλη), Os gustan los libros (Σας αρέσουν τα βιβλία). Με τον ίδιο τρόπο δουλεύει και το doler: Me duele la cabeza (Με πονάει το κεφάλι). Η λεπτή διαφορά είναι ότι το gusta δεν αλλάζει κατά πρόσωπο, μόνο κατά αριθμό.\n\ngustar (αρέσει) με έμμεση αντωνυμία και αριθμό του υποκειμένου:\n- yo | me | me gusta | me gustan\n- tú | te | te gusta | te gustan\n- él/ella/usted | le | le gusta | le gustan\n- nosotros/nosotras | nos | nos gusta | nos gustan\n- vosotros/vosotras | os | os gusta | os gustan\n- ellos/ellas/ustedes | les | les gusta | les gustan"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά το «μου αρέσει» έχει ρήμα στο τρίτο πρόσωπο· στα ισπανικά το gustar συμφωνεί με το πράγμα (gusta/gustan)."
+   },
+   "examples": [
+    {
+     "l1": "Μου αρέσει το βιβλίο.",
+     "l2": "Me gusta el libro.",
+     "hint": {
+      "el": "ενικό υποκείμενο: gusta"
+     }
+    },
+    {
+     "l1": "Μου αρέσουν τα βιβλία.",
+     "l2": "Me gustan los libros.",
+     "hint": {
+      "el": "πληθυντικό υποκείμενο: gustan"
+     }
+    },
+    {
+     "l1": "Σου αρέσει η μουσική;",
+     "l2": "¿Te gusta la música?",
+     "hint": {
+      "el": "έμμεση αντωνυμία: te"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "y / o /   / g / u / s / t / o /   / e / l /   / l / i / b / r / o /   / / /   / m / e /   / g / u / s / t / a /   / l / o / s /   / l / i / b / r / o / s",
+    "correct": "m / e /   / g / u / s / t / a /   / e / l /   / l / i / b / r / o /   / / /   / m / e /   / g / u / s / t / a / n /   / l / o / s /   / l / i / b / r / o / s",
+    "why": {
+     "el": "Το πρόσωπο δεν είναι υποκείμενο, άρα το 'yo gusto el libro' και το 'gusto el libro' είναι λάθος, και το 'me gusta los libros' θέλει 'me gustan los libros'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος τύπος του gustar ταιριάζει με το los libros;"
+    },
+    "solution": "me gustan los libros"
+   },
+   "tags": [
+    "gustar",
+    "dativ",
+    "kongruenz"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_009",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 40,
+   "title": {
+    "el": "Κτητικά και κτήση με de"
+   },
+   "summary": {
+    "el": "Το κτητικό μπαίνει πριν από το ουσιαστικό χωρίς άρθρο και συμφωνεί με το πράγμα, ενώ η κτήση με όνομα γίνεται με de."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν την κτήση μετά το ουσιαστικό, το βιβλίο μου, και στον κάτοχο χρησιμοποιούν γενική, το βιβλίο της Άννας. Τα ισπανικά βάζουν το κτητικό πριν και χωρίς άρθρο: mi libro (το βιβλίο μου), tu casa (το σπίτι σου), su hermana (η αδελφή του), nuestra casa (το σπίτι μας), vuestros libros (τα βιβλία σας). Οι τύποι είναι mi, mis, tu, tus, su, sus και τα nuestro, nuestra, nuestros, nuestras, vuestro, vuestra, vuestros, vuestras που συμφωνούν με το πράγμα, όχι με τον κάτοχο. Για έμφαση υπάρχει τύπος μετά το ουσιαστικό: el libro mío (το δικό μου βιβλίο), la casa tuya (το δικό σου σπίτι). Η κτήση με όνομα γίνεται πάντα με de: el libro de Ana (το βιβλίο της Άννας), la casa de mis padres (το σπίτι των γονιών μου), χωρίς απόστροφο και χωρίς άρθρο μπροστά στο όνομα.\n\nΚτητικά ανά κάτοχο, τονισμένοι τύποι και κτήση με de:\n- yo | mi | mis | mi libro, mis libros\n- tú | tu | tus | tu casa, tus casas\n- él/ella/usted | su | sus | su hermana\n- nosotros/nosotras | nuestro, nuestra | nuestros, nuestras | nuestra casa\n- vosotros/vosotras | vuestro, vuestra | vuestros, vuestras | vuestros libros\n- ellos/ellas/ustedes | su | sus | su coche\n- τονισμένος τύπος | mío, tuya | míos, tuyas | el libro mío, la casa tuya\n- κτήση με de | de Ana | de mis padres | el libro de Ana, la casa de mis padres"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν άρθρο πριν το κτητικό· τα ισπανικά όχι, και δεν έχουν απόστροφο (de + όνομα)."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο μου είναι εδώ.",
+     "l2": "Mi libro está aquí.",
+     "hint": {
+      "el": "πριν το ουσιαστικό: mi libro"
+     }
+    },
+    {
+     "l1": "Το σπίτι μας είναι μικρό.",
+     "l2": "Nuestra casa es pequeña.",
+     "hint": {
+      "el": "συμφωνία: nuestra"
+     }
+    },
+    {
+     "l1": "Το βιβλίο της Άννας είναι καινούριο.",
+     "l2": "El libro de Ana es nuevo.",
+     "hint": {
+      "el": "κτήση με de: de Ana"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / l /   / m / i /   / l / i / b / r / o /   / / /   / l / i / b / r / o /   / m / i /   / / /   / e / l /   / l / i / b / r / o /   / d / e /   / l / a /   / A / n / a",
+    "correct": "m / i /   / l / i / b / r / o /   / / /   / e / l /   / l / i / b / r / o /   / d / e /   / A / n / a",
+    "why": {
+     "el": "Το άρθρο δεν μπαίνει μαζί με το κτητικό και δεν υπάρχει απόστροφος, άρα το 'el mi libro', το 'libro mi' και το 'el libro de la Ana' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το mi σε σχέση με το ουσιαστικό;"
+    },
+    "solution": "mi libro, el libro de Ana"
+   },
+   "tags": [
+    "possessiv",
+    "artikel",
+    "de"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_010",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 50,
+   "title": {
+    "el": "Δεικτικά: τρεις αποστάσεις"
+   },
+   "summary": {
+    "el": "Τα δεικτικά έχουν τρεις αποστάσεις, este κοντά σε μένα, ese κοντά σε σένα και aquel μακριά, και συμφωνούν σε γένος και αριθμό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν δύο αποστάσεις, αυτός για κοντά και εκείνος για μακριά. Τα ισπανικά έχουν τρεις: este, esta, estos, estas για κάτι κοντά σε μένα, este libro (αυτό το βιβλίο), ese, esa, esos, esas για κάτι κοντά σε σένα, esa casa (εκείνο το σπίτι), και aquel, aquella, aquellos, aquellas για κάτι μακριά από τους δύο, aquella ciudad (εκείνη η πόλη). Συμφωνούν σε γένος και αριθμό, όχι σε πτώση: estos libros (αυτά τα βιβλία), esas casas (εκείνα τα σπίτια). Υπάρχουν και τρεις τύποι για πράγμα χωρίς όνομα, esto, eso, aquello: ¿Qué es esto? (Τι είναι αυτό;), και δεν σημαίνουν ότι τα ισπανικά έχουν ουδέτερο γένος στα ουσιαστικά. Οι τύποι γράφονται χωρίς γραπτό τόνο, άρα este, ese, aquel.\n\nΤρεις αποστάσεις με γένος, αριθμό και ουδέτερη αναφορά:\n- este | κοντά στον ομιλητή | αρσενικό ενικό | este libro\n- esta | κοντά στον ομιλητή | θηλυκό ενικό | esta casa\n- estos | κοντά στον ομιλητή | αρσενικό πληθυντικό | estos libros\n- estas | κοντά στον ομιλητή | θηλυκό πληθυντικό | estas casas\n- ese | κοντά στον ακροατή | αρσενικό ενικό | ese coche\n- esa | κοντά στον ακροατή | θηλυκό ενικό | esa mesa\n- esos | κοντά στον ακροατή | αρσενικό πληθυντικό | esos coches\n- esas | κοντά στον ακροατή | θηλυκό πληθυντικό | esas mesas\n- aquel | μακριά από τους δύο | αρσενικό ενικό | aquel libro\n- aquella | μακριά από τους δύο | θηλυκό ενικό | aquella ciudad\n- aquellos | μακριά από τους δύο | αρσενικό πληθυντικό | aquellos libros\n- aquellas | μακριά από τους δύο | θηλυκό πληθυντικό | aquellas casas\n- esto | αναφορά χωρίς όνομα | άκλιτο | ¿Qué es esto?\n- eso | αναφορά χωρίς όνομα | άκλιτο | Eso es mío.\n- aquello | αναφορά χωρίς όνομα | άκλιτο | Aquello es una tienda."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν δύο αποστάσεις· τα ισπανικά τρεις (este/ese/aquel) και τα δεικτικά κλίνονται."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό το βιβλίο είναι δικό μου.",
+     "l2": "Este libro es mío.",
+     "hint": {
+      "el": "κοντά μου: este"
+     }
+    },
+    {
+     "l1": "Εκείνο το σπίτι είναι μεγάλο.",
+     "l2": "Esa casa es grande.",
+     "hint": {
+      "el": "κοντά σου: esa"
+     }
+    },
+    {
+     "l1": "Τι είναι αυτό;",
+     "l2": "¿Qué es esto?",
+     "hint": {
+      "el": "ουδέτερη αναφορά: esto"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "é / s / t / e /   / l / i / b / r / o /   / / /   / e / s / t / e /   / c / a / s / a / s",
+    "correct": "e / s / t / e /   / l / i / b / r / o /   / / /   / e / s / t / a / s /   / c / a / s / a / s",
+    "why": {
+     "el": "Τα δεικτικά δεν παίρνουν γραπτό τόνο και δεν μένουν άκλιτα, άρα το 'éste libro' και το 'este casas' είναι λάθος, σωστά είναι 'este libro' και 'estas casas'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια τρίτη απόσταση έχουν τα ισπανικά που δεν έχουν τα ελληνικά;"
+    },
+    "solution": "estas casas"
+   },
+   "tags": [
+    "demonstrativ",
+    "drei_distanzen"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_005",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 70,
+   "title": {
+    "el": "Θέση των αντωνυμιών"
+   },
+   "summary": {
+    "el": "Οι αντωνυμίες μπαίνουν πριν από τον κλιτό τύπο και κολλιούνται σε απαρέμφατο, σε μορφή σε -ando ή -iendo και στην προστακτική, με το έμμεσο πριν από το άμεσο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν τις αδύνατες αντωνυμίες πριν από το ρήμα, μου το δίνει. Τα ισπανικά κάνουν το ίδιο στον κλιτό τύπο: me lavo (πλένομαι), te llamas (σε λένε), se levanta (σηκώνεται), me lo da (μου το δίνει), te lo doy (σου το δίνω). Η διαφορά είναι ότι στο απαρέμφατο και στη μορφή σε -ando ή -iendo η αντωνυμία μπορεί να κολληθεί στο τέλος: te puedo llamar και puedo llamarte (μπορώ να σου τηλεφωνήσω), me estoy lavando και estoy lavándome (πλένομαι τώρα), και τότε γράφεται γραπτός τόνος. Στην προστακτική κολλιέται πάντα: llámame (πάρε με), dime (πες μου), levántate (σήκω), ενώ στην αρνητική προστακτική μένει πριν, no te levantes (μη σηκώνεσαι). Η σειρά είναι έμμεσο πριν από άμεσο, και το le γίνεται se: se lo digo (του το λέω).\n\nΘέση αντωνυμιών ανά ρηματικό τύπο με ελληνική σύγκριση:\n- κλιτός τύπος | πριν το ρήμα | Me lavo. | πλένομαι, κατάληξη στα ελληνικά\n- κλιτός τύπος | πριν το ρήμα | Te llamas Ana. | σε λένε Άννα\n- κλιτός τύπος | πριν το ρήμα | Se levanta a las siete. | σηκώνεται στις επτά\n- δύο αντωνυμίες | έμμεσο πριν το άμεσο | Me lo da. | μου το δίνει, ίδια σειρά\n- le και lo | το le γίνεται se | Se lo digo. | του το λέω\n- απαρέμφατο | πριν ή κολλημένη | Te puedo llamar. Puedo llamarte. | μπορώ να σου τηλεφωνήσω\n- μορφή σε -ando/-iendo | πριν ή κολλημένη με τόνο | Me estoy lavando. Estoy lavándome. | πλένομαι τώρα\n- προστακτική κατάφαση | κολλημένη με τόνο | Llámame. Dime. Levántate. | πάρε με, πες μου, σήκω\n- προστακτική άρνηση | πριν το ρήμα | No te levantes. | μη σηκώνεσαι"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν την αντωνυμία μετά το ρήμα· τα ισπανικά πριν το κλιτό ρήμα, αλλά κολλημένη στο απαρέμφατο/προστακτική."
+   },
+   "examples": [
+    {
+     "l1": "Μπορώ να σου τηλεφωνήσω.",
+     "l2": "Puedo llamarte.",
+     "hint": {
+      "el": "κολλημένη: llamarte"
+     }
+    },
+    {
+     "l1": "Πλένομαι αυτή τη στιγμή.",
+     "l2": "Estoy lavándome.",
+     "hint": {
+      "el": "κολλημένη με τόνο: lavándome"
+     }
+    },
+    {
+     "l1": "Πες μου την αλήθεια.",
+     "l2": "Dime la verdad.",
+     "hint": {
+      "el": "προστακτική: dime"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / a / v / o /   / m / e /   / / /   / d / o / y /   / m / e /   / l / o",
+    "correct": "m / e /   / l / a / v / o /   / / /   / m / e /   / l / o /   / d / o / y",
+    "why": {
+     "el": "Οι αντωνυμίες δεν μπαίνουν μετά από τον κλιτό τύπο, άρα το 'lavo me' και το 'doy me lo' είναι λάθος, σωστά είναι 'me lavo' και 'me lo doy'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού κολλιέται η αντωνυμία όταν έχεις απαρέμφατο;"
+    },
+    "solution": "me lavo, me lo doy"
+   },
+   "tags": [
+    "pronomen",
+    "stellung",
+    "enklise"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_004",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "el": "Επίθετα: συμφωνία και θέση"
+   },
+   "summary": {
+    "el": "Το επίθετο συμφωνεί σε γένος και αριθμό με το ουσιαστικό και μπαίνει συνήθως μετά από αυτό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά συμφωνούν το επίθετο σε γένος, αριθμό και πτώση και το βάζουν πριν από το ουσιαστικό, ο καλός άνθρωπος. Τα ισπανικά συμφωνούν μόνο σε γένος και αριθμό, χωρίς πτώσεις, και το βάζουν συνήθως μετά: el hombre bueno (ο καλός άνθρωπος), la mujer buena (η καλή γυναίκα), un coche rojo (ένα κόκκινο αυτοκίνητο), una casa blanca (ένα άσπρο σπίτι), un libro interesante (ένα ενδιαφέρον βιβλίο), libros interesantes (ενδιαφέροντα βιβλία), casas blancas (άσπρα σπίτια). Τέσσερις τύποι υπάρχουν σε nuevo, nueva, nuevos, nuevas, δύο σε interesante και interesantes. Πριν από το ουσιαστικό λίγοι τύποι κονταίνουν: un buen libro (ένα καλό βιβλίο), un mal día (μια άσχημη μέρα), una gran ciudad (μια μεγάλη πόλη). Μετά το ser και το estar η συμφωνία μένει: El libro es nuevo (Το βιβλίο είναι καινούριο), Las casas son nuevas (Τα σπίτια είναι καινούρια), Estoy cansado (Είμαι κουρασμένος), Estoy cansada (Είμαι κουρασμένη).\n\nΤύποι επιθέτων σε αρσενικό, θηλυκό και πληθυντικό:\n- τέσσερις τύποι | nuevo | nueva | nuevos, nuevas\n- τέσσερις τύποι | bueno | buena | buenos, buenas\n- τέσσερις τύποι | rojo | roja | rojos, rojas\n- τέσσερις τύποι | blanco | blanca | blancos, blancas\n- δύο τύποι σε -e | interesante | interesante | interesantes\n- δύο τύποι σε -e | grande | grande | grandes\n- δύο τύποι σε σύμφωνο | azul | azul | azules\n- δύο τύποι σε σύμφωνο | fácil | fácil | fáciles\n- σύντομος τύπος πριν το ουσιαστικό | buen | buena | buenos, buenas\n- σύντομος τύπος πριν το ουσιαστικό | mal | mala | malos, malas\n- σύντομος τύπος πριν το ουσιαστικό | gran | gran | grandes\n- μετά το ser και το estar | cansado | cansada | cansados, cansadas"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν το επίθετο πριν ή μετά· στα ισπανικά συνήθως μετά το ουσιαστικό, και συμφωνεί σε γένος/αριθμό."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα κόκκινο αυτοκίνητο.",
+     "l2": "Tengo un coche rojo.",
+     "hint": {
+      "el": "θέση μετά: coche rojo"
+     }
+    },
+    {
+     "l1": "Τα σπίτια είναι καινούρια.",
+     "l2": "Las casas son nuevas.",
+     "hint": {
+      "el": "συμφωνία: nuevas"
+     }
+    },
+    {
+     "l1": "Είναι ένα καλό βιβλίο.",
+     "l2": "Es un buen libro.",
+     "hint": {
+      "el": "σύντομος τύπος: buen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "u / n /   / r / o / j / o /   / c / o / c / h / e /   / / /   / u / n / a /   / c / a / s / a /   / b / l / a / n / c / o",
+    "correct": "u / n /   / c / o / c / h / e /   / r / o / j / o /   / / /   / u / n / a /   / c / a / s / a /   / b / l / a / n / c / a",
+    "why": {
+     "el": "Η σειρά δεν είναι ελληνική, άρα το 'un rojo coche' και το 'una casa blanco' είναι λάθος, σωστά είναι 'un coche rojo' και 'una casa blanca'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το επίθετο στα ισπανικά και με τι συμφωνεί;"
+    },
+    "solution": "un coche rojo, una casa blanca"
+   },
+   "tags": [
+    "adjektiv",
+    "stellung",
+    "kongruenz"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_011",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "el": "Σύγκριση: más, menos, tan"
+   },
+   "summary": {
+    "el": "Η σύγκριση γίνεται με más ή menos και que, η ισότητα με tan και como, και λίγα επίθετα έχουν ανώμαλους τύπους."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε μεγαλύτερος από ή πιο μεγάλος από και τόσο ψηλός όσο. Τα ισπανικά χρησιμοποιούν más (πιο) και menos (λιγότερο) με que (από): más grande que (μεγαλύτερος από), menos caro que (λιγότερο ακριβός από), και για ισότητα tan (τόσο) με como (όσο): tan alto como (τόσο ψηλός όσο). Η ένταση γίνεται με mucho más (πολύ περισσότερο). Ο υπερθετικός θέλει άρθρο και de: el más grande de (ο μεγαλύτερος από), la más alta de (η ψηλότερη από), el mejor de (ο καλύτερος από). Ανώμαλοι τύποι: bueno δίνει mejor (καλύτερος) και el mejor (ο καλύτερος), malo δίνει peor (χειρότερος) και el peor (ο χειρότερος), grande δίνει mayor (μεγαλύτερος σε ηλικία) και pequeño δίνει menor (μικρότερος σε ηλικία). Διπλή σύγκριση δεν υπάρχει, όπως δεν λέμε πιο καλύτερος στα ελληνικά.\n\nΣυγκριτικός και υπερθετικός με τους ανώμαλους τύπους:\n- alto | más alto que | el más alto de\n- grande | más grande que | el más grande de\n- caro | menos caro que | el menos caro de\n- interesante | más interesante que | el más interesante de\n- bueno | mejor | el mejor\n- malo | peor | el peor\n- grande για ηλικία | mayor | el mayor\n- pequeño για ηλικία | menor | el menor\n- ισότητα | tan alto como | χωρίς υπερθετικό"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «πιο» και «τόσο … όσο»· τα ισπανικά más/menos mit que, tan … como, χωρίς διπλή σύγκριση."
+   },
+   "examples": [
+    {
+     "l1": "Το σπίτι μου είναι μεγαλύτερο από το δικό σου.",
+     "l2": "Mi casa es más grande que tu casa.",
+     "hint": {
+      "el": "σύγκριση: más que"
+     }
+    },
+    {
+     "l1": "Είναι τόσο ψηλός όσο ο αδελφός μου.",
+     "l2": "Es tan alto como mi hermano.",
+     "hint": {
+      "el": "ισότητα: tan como"
+     }
+    },
+    {
+     "l1": "Αυτό είναι το καλύτερο βιβλίο.",
+     "l2": "Este es el mejor libro.",
+     "hint": {
+      "el": "ανώμαλος τύπος: mejor"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "m / á / s /   / m / e / j / o / r /   / / /   / m / á / s /   / p / e / o / r /   / / /   / m / á / s /   / a / l / t / o /   / c / o / m / o",
+    "correct": "m / e / j / o / r /   / / /   / p / e / o / r /   / / /   / m / á / s /   / a / l / t / o /   / q / u / e",
+    "why": {
+     "el": "Δεν υπάρχει διπλή σύγκριση, άρα το 'más mejor', το 'más peor' και το 'más alto como' είναι λάθος, σωστά είναι 'mejor', 'peor' και 'más alto que'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο ζευγάρι λέξεων χρησιμοποιείς για την ισότητα;"
+    },
+    "solution": "más alto que, tan alto como"
+   },
+   "tags": [
+    "komparativ",
+    "que_como"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "el": "Τόπος: en, sobre και φράσεις τόπου"
+   },
+   "summary": {
+    "el": "Το en δηλώνει τόπο χωρίς να δείχνει κίνηση, και η ακριβής θέση λέγεται με φράσεις όπως encima de, debajo de και al lado de."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν σε για τα πάντα και το ενώνουν με το άρθρο, στο σπίτι, στο τραπέζι, στη στάση. Τα ισπανικά χρησιμοποιούν en (σε) χωρίς σύντμηση: en casa (στο σπίτι), en la mesa (στο τραπέζι), en la pared (στον τοίχο), en el suelo (στο πάτωμα), en Atenas (στην Αθήνα), en la caja (στο κουτί), en la habitación (στο δωμάτιο), en el piso (στο διαμέρισμα), en la nevera (στο ψυγείο), en el ascensor (στο ασανσέρ), en la acera (στο πεζοδρόμιο). Μόνο τα a και de ενώνονται με το el, σε al και del. Για ακριβή θέση υπάρχουν φράσεις: sobre la mesa (πάνω στο τραπέζι), encima de (πάνω από), debajo de (κάτω από), al lado de (δίπλα σε), delante de (μπροστά σε), detrás de (πίσω από), enfrente de (απέναντι από), entre (ανάμεσα), cerca de (κοντά σε), lejos de (μακριά από). Το en λέει τόπο, όχι κίνηση, για αυτό η κίνηση θέλει a.\n\nΠροθέσεις και φράσεις τόπου με παραδείγματα:\n- en | τόπος, μέσα ή πάνω | Estoy en casa.\n- en | πόλη | Vivo en Atenas.\n- en | μέσα σε χώρο | La basura está en la cocina.\n- sobre | πάνω σε επιφάνεια | El libro está sobre la mesa.\n- encima de | πάνω από | El ordenador está encima de la mesa.\n- debajo de | κάτω από | El perro está debajo de la mesa.\n- al lado de | δίπλα σε | La farmacia está al lado de la tienda.\n- delante de | μπροστά σε | El coche está delante de la casa.\n- detrás de | πίσω από | El jardín está detrás de la casa.\n- enfrente de | απέναντι από | La estación está enfrente de la tienda.\n- entre | ανάμεσα σε | La mesa está entre las dos casas.\n- cerca de | κοντά σε | Vivo cerca de la estación.\n- lejos de | μακριά από | La playa está lejos de la ciudad."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «σε» για τόπο· τα ισπανικά en (θέση) — μόνο a/de ενώνονται με el (al/del)."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο είναι στο τραπέζι.",
+     "l2": "El libro está en la mesa.",
+     "hint": {
+      "el": "τόπος: en"
+     }
+    },
+    {
+     "l1": "Το ψυγείο είναι δίπλα στην πόρτα.",
+     "l2": "La nevera está al lado de la puerta.",
+     "hint": {
+      "el": "φράση τόπου: al lado de"
+     }
+    },
+    {
+     "l1": "Μένω στην Αθήνα.",
+     "l2": "Vivo en Atenas.",
+     "hint": {
+      "el": "πόλη χωρίς άρθρο: en Atenas"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / s / t / o / y /   / a /   / c / a / s / a",
+    "correct": "e / s / t / o / y /   / e / n /   / c / a / s / a",
+    "why": {
+     "el": "Η θέση θέλει en και όχι a, άρα το 'estoy a casa' είναι λάθος και σωστό είναι 'estoy en casa', ενώ μόνο τα a και de ενώνονται με το el σε al και del."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια φράση χρησιμοποιείς για κάτι που είναι κάτω από το τραπέζι;"
+    },
+    "solution": "estoy en casa"
+   },
+   "tags": [
+    "praepositionen",
+    "ort",
+    "en"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "el": "Κατεύθυνση: a, de, en και προσωπικό a"
+   },
+   "summary": {
+    "el": "Η κίνηση προς κάπου γίνεται με a, η προέλευση με de και η είσοδος με en, ενώ το προσωπικό a μπαίνει μπροστά σε πρόσωπα ως αντικείμενο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε πάω στο σπίτι με σε και αιτιατική, ίδια πρόθεση για τόπο και κίνηση. Τα ισπανικά ξεχωρίζουν: voy a la escuela (πάω στο σχολείο), voy a Berlín (πάω στο Βερολίνο), voy al médico (πάω στον γιατρό), voy a casa (πάω σπίτι), αλλά estoy en casa (είμαι στο σπίτι). Το a με το el γίνεται al. Άλλες κατευθύνσεις: entro en la habitación (μπαίνω στο δωμάτιο), salgo de casa (βγαίνω από το σπίτι), vengo de Atenas (έρχομαι από την Αθήνα), hasta la estación (μέχρι τον σταθμό), hacia el parque (προς το πάρκο), por el parque (μέσα από το πάρκο), cruzo la calle (διασχίζω τον δρόμο), subo las escaleras (ανεβαίνω τις σκάλες), bajo las escaleras (κατεβαίνω τις σκάλες), llego a Berlín (φτάνω στο Βερολίνο). Το ίδιο a μπαίνει και μπροστά σε πρόσωπα ως αντικείμενο, Veo a Ana (Βλέπω την Άννα), Veo al profesor (Βλέπω τον δάσκαλο), ενώ στα πράγματα όχι, Veo el libro (Βλέπω το βιβλίο).\n\nΠροθέσεις κατεύθυνσης και το προσωπικό a:\n- a | κίνηση προς | Voy a la escuela.\n- a | πόλη ως προορισμός | Voy a Berlín.\n- al | a και el μαζί | Voy al médico.\n- a casa | σπίτι ως προορισμός, χωρίς άρθρο | Voy a casa.\n- en | είσοδος με entrar | Entro en la habitación.\n- de | έξοδος από | Salgo de casa.\n- de | προέλευση | Vengo de Atenas.\n- hasta | μέχρι | Voy hasta la estación.\n- hacia | προς την κατεύθυνση | Voy hacia el parque.\n- por | μέσα από | Paso por el parque.\n- χωρίς πρόθεση | διασχίζω, ανεβαίνω, κατεβαίνω | Cruzo la calle. Subo las escaleras. Bajo las escaleras.\n- a | άφιξη με llegar | Llego a Berlín.\n- a προσωπικό | πρόσωπο ως αντικείμενο | Veo a Ana. Veo al profesor.\n- χωρίς a | πράγμα ως αντικείμενο | Veo el libro."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «σε» και για κίνηση και για θέση· τα ισπανικά a (κίνηση) έναντι en (θέση), και προσωπικό a πριν από πρόσωπο."
+   },
+   "examples": [
+    {
+     "l1": "Πάω σπίτι.",
+     "l2": "Voy a casa.",
+     "hint": {
+      "el": "κίνηση: a casa"
+     }
+    },
+    {
+     "l1": "Βλέπω τον δάσκαλο.",
+     "l2": "Veo al profesor.",
+     "hint": {
+      "el": "προσωπικό a: al profesor"
+     }
+    },
+    {
+     "l1": "Έρχομαι από την Αθήνα.",
+     "l2": "Vengo de Atenas.",
+     "hint": {
+      "el": "προέλευση: de"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "v / o / y /   / e / n /   / c / a / s / a /   / / /   / e / s / t / o / y /   / a /   / c / a / s / a",
+    "correct": "v / o / y /   / a /   / c / a / s / a /   / / /   / e / s / t / o / y /   / e / n /   / c / a / s / a",
+    "why": {
+     "el": "Η κίνηση και η θέση δεν παίρνουν την ίδια πρόθεση, άρα το 'voy en casa' και το 'estoy a casa' είναι λάθος, σωστά είναι 'voy a casa' και 'estoy en casa'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση βάζεις μπροστά σε πρόσωπο που είναι αντικείμενο;"
+    },
+    "solution": "voy a casa, estoy en casa"
+   },
+   "tags": [
+    "praepositionen",
+    "richtung",
+    "personal_a"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "el": "Χρόνος: a, el, en, por, desde, hace"
+   },
+   "summary": {
+    "el": "Η ώρα παίρνει a, η ημέρα el, ο μήνας en, και η διάρκεια λέγεται με desde hace ή hace que με ενεστώτα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε τη Δευτέρα με αιτιατική, στις οκτώ, τον Ιανουάριο, και γράφουν Δευτέρα και Ιανουάριος με κεφαλαίο. Τα ισπανικά λένε el lunes (τη Δευτέρα), los lunes (τις Δευτέρες), a las ocho (στις οκτώ), a la una (στη μία), en enero (τον Ιανουάριο), en verano (το καλοκαίρι), en otoño (το φθινόπωρο), el tres de octubre (στις τρεις Οκτωβρίου), και γράφουν τις ημέρες και τους μήνες με μικρό. Για μέρη της ημέρας υπάρχει por, por la mañana (το πρωί), por la tarde (το απόγευμα), por la noche (το βράδυ). Άλλες φράσεις: de lunes a viernes (από Δευτέρα έως Παρασκευή), desde el lunes (από τη Δευτέρα), desde hace dos años (εδώ και δύο χρόνια), antes de trabajar (πριν δουλέψω), después de trabajar (αφού δουλέψω), durante las vacaciones (στις διακοπές). Η διάρκεια μένει σε ενεστώτα όπως στα ελληνικά εδώ και δύο χρόνια μένω: hace dos años que vivo aquí (μένω εδώ δύο χρόνια).\n\nΕκφράσεις χρόνου, σημασία και χρήση:\n- a las ocho | στις οκτώ | ώρα με a και las | Salgo a las ocho.\n- a la una | στη μία | ώρα στον ενικό | Como a la una.\n- por la mañana | το πρωί | μέρος της ημέρας με por | Trabajo por la mañana.\n- por la tarde | το απόγευμα | μέρος της ημέρας | Estudio por la tarde.\n- por la noche | το βράδυ | μέρος της ημέρας | Leo por la noche.\n- el lunes | τη Δευτέρα | ημέρα με el, μικρό αρχικό | El lunes trabajo.\n- los lunes | τις Δευτέρες | επανάληψη | Los lunes trabajo.\n- el tres de octubre | στις τρεις Οκτωβρίου | ημερομηνία με de | El tres de octubre voy a Berlín.\n- en enero | τον Ιανουάριο | μήνας με en | En enero hace frío.\n- en verano | το καλοκαίρι | εποχή με en | En verano hace calor.\n- en otoño | το φθινόπωρο | εποχή με en | En otoño llueve.\n- de lunes a viernes | από Δευτέρα έως Παρασκευή | διάστημα με de και a | Trabajo de lunes a viernes.\n- desde el lunes | από τη Δευτέρα | αφετηρία | Estoy aquí desde el lunes.\n- desde hace dos años | εδώ και δύο χρόνια | διάρκεια με ενεστώτα | Vivo aquí desde hace dos años.\n- hace dos años que | εδώ και δύο χρόνια | διάρκεια με ενεστώτα | Hace dos años que vivo aquí.\n- antes de | πριν από | με απαρέμφατο | Antes de trabajar, como.\n- después de | μετά από | με απαρέμφατο | Después de trabajar, leo.\n- durante | στη διάρκεια | με ουσιαστικό | Durante las vacaciones leo."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν «τη Δευτέρα/στις οκτώ»· τα ισπανικά el lunes (χωρίς πρόθεση) και a las ocho."
+   },
+   "examples": [
+    {
+     "l1": "Μένω εδώ δύο χρόνια.",
+     "l2": "Hace dos años que vivo aquí.",
+     "hint": {
+      "el": "διάρκεια σε ενεστώτα: hace que"
+     }
+    },
+    {
+     "l1": "Τη Δευτέρα δουλεύω.",
+     "l2": "El lunes trabajo.",
+     "hint": {
+      "el": "ημέρα με el: el lunes"
+     }
+    },
+    {
+     "l1": "Το πρωί διαβάζω.",
+     "l2": "Por la mañana leo.",
+     "hint": {
+      "el": "μέρος ημέρας: por la mañana"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / n /   / l / u / n / e / s /   / / /   / a /   / l / u / n / e / s /   / / /   / e / n /   / l / a / s /   / o / c / h / o",
+    "correct": "e / l /   / l / u / n / e / s /   / / /   / a /   / l / a / s /   / o / c / h / o",
+    "why": {
+     "el": "Οι ημέρες δεν παίρνουν en ή a και οι ώρες όχι en, άρα το 'en lunes', το 'a lunes' και το 'en las ocho' είναι λάθος, σωστά είναι 'el lunes' και 'a las ocho'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση βάζεις στην ώρα και ποια στον μήνα;"
+    },
+    "solution": "el lunes, a las ocho, en enero"
+   },
+   "tags": [
+    "praepositionen",
+    "zeit"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_004",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 40,
+   "title": {
+    "el": "Σταθερές συνδέσεις με προθέσεις"
+   },
+   "summary": {
+    "el": "Τα μέσα μεταφοράς θέλουν en ή a, πολλά ρήματα έχουν δική τους πρόθεση, και ρήματα όπως esperar και escuchar δεν θέλουν καμία."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε με το λεωφορείο και με τα πόδια, με την ίδια πρόθεση με. Τα ισπανικά βάζουν en για τα μέσα, en autobús (με το λεωφορείο), en coche (με το αυτοκίνητο), en tren (με το τρένο), en bici (με το ποδήλατο), αλλά a pie (με τα πόδια), ποτέ con για μέσο. Άλλες σταθερές φράσεις: con mi amigo (με τον φίλο μου), sin mi hermano (χωρίς τον αδελφό μου), para mi padre (για τον πατέρα μου), de mi madre (της μητέρας μου). Πολλά ρήματα θέλουν δική τους πρόθεση: hablar del tiempo (μιλάω για τον καιρό), pensar en (σκέφτομαι), soñar con (ονειρεύομαι), empezar a (αρχίζω να), ayudar a (βοηθάω να), jugar al fútbol (παίζω ποδόσφαιρο). Ευχάριστη ταύτιση: όπως τα ελληνικά περιμένω το λεωφορείο και ακούω μουσική χωρίς πρόθεση, έτσι και esperar el autobús (περιμένω το λεωφορείο), escuchar música (ακούω μουσική), mirar la foto (κοιτάζω τη φωτογραφία), pedir ayuda (ζητώ βοήθεια), buscar las llaves (ψάχνω τα κλειδιά).\n\nΣταθερές φράσεις με πρόθεση και ρήματα χωρίς πρόθεση:\n- μέσο μεταφοράς | en autobús | Voy en autobús.\n- μέσο μεταφοράς | en coche | Voy en coche.\n- μέσο μεταφοράς | en tren | Voy en tren.\n- μέσο μεταφοράς | en bici | Voy en bici.\n- με τα πόδια | a pie | Voy a pie.\n- παρέα | con | Voy con mi amigo.\n- έλλειψη | sin | Voy sin mi hermano.\n- σκοπός ή αποδέκτης | para | Es para mi padre.\n- κτήση | de | Es de mi madre.\n- ρήμα με σταθερή πρόθεση | hablar del tiempo | Hablamos del tiempo.\n- ρήμα με σταθερή πρόθεση | pensar en | Pienso en mi familia.\n- ρήμα με σταθερή πρόθεση | soñar con | Sueño con la playa.\n- ρήμα με σταθερή πρόθεση | empezar a | Empiezo a trabajar.\n- ρήμα με σταθερή πρόθεση | ayudar a | Ayudo a mi madre.\n- ρήμα με σταθερή πρόθεση | jugar al fútbol | Juego al fútbol en el equipo.\n- χωρίς πρόθεση | esperar, escuchar, mirar, pedir, buscar | Espero el autobús. Escucho música. Miro la foto. Pido ayuda. Busco las llaves."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «με το λεωφορείο»· τα ισπανικά en autobús και a pie, όχι con."
+   },
+   "examples": [
+    {
+     "l1": "Πάω με το λεωφορείο.",
+     "l2": "Voy en autobús.",
+     "hint": {
+      "el": "μέσο: en autobús"
+     }
+    },
+    {
+     "l1": "Πάω με τα πόδια.",
+     "l2": "Voy a pie.",
+     "hint": {
+      "el": "εξαίρεση: a pie"
+     }
+    },
+    {
+     "l1": "Περιμένω το λεωφορείο.",
+     "l2": "Espero el autobús.",
+     "hint": {
+      "el": "χωρίς πρόθεση: espero"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "v / o / y /   / c / o / n /   / a / u / t / o / b / ú / s",
+    "correct": "v / o / y /   / e / n /   / a / u / t / o / b / ú / s /   / / /   / a /   / p / i / e",
+    "why": {
+     "el": "Το με δεν γίνεται con για τα μέσα, άρα το 'voy con autobús' είναι λάθος και σωστό είναι 'voy en autobús', ενώ το με τα πόδια είναι 'a pie'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες το με το τρένο και πώς το με τα πόδια;"
+    },
+    "solution": "en autobús, a pie"
+   },
+   "tags": [
+    "praepositionen",
+    "verkehrsmittel"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_005",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 50,
+   "title": {
+    "el": "Χώρες και τόποι χωρίς άρθρο"
+   },
+   "summary": {
+    "el": "Οι περισσότερες χώρες μπαίνουν χωρίς άρθρο μετά από a, en και de, ενώ λίγες χώρες και οι συνηθισμένοι τόποι κρατούν το άρθρο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν πάντα άρθρο στις χώρες, στη Γερμανία, στην Ελβετία. Τα ισπανικά συνήθως όχι: voy a Alemania (πάω στη Γερμανία), vivo en Grecia (μένω στην Ελλάδα), voy a España (πάω στην Ισπανία), en Suiza (στην Ελβετία), en Inglaterra (στην Αγγλία), en Italia (στην Ιταλία), και το ίδιο στις πόλεις, vengo de Atenas (έρχομαι από την Αθήνα), llego a Berlín (φτάνω στο Βερολίνο). Λίγες χώρες κρατούν το άρθρο: la India (η Ινδία), el Reino Unido (το Ηνωμένο Βασίλειο), los Estados Unidos (οι Ηνωμένες Πολιτείες), los Países Bajos (οι Κάτω Χώρες). Οι συνηθισμένοι τόποι κρατούν άρθρο, en la ciudad (στην πόλη), en la montaña (στο βουνό), en la playa (στην παραλία), αλλά το σπίτι όχι: estoy en casa (είμαι στο σπίτι), voy a casa (πάω σπίτι). Πρόσεξε ότι το a δείχνει κίνηση και το en στάση.\n\nΧώρες, πόλεις και τόποι με ή χωρίς άρθρο:\n- Alemania | a χωρίς άρθρο | Voy a Alemania.\n- Grecia | en χωρίς άρθρο | Vivo en Grecia.\n- España | en χωρίς άρθρο | Vivo en España.\n- Suiza | en χωρίς άρθρο | Trabajo en Suiza.\n- Inglaterra | en χωρίς άρθρο | Estudio en Inglaterra.\n- Italia | a χωρίς άρθρο | Voy a Italia.\n- Atenas | de χωρίς άρθρο | Vengo de Atenas.\n- Berlín | a χωρίς άρθρο | Llego a Berlín.\n- la India | a με άρθρο | Voy a la India.\n- el Reino Unido | a με άρθρο, al | Voy al Reino Unido.\n- los Estados Unidos | a με άρθρο | Voy a los Estados Unidos.\n- los Países Bajos | en με άρθρο | Vivo en los Países Bajos.\n- la ciudad | en με άρθρο | Vivo en la ciudad.\n- la montaña | en με άρθρο | Estoy en la montaña.\n- la playa | en με άρθρο | Estoy en la playa.\n- casa | a ή en χωρίς άρθρο | Voy a casa. Estoy en casa."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν άρθρο στις χώρες· τα ισπανικά συνήθως χωρίς άρθρο (voy a Alemania), και casa μένει χωρίς άρθρο."
+   },
+   "examples": [
+    {
+     "l1": "Πάω στη Γερμανία.",
+     "l2": "Voy a Alemania.",
+     "hint": {
+      "el": "χώρα χωρίς άρθρο: a Alemania"
+     }
+    },
+    {
+     "l1": "Μένω στην Ελλάδα.",
+     "l2": "Vivo en Grecia.",
+     "hint": {
+      "el": "χώρα χωρίς άρθρο: en Grecia"
+     }
+    },
+    {
+     "l1": "Είμαι στην παραλία.",
+     "l2": "Estoy en la playa.",
+     "hint": {
+      "el": "τόπος με άρθρο: en la playa"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "v / o / y /   / a /   / l / a /   / A / l / e / m / a / n / i / a",
+    "correct": "v / o / y /   / a /   / A / l / e / m / a / n / i / a /   / / /   / v / o / y /   / a /   / c / a / s / a",
+    "why": {
+     "el": "Το ελληνικό άρθρο δεν μεταφέρεται στις χώρες, άρα το 'voy a la Alemania' είναι λάθος και σωστό είναι 'voy a Alemania', ενώ το σπίτι μένει χωρίς άρθρο: voy a casa."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιες χώρες κρατούν το άρθρο τους στα ισπανικά;"
+    },
+    "solution": "voy a Alemania, voy a casa"
+   },
+   "tags": [
+    "praepositionen",
+    "laender",
+    "artikel"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_004",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "el": "Σύνδεσμοι και δευτερεύουσες προτάσεις"
+   },
+   "summary": {
+    "el": "Οι σύνδεσμοι y, o, pero, porque, que, si και cuando συνδέουν χωρίς αλλαγή σειράς, και μετά το si και το cuando δεν μπαίνει μέλλοντας."
+   },
+   "explanation": {
+    "el": "Οι σύνδεσμοι δεν αλλάζουν τη σειρά, όπως και στα ελληνικά. Το y (και) γίνεται e πριν από ήχο i, griego e italiano (ελληνικά και ιταλικά), και το o (ή) γίνεται u πριν από ήχο o, siete u ocho (επτά ή οκτώ). Το pero (αλλά) θέλει κόμμα πριν, Estoy cansado, pero trabajo (Είμαι κουρασμένος, αλλά δουλεύω), και το porque (γιατί) δηλώνει αιτία, Aprendo español porque trabajo en Berna (Μαθαίνω ισπανικά γιατί δουλεύω στη Βέρνη). Το que (ότι) μπαίνει χωρίς κόμμα, Sé que vienes (Ξέρω ότι έρχεσαι). Μετά το si (αν) δεν βάζουμε μέλλοντα, όπως τα ελληνικά δεν βάζουν θα στον όρο, Αν έχω χρόνο, θα έρθω: Si tengo tiempo, iré (Αν έχω χρόνο, θα έρθω). Το cuando (όταν) με συνήθεια παίρνει ενεστώτα, Cuando llego a casa, como (Όταν φτάνω στο σπίτι, τρώω), και μετά από si στην αρχή της πρότασης μπαίνει κόμμα.\n\nΣύνδεσμοι, λειτουργία και παραδείγματα:\n- y | και | Aprendo español y trabajo en Berna.\n- e | και πριν από ήχο i | Hablo griego e italiano.\n- o | ή | ¿Quieres té o café?\n- u | ή πριν από ήχο o | Somos siete u ocho.\n- pero | αλλά, με κόμμα πριν | Estoy cansado, pero trabajo.\n- porque | αιτία, απάντηση στο por qué | Aprendo español porque trabajo en Berna.\n- que | εισαγωγή δευτερεύουσας, χωρίς κόμμα | Sé que vienes.\n- si | υπόθεση, ενεστώτας | Si tengo tiempo, iré.\n- cuando | χρόνος, συνήθεια σε ενεστώτα | Cuando llego a casa, como."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά δεν αλλάζουν τον σύνδεσμο πριν από φωνήεν· στα ισπανικά y → e και o → u, και μετά το si δεν μπαίνει μέλλοντας."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι κουρασμένος, αλλά δουλεύω.",
+     "l2": "Estoy cansado, pero trabajo.",
+     "hint": {
+      "el": "κόμμα πριν: pero"
+     }
+    },
+    {
+     "l1": "Αν έχω χρόνο, θα έρθω.",
+     "l2": "Si tengo tiempo, iré.",
+     "hint": {
+      "el": "χωρίς μέλλοντα: si tengo"
+     }
+    },
+    {
+     "l1": "Ξέρω ότι έρχεσαι.",
+     "l2": "Sé que vienes.",
+     "hint": {
+      "el": "χωρίς κόμμα: que"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "S / i /   / t / e / n / d / r / é /   / t / i / e / m / p / o /   / / /   / C / u / a / n / d / o /   / l / l / e / g / a / r / é /   / a /   / c / a / s / a",
+    "correct": "S / i /   / t / e / n / g / o /   / t / i / e / m / p / o /   / / /   / c / u / a / n / d / o /   / l / l / e / g / o /   / a /   / c / a / s / a",
+    "why": {
+     "el": "Μετά το si και το cuando δεν μπαίνει μέλλοντας, άρα το 'Si tendré tiempo' και το 'Cuando llegaré a casa' είναι λάθος, σωστά είναι 'Si tengo tiempo' και 'Cuando llego a casa'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε το y γίνεται e και πότε το o γίνεται u;"
+    },
+    "solution": "Si tengo tiempo, iré."
+   },
+   "tags": [
+    "konjunktionen",
+    "y_e",
+    "si"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_004",
+   "level": "A1",
+   "category": "ser_estar",
+   "order": 10,
+   "title": {
+    "el": "ser και estar: δύο ρήματα για το είμαι"
+   },
+   "summary": {
+    "el": "Το ser δηλώνει τι είναι κάποιος μόνιμα και το estar δηλώνει πού βρίσκεται και σε ποια κατάσταση είναι τώρα."
+   },
+   "explanation": {
+    "el": "Το ελληνικό είμαι καλύπτει ταυτότητα, κατάσταση και τόπο. Τα ισπανικά χωρίζουν: ser (είμαι, τι είναι κάποιος) δίνει soy, eres, es, somos, sois, son και estar (είμαι, πού και πώς) δίνει estoy, estás, está, estamos, estáis, están. Με ser λες επάγγελμα χωρίς άρθρο, όπως στα ελληνικά Είμαι δάσκαλος: Soy profesor (Είμαι δάσκαλος), Soy médica (Είμαι γιατρός), και επίσης Soy griego (Είμαι Έλληνας), Soy de Atenas (Είμαι από την Αθήνα), Es alto (Είναι ψηλός), Es profesor (Είναι δάσκαλος). Με estar λες κατάσταση και τόπο: Estoy cansado (Είμαι κουρασμένος), Estoy enferma (Είμαι άρρωστη), Está enfermo (Είναι άρρωστος), Estoy en casa (Είμαι στο σπίτι), Madrid está en España (Η Μαδρίτη είναι στην Ισπανία), La sopa está fría (Η σούπα είναι κρύα). Η λεπτή διαφορά είναι μόνιμο απέναντι σε προσωρινό.\n\nΟι έξι τύποι των ser (είμαι, ταυτότητα) και estar (είμαι, κατάσταση και τόπος):\n- yo | soy | estoy | Soy profesor.\n- tú | eres | estás | Estás cansado.\n- él/ella/usted | es | está | Ella está en casa.\n- nosotros/nosotras | somos | estamos | Somos griegos.\n- vosotros/vosotras | sois | estáis | Estáis en casa.\n- ellos/ellas/ustedes | son | están | Están cansados."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ένα «είμαι»· τα ισπανικά δύο: ser για ταυτότητα/χαρακτηριστικό, estar για κατάσταση και θέση."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι δάσκαλος.",
+     "l2": "Soy profesor.",
+     "hint": {
+      "el": "επάγγελμα χωρίς άρθρο: soy"
+     }
+    },
+    {
+     "l1": "Είμαι κουρασμένη.",
+     "l2": "Estoy cansada.",
+     "hint": {
+      "el": "κατάσταση: estoy"
+     }
+    },
+    {
+     "l1": "Η Μαδρίτη είναι στην Ισπανία.",
+     "l2": "Madrid está en España.",
+     "hint": {
+      "el": "θέση: está"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "s / o / y /   / c / a / n / s / a / d / o /   / / /   / M / a / d / r / i / d /   / e / s /   / e / n /   / E / s / p / a / ñ / a",
+    "correct": "e / s / t / o / y /   / c / a / n / s / a / d / o /   / / /   / M / a / d / r / i / d /   / e / s / t / á /   / e / n /   / E / s / p / a / ñ / a",
+    "why": {
+     "el": "Το 'soy cansado' και το 'Madrid es en España' είναι λάθος, γιατί κατάσταση και θέση θέλουν estar: Estoy cansado, Madrid está en España."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο ρήμα χρησιμοποιείς για το επάγγελμα και ποιο για την κούραση;"
+    },
+    "solution": "Soy profesor. / Estoy cansado. / Madrid está en España."
+   },
+   "tags": [
+    "ser",
+    "estar",
+    "zustand"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_005",
+   "level": "A1",
+   "category": "ser_estar",
+   "order": 20,
+   "title": {
+    "el": "tener: κτήση, ηλικία και διαθέσεις"
+   },
+   "summary": {
+    "el": "Το tener δηλώνει κτήση, ηλικία και σωματικές διαθέσεις, ενώ το tener que με απαρέμφατο δηλώνει προσωπική υποχρέωση."
+   },
+   "explanation": {
+    "el": "Στην κτήση οι δύο γλώσσες συμφωνούν: έχω και tener (έχω), άρα Tengo un libro (Έχω ένα βιβλίο), Tengo un hermano (Έχω έναν αδελφό), Tengo tiempo (Έχω χρόνο), No tengo hijos (Δεν έχω παιδιά). Η διαφορά είναι στην ηλικία και στο σώμα: το ελληνικό λέει είμαι είκοσι χρονών με είμαι, τα ισπανικά λένε Tengo veinte años (Είμαι είκοσι χρονών) με tener, και η ερώτηση είναι ¿Cuántos años tienes? (Πόσων χρονών είσαι;). Εκεί που τα ελληνικά έχουν ρήματα κρυώνω, πεινάω, διψάω, νυστάζω, φοβάμαι, τα ισπανικά βάζουν tener και ουσιαστικό: Tengo frío (Κρυώνω), Tengo hambre (Πεινάω), Tengo sed (Διψάω), Tengo sueño (Νυστάζω), Tengo miedo (Φοβάμαι), Tengo prisa (Βιάζομαι). Η υποχρέωση γίνεται προσωπικά με tener que και απαρέμφατο: Tengo que trabajar (Πρέπει να δουλέψω), ενώ το ελληνικό πρέπει μένει απρόσωπο.\n\nΟι έξι τύποι του tener (έχω) και η υποχρέωση με tener que:\n- yo | tengo | tengo que | Tengo un libro.\n- tú | tienes | tienes que | Tienes que estudiar.\n- él/ella/usted | tiene | tiene que | Tiene veinte años.\n- nosotros/nosotras | tenemos | tenemos que | Tenemos tiempo.\n- vosotros/vosotras | tenéis | tenéis que | Tenéis que trabajar.\n- ellos/ellas/ustedes | tienen | tienen que | Tienen hambre."
+   },
+   "contrast": {
+    "el": "Ηλικία και πείνα δηλώνονται στα ελληνικά με «είμαι/πεινάω»· στα ισπανικά με tener."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι είκοσι χρονών.",
+     "l2": "Tengo veinte años.",
+     "hint": {
+      "el": "ηλικία με tener: tengo"
+     }
+    },
+    {
+     "l1": "Πεινάω.",
+     "l2": "Tengo hambre.",
+     "hint": {
+      "el": "διάθεση με tener: hambre"
+     }
+    },
+    {
+     "l1": "Πρέπει να δουλέψεις.",
+     "l2": "Tienes que trabajar.",
+     "hint": {
+      "el": "υποχρέωση: tienes que"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "s / o / y /   / v / e / i / n / t / e /   / a / ñ / o / s /   / / /   / e / s / t / o / y /   / h / a / m / b / r / e",
+    "correct": "t / e / n / g / o /   / v / e / i / n / t / e /   / a / ñ / o / s /   / / /   / t / e / n / g / o /   / h / a / m / b / r / e",
+    "why": {
+     "el": "Το 'soy veinte años' και το 'estoy hambre' είναι λάθος, γιατί ηλικία και διάθεση θέλουν tener: Tengo veinte años, Tengo hambre."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες την ηλικία σου στα ισπανικά χωρίς το ρήμα ser;"
+    },
+    "solution": "Tengo veinte años. / Tengo hambre."
+   },
+   "tags": [
+    "tener",
+    "alter",
+    "haben"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_005",
+   "level": "A1",
+   "category": "ser_estar",
+   "order": 30,
+   "title": {
+    "el": "hay: ύπαρξη, estar: θέση"
+   },
+   "summary": {
+    "el": "Το hay δηλώνει ότι κάτι υπάρχει και μένει αμετάβλητο, ενώ το estar δηλώνει πού βρίσκεται ένα συγκεκριμένο πράγμα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αλλάζουν ρήμα στον αριθμό, υπάρχει φαρμακείο και υπάρχουν δύο μαγαζιά. Τα ισπανικά έχουν ένα αμετάβλητο hay (υπάρχει και υπάρχουν): Hay un supermercado (Υπάρχει ένα σούπερ μάρκετ), Hay dos tiendas (Υπάρχουν δύο μαγαζιά), ¿Hay una farmacia aquí? (Υπάρχει φαρμακείο εδώ;), No hay billetes (Δεν υπάρχουν εισιτήρια), Hay leche (Υπάρχει γάλα). Το hay συνδυάζεται με un, una, αριθμούς ή καθόλου άρθρο, ενώ το estar με οριστικό άρθρο δείχνει τη θέση γνωστού πράγματος: Hay un libro en la mesa (Υπάρχει ένα βιβλίο στο τραπέζι) απέναντι σε El libro está en la mesa (Το βιβλίο είναι στο τραπέζι). Απρόσωπα, χωρίς υποκείμενο όπως στα ελληνικά κάνει κρύο και βρέχει, είναι και τα Hace frío (Κάνει κρύο), Hace calor (Κάνει ζέστη), Hace sol (Έχει ήλιο), Llueve (Βρέχει), Nieva (Χιονίζει), καθώς και η ώρα Es la una (Είναι μία) και Son las ocho (Είναι οκτώ).\n\nhay για ύπαρξη, estar για θέση, απρόσωπες φράσεις για καιρό και ώρα:\n- hay | ύπαρξη, ενικός | Hay un supermercado.\n- hay | ύπαρξη, πληθυντικός | Hay dos tiendas.\n- hay | ερώτηση ύπαρξης | ¿Hay una farmacia aquí?\n- no hay | άρνηση ύπαρξης | No hay billetes.\n- hay | μη μετρήσιμο, χωρίς άρθρο | Hay leche.\n- hay | άγνωστο αντικείμενο με θέση | Hay un libro en la mesa.\n- estar | γνωστό αντικείμενο με θέση | El libro está en la mesa.\n- estar | θέση στο σπίτι | El móvil está en la mesa.\n- estar | θέση μέσα στο σπίτι | El grifo está en el baño.\n- estar | θέση πόλης | Madrid está en España.\n- hace | καιρός, απρόσωπο | Hace frío.\n- llueve | καιρός, απρόσωπο | Llueve.\n- es la una | ώρα, ενικός | Es la una.\n- son las ocho | ώρα, πληθυντικός | Son las ocho."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «υπάρχει/είναι» με ένα ρήμα· τα ισπανικά ξεχωρίζουν hay (ύπαρξη) από estar (θέση με άρθρο)."
+   },
+   "examples": [
+    {
+     "l1": "Υπάρχει φαρμακείο εδώ;",
+     "l2": "¿Hay una farmacia aquí?",
+     "hint": {
+      "el": "αμετάβλητο: hay"
+     }
+    },
+    {
+     "l1": "Δεν υπάρχουν εισιτήρια.",
+     "l2": "No hay billetes.",
+     "hint": {
+      "el": "άρνηση: no hay"
+     }
+    },
+    {
+     "l1": "Το βιβλίο είναι στο τραπέζι.",
+     "l2": "El libro está en la mesa.",
+     "hint": {
+      "el": "θέση γνωστού: está"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "h / a / n /   / d / o / s /   / t / i / e / n / d / a / s /   / / /   / h / a / y /   / d / o / s /   / t / i / e / n / d / a /   / / /   / h / a / y /   / e / l /   / l / i / b / r / o /   / e / n /   / l / a /   / m / e / s / a",
+    "correct": "h / a / y /   / d / o / s /   / t / i / e / n / d / a / s /   / / /   / e / l /   / l / i / b / r / o /   / e / s / t / á /   / e / n /   / l / a /   / m / e / s / a",
+    "why": {
+     "el": "Το hay δεν κλίνεται και δεν παίρνει οριστικό άρθρο, άρα το 'han dos tiendas', το 'hay dos tienda' και το 'hay el libro en la mesa' είναι λάθος, σωστά είναι 'Hay dos tiendas' και 'El libro está en la mesa'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε βάζεις hay και πότε estar για το τραπέζι;"
+    },
+    "solution": "Hay dos tiendas. / El libro está en la mesa."
+   },
+   "tags": [
+    "hay",
+    "estar",
+    "existenz"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_006",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "el": "Μπορώ, θέλω, πρέπει: ρήμα με απαρέμφατο"
+   },
+   "summary": {
+    "el": "Τα poder, querer, saber και deber συνδέονται απευθείας με το απαρέμφατο χωρίς πρόθεση, και μόνο τα tener que και hay que κρατούν το que."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά συνδέουν με να: μπορώ να πάω, θέλω να μάθω, πρέπει να δουλέψω. Τα ισπανικά δεν έχουν αντίστοιχο να και βάζουν γυμνό απαρέμφατο: puedo ir (Μπορώ να πάω), quiero aprender (Θέλω να μάθω), sé nadar (Ξέρω να κολυμπάω), debo trabajar (Πρέπει να δουλέψω). Μόνο δύο φράσεις κρατούν que: tengo que trabajar (Πρέπει να δουλέψω), που κλίνεται σε κάθε πρόσωπο, και hay que estudiar (Πρέπει να διαβάζουμε), που μένει απρόσωπο όπως το ελληνικό πρέπει. Για ευγένεια υπάρχει το Me gustaría un café (Θα ήθελα έναν καφέ) και η ερώτηση ¿Podría ayudarme? (Θα μπορούσατε να με βοηθήσετε;) ή ¿Puede abrir la ventana, por favor? (Μπορείτε να ανοίξετε το παράθυρο, παρακαλώ;). Πρόθεση a δεν μπαίνει ποτέ ανάμεσα στα δύο ρήματα.\n\nΡήματα και φράσεις που θέλουν γυμνό απαρέμφατο:\n- poder | δυνατότητα | Puedo ir.\n- querer | θέληση | Quiero aprender.\n- saber | ικανότητα που μαθαίνεται | Sé nadar.\n- deber | ηθική υποχρέωση | Debo trabajar.\n- tener que | προσωπική υποχρέωση | Tengo que trabajar.\n- hay que | απρόσωπη υποχρέωση | Hay que estudiar.\n- me gustaría | ευγενική επιθυμία | Me gustaría un café.\n- podría | ευγενική ερώτηση | ¿Podría ayudarme?\n- puede με por favor | ευγενική παράκληση σε usted | ¿Puede abrir la ventana, por favor?"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «να» + υποτακτική· τα ισπανικά βάζουν το απαρέμφατο απευθείας μετά το poder/querer/deber."
+   },
+   "examples": [
+    {
+     "l1": "Μπορώ να πάω στη Βέρνη.",
+     "l2": "Puedo ir a Berna.",
+     "hint": {
+      "el": "χωρίς πρόθεση: puedo ir"
+     }
+    },
+    {
+     "l1": "Θέλω να μάθω ισπανικά.",
+     "l2": "Quiero aprender español.",
+     "hint": {
+      "el": "χωρίς que: quiero aprender"
+     }
+    },
+    {
+     "l1": "Πρέπει να διαβάσουμε.",
+     "l2": "Hay que estudiar.",
+     "hint": {
+      "el": "απρόσωπο: hay que"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "p / u / e / d / o /   / a /   / i / r /   / / /   / q / u / i / e / r / o /   / a /   / a / p / r / e / n / d / e / r",
+    "correct": "p / u / e / d / o /   / i / r /   / / /   / q / u / i / e / r / o /   / a / p / r / e / n / d / e / r",
+    "why": {
+     "el": "Το ελληνικό να δεν μεταφέρεται, άρα το 'puedo a ir' και το 'quiero a aprender' είναι λάθος, σωστό είναι 'puedo ir' και 'quiero aprender'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια φράση είναι προσωπική υποχρέωση και ποια απρόσωπη;"
+    },
+    "solution": "puedo ir, quiero aprender"
+   },
+   "tags": [
+    "modalverben",
+    "infinitiv"
+   ]
+  },
+  {
+   "id": "gr_a1_es_dec_013",
+   "level": "A1",
+   "category": "numbers_time",
+   "order": 10,
+   "title": {
+    "el": "Αριθμητικά, τακτικά και ώρα"
+   },
+   "summary": {
+    "el": "Οι αριθμοί μέχρι το τριάντα γράφονται σε μία λέξη και μετά με y, και η ώρα θέλει es la una ή son las με y media, y cuarto και menos cuarto."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά γράφουν είκοσι δύο σε δύο λέξεις. Τα ισπανικά ενώνουν τους αριθμούς μέχρι το τριάντα σε μία λέξη με γραπτό τόνο, veintidós (είκοσι δύο), veinticinco (είκοσι πέντε), και μετά χρησιμοποιούν y, treinta y uno (τριάντα ένα). Το uno γίνεται una στο θηλυκό, veintiuno και veintiuna, και οι εκατοντάδες συμφωνούν, doscientos libros (διακόσια βιβλία), doscientas casas (διακόσια σπίτια), ενώ το cien (εκατό) γίνεται ciento uno (εκατόν ένα). Τα τακτικά κονταίνουν πριν από αρσενικό ουσιαστικό, primero και el primer día (η πρώτη μέρα), tercero και el tercer libro (το τρίτο βιβλίο). Η ώρα θέλει Es la una (Είναι μία) αλλά Son las ocho (Είναι οκτώ), με las ocho y media (οκτώμισι), las ocho y cuarto (οκτώ και τέταρτο), las nueve menos cuarto (εννιά παρά τέταρτο), και για το πότε a las ocho (στις οκτώ), a la una (στη μία).\n\nΑριθμητικά, τακτικά και οι βασικοί τύποι της ώρας:\n- ένα | uno, una | Tengo una casa.\n- είκοσι ένα | veintiuno | Somos veintiuno.\n- είκοσι δύο | veintidós | Tengo veintidós años.\n- είκοσι πέντε | veinticinco | Tengo veinticinco libros.\n- τριάντα | treinta | Tengo treinta años.\n- τριάντα ένα | treinta y uno | Hay treinta y uno.\n- σαράντα | cuarenta | La gasolina cuesta cuarenta euros.\n- πενήντα | cincuenta | Tengo cincuenta libros.\n- εκατό | cien | Tengo cien libros.\n- εκατόν ένα | ciento uno | Hay ciento uno.\n- διακόσια | doscientos, doscientas | doscientos libros, doscientas casas\n- πεντακόσια | quinientos | quinientas casas\n- χίλια | mil | mil libros\n- πρώτος | primero, primer | el primer día\n- δεύτερος | segundo | la segunda casa\n- τρίτος | tercero, tercer | el tercer libro\n- τέταρτος | cuarto | el cuarto piso\n- πέμπτος | quinto | el quinto piso\n- ένατος | noveno | el noveno día\n- δέκατος δεύτερος | duodécimo | el duodécimo día\n- εικοστός | vigésimo | el vigésimo día\n- μία η ώρα | Es la una | Es la una.\n- οκτώ η ώρα | Son las ocho | Son las ocho.\n- οκτώμισι | las ocho y media | Son las ocho y media.\n- οκτώ και τέταρτο | las ocho y cuarto | Son las ocho y cuarto.\n- εννιά παρά τέταρτο | las nueve menos cuarto | Son las nueve menos cuarto.\n- οκτώ το πρωί | de la mañana | Son las ocho de la mañana.\n- στις οκτώ | a las ocho | Salgo a las ocho.\n- στη μία | a la una | Como a la una."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «είκοσι δύο» με μία λέξη/φράση· τα ισπανικά χωρίζουν με y από το 31 (treinta y uno) και η ώρα θέλει es/son + las."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι είκοσι δύο χρονών.",
+     "l2": "Tengo veintidós años.",
+     "hint": {
+      "el": "μία λέξη: veintidós"
+     }
+    },
+    {
+     "l1": "Είναι οκτώμισι.",
+     "l2": "Son las ocho y media.",
+     "hint": {
+      "el": "μισή ώρα: y media"
+     }
+    },
+    {
+     "l1": "Βγαίνω στις οκτώ.",
+     "l2": "Salgo a las ocho.",
+     "hint": {
+      "el": "ώρα με a: a las ocho"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "v / e / i / n / t / e /   / y /   / d / o / s /   / / /   / t / r / e / i / n / t / a /   / u / n / o /   / / /   / e / s /   / l / a / s /   / o / c / h / o /   / / /   / l / a / s /   / o / c / h / o /   / y /   / m / e / d / i / o",
+    "correct": "v / e / i / n / t / i / d / ó / s /   / / /   / t / r / e / i / n / t / a /   / y /   / u / n / o /   / / /   / s / o / n /   / l / a / s /   / o / c / h / o /   / / /   / l / a / s /   / o / c / h / o /   / y /   / m / e / d / i / a",
+    "why": {
+     "el": "Οι δεκάδες μετά το τριάντα θέλουν y και η ώρα θέλει σωστό ρήμα, άρα το 'veinte y dos', το 'treinta uno', το 'es las ocho' και το 'las ocho y medio' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες την ώρα οκτώμισι και πώς τη εννιά παρά τέταρτο;"
+    },
+    "solution": "veintidós, treinta y uno, son las ocho, las ocho y media"
+   },
+   "tags": [
+    "zahlen",
+    "uhrzeit",
+    "datum"
+   ]
+  }
+ ]
+}

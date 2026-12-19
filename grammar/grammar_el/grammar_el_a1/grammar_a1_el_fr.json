@@ -1,0 +1,2264 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "el",
+  "l2": "fr"
+ },
+ "ui_languages": [
+  "el"
+ ],
+ "l1_variant": "el-GR",
+ "l2_variant": "fr-FR",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors"
+  ]
+ },
+ "field_docs": {
+  "id": "Σταθερό αναγνωριστικό μπλοκ, μορφή gr_a1_<l2>_<area>_<nnn> (κλειδί προόδου)",
+  "level": "Επίπεδο CEFR, π.χ. A1",
+  "category": "Κωδικός κατηγορίας από το categories",
+  "order": "Σειρά ταξινόμησης μέσα στην κατηγορία, ανά 10",
+  "title": "Τίτλος για το UI, ανά γλώσσα UI",
+  "summary": "Μία πρόταση για τη λίστα, ανά γλώσσα UI",
+  "explanation": "Λεπτομερής εξήγηση, ανά γλώσσα UI",
+  "contrast": "Βασική διαφορά L1 - L2, ανά γλώσσα UI",
+  "examples": "Λίστα από {l1, l2, hint?}; hint ανά γλώσσα UI",
+  "pitfall": "{wrong, correct, why}; wrong/correct στη L2, why ανά γλώσσα UI",
+  "quick_check": "{task (γλώσσα UI), solution (L2), accepted (L2, προαιρετικό)}",
+  "prerequisites": "προαιρετικό, IDs μπλοκ που πρέπει να διαβαστούν πρώτα",
+  "exam_focus": "προαιρετικό, υπόδειξη εξέτασης, ανά γλώσσα UI",
+  "tags": "ελεύθερες λέξεις-κλειδιά για φίλτρο/αναζήτηση"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "el": "Αρχάριος"
+   },
+   "can_do": {
+    "el": "Να κατανοεί και να σχηματίζει απλές προτάσεις για τον εαυτό του και την καθημερινή ζωή."
+   },
+   "exams": []
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Δομή πρότασης και σειρά λέξεων"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ερωτήσεις και άρνηση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 3,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ρήματα και χρόνοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 4,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ουσιαστικά και άρθρα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αντωνυμίες"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Επίθετα και σύγκριση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Προθέσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "etre_avoir_aller",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "être, avoir, aller, faire"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Τροπικά ρήματα (pouvoir, vouloir, devoir)"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_fr_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "el": "Σειρά λέξεων και υποκείμενο"
+   },
+   "summary": {
+    "el": "Η κανονική σειρά είναι υποκείμενο, ρήμα, αντικείμενο, και το υποκείμενο είναι υποχρεωτικό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά μπορούμε να πούμε Δουλεύω ή Μένει εδώ χωρίς αντωνυμία. Στα γαλλικά η σειρά είναι υποκείμενο, ρήμα, συμπλήρωμα: Je travaille (Εγώ δουλεύω), Elle étudie (Αυτή μελετά). Το υποκείμενο δεν παραλείπεται: για το μένω λέμε Je vis à Berlin (Μένω στο Βερολίνο), όχι απλώς vis. Για έμφαση χρησιμοποιούμε τονισμένες αντωνυμίες: Moi, je travaille et elle étudie (Εγώ δουλεύω και αυτή μελετά). Το υποκείμενο λείπει μόνο σε προστακτική, απαρέμφατο και απρόσωπες εκφράσεις όπως il y a (υπάρχει).\n\nΣειρά λέξεων:\n- υποκείμενο | πρώτο | Je\n- ρήμα | δεύτερο | parle\n- αντικείμενο/τόπος | μετά | français\n- τόνος | προαιρετικά μπροστά | Moi, je parle grec."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά παραλείπουν το υποκείμενο· τα γαλλικά το απαιτούν (εκτός προστακτικής)."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στο Βερολίνο.",
+     "l2": "Je vis à Berlin.",
+     "hint": {
+      "el": "υποκείμενο: Je"
+     }
+    },
+    {
+     "l1": "Εγώ δουλεύω και αυτή μελετά.",
+     "l2": "Moi, je travaille et elle étudie.",
+     "hint": {
+      "el": "τονισμένο: Moi"
+     }
+    },
+    {
+     "l1": "Ο Παύλος μιλάει γαλλικά.",
+     "l2": "Paul parle français.",
+     "hint": {
+      "el": "σειρά: Paul parle français"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "P / a / r / l / e /   / f / r / a / n / ç / a / i / s / .",
+    "correct": "J / e /   / p / a / r / l / e /   / f / r / a / n / ç / a / i / s / .",
+    "why": {
+     "el": "Μην λες 'Parle français' ως πρόταση χωρίς υποκείμενο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Μπορούμε να παραλείψουμε το υποκείμενο στα γαλλικά;"
+    },
+    "solution": "Je parle français."
+   },
+   "tags": [
+    "wortstellung",
+    "subjekt"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "el": "Ναι/Όχι ερωτήσεις"
+   },
+   "summary": {
+    "el": "Οι ερωτήσεις ναι/όχι μπορούν να γίνουν με άρθρωση, με est-ce que και με αναστροφή."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά ρωτάμε Μένεις στο Παρίσι; με ελληνικό ερωτηματικό στο τέλος. Στα γαλλικά το ερωτηματικό είναι ? με κενό πριν: Tu vis à Paris ? (Μένεις στο Παρίσι;). Χωρίς αλλαγή σειράς είναι η απλή άρθρωση. Με σταθερή φράση λέμε Est-ce que tu vis à Paris ? (Μήπως μένεις στο Παρίσι;). Στην αναστροφή: Vis-tu à Paris ? (Μένεις στο Παρίσι;). Οι σύντομες απαντήσεις επαναλαμβάνουν το ρήμα: Oui, je vis ici. Non, je ne vis pas ici.\n\nΕρωτήσεις ναι/όχι:\n- άρθρωση | Tu vis à Paris ?\n- est-ce que | Est-ce que tu vis à Paris ?\n- αναστροφή | Vis-tu à Paris ?\n- ναι | Oui, je vis ici.\n- όχι | Non, je ne vis pas ici."
+   },
+   "contrast": {
+    "el": "Οι ελληνικές ερωτήσεις δηλώνονται με τονισμό· οι γαλλικές με est-ce que ή αναστροφή."
+   },
+   "examples": [
+    {
+     "l1": "Μένεις στο Παρίσι;",
+     "l2": "Tu vis à Paris ?",
+     "hint": {
+      "el": "άρθρωση: Tu vis"
+     }
+    },
+    {
+     "l1": "Μήπως μένεις στο Παρίσι;",
+     "l2": "Est-ce que tu vis à Paris ?",
+     "hint": {
+      "el": "est-ce que: Paris"
+     }
+    },
+    {
+     "l1": "Ναι, μένω εδώ.",
+     "l2": "Oui, je vis ici.",
+     "hint": {
+      "el": "επανάληψη ρήματος: vis"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "T / u /   / v / i / e / n / s / ?",
+    "correct": "T / u /   / v / i / e / n / s /   / ?",
+    "why": {
+     "el": "Μην βάζεις το ? χωρίς κενό πριν σε τυπικό κείμενο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ρωτάμε 'Μένεις εδώ;' με το est-ce que;"
+    },
+    "solution": "Est-ce que tu habites ici ?"
+   },
+   "tags": [
+    "fragen",
+    "est_ce_que"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "el": "Ερωτήσεις με ερωτηματικές λέξεις"
+   },
+   "summary": {
+    "el": "Οι λέξεις qui, que, où, quand, comment, pourquoi, combien εισάγουν ερωτήσεις."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Πού μένεις;, Πώς είσαι;, Πόσο κάνει;. Στα γαλλικά οι ερωτηματικές λέξεις είναι qui (ποιος), que (τι), où (πού), quand (πότε), comment (πώς), pourquoi (γιατί), combien (πόσο). Λέμε Où vis-tu ? (Πού μένεις;), Comment ça va ? (Πώς πάει;), Combien ça coûte ? (Πόσο κάνει;). Μπορούμε να χρησιμοποιήσουμε και est-ce que: Où est-ce que tu vis ? (Πού μένεις;).\n\nΕρωτηματικές λέξεις:\n- qui | ποιος | Qui est là ?\n- que | τι | Que faites-vous ?\n- où | πού | Où vis-tu ?\n- quand | πότε | Quand viens-tu ?\n- comment | πώς | Comment ça va ?\n- pourquoi | γιατί | Pourquoi pas ?\n- combien | πόσο | Combien ça coûte ?"
+   },
+   "contrast": {
+    "el": "Ερωτηματικές λέξεις (où, quand, comment) με αναστροφή ή est-ce que σε κανονικό λόγο."
+   },
+   "examples": [
+    {
+     "l1": "Πού μένεις;",
+     "l2": "Où vis-tu ?",
+     "hint": {
+      "el": "πού: où"
+     }
+    },
+    {
+     "l1": "Πώς πάει;",
+     "l2": "Comment ça va ?",
+     "hint": {
+      "el": "πώς: comment"
+     }
+    },
+    {
+     "l1": "Πόσο κάνει;",
+     "l2": "Combien ça coûte ?",
+     "hint": {
+      "el": "πόσο: combien"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "O / ù /   / t / u /   / v / i / s /   / ?",
+    "correct": "O / ù /   / e / s / t / - / c / e /   / q / u / e /   / t / u /   / v / i / s /   / ? /   / / /   / O / ù /   / v / i / s / - / t / u /   / ?",
+    "why": {
+     "el": "Μην λες 'Où tu vis ?' σε τυπική ερώτηση χωρίς αναστροφή ή est-ce que."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια ερωτηματική λέξη χρησιμοποιούμε για τον τόπο;"
+    },
+    "solution": "où"
+   },
+   "tags": [
+    "fragen",
+    "w_fragen"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_004",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "el": "Άρνηση"
+   },
+   "summary": {
+    "el": "Η άρνηση γίνεται συνήθως με δύο στοιχεία γύρω από το ρήμα, όπως ne ... pas."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Δεν βλέπω τίποτα και η διπλή άρνηση είναι φυσιολογική. Στα γαλλικά η βασική άρνηση έχει δύο στοιχεία: Je ne vois pas (Δεν βλέπω). Πριν από φωνήεν το ne γίνεται n': Je n'ai pas (Δεν έχω). Άλλες αρνητικές λέξεις είναι rien (τίποτα), personne (κανείς), jamais (ποτέ), aucun (κανένας): Je ne vois rien (Δεν βλέπω τίποτα), Personne ne vient (Κανείς δεν έρχεται), Je n'y vais jamais (Δεν πηγαίνω ποτέ εκεί), Je n'ai aucun livre (Δεν έχω κανένα βιβλίο). Η σειρά αλλάζει αν η αρνητική λέξη είναι υποκείμενο.\n\nΆρνηση:\n- ne ... pas | Je ne travaille pas. | δεν\n- ne ... rien | Je ne vois rien. | τίποτα\n- ne ... jamais | Je n'y vais jamais. | ποτέ\n- ne ... plus | Je ne travaille plus. | πια\n- ne ... aucun | Je n'ai aucun livre. | κανένα\n- personne ne | Personne ne vient. | κανείς"
+   },
+   "contrast": {
+    "el": "Η γαλλική άρνηση περιβάλλει το ρήμα με ne … pas, ενώ τα ελληνικά αρκούνται σε «δεν»."
+   },
+   "examples": [
+    {
+     "l1": "Δεν βλέπω τίποτα.",
+     "l2": "Je ne vois rien.",
+     "hint": {
+      "el": "διπλή άρνηση: rien"
+     }
+    },
+    {
+     "l1": "Κανείς δεν έρχεται.",
+     "l2": "Personne ne vient.",
+     "hint": {
+      "el": "υποκείμενο: Personne"
+     }
+    },
+    {
+     "l1": "Δεν έχω χρόνο.",
+     "l2": "Je n'ai pas le temps.",
+     "hint": {
+      "el": "έκπτωση: n'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / v / o / i / s /   / r / i / e / n",
+    "correct": "J / e /   / n / e /   / v / o / i / s /   / r / i / e / n / .",
+    "why": {
+     "el": "Μην γράφεις 'Je vois rien' σε τυπικό γραπτό λόγο χωρίς 'ne'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'Δεν βλέπω τίποτα' στα γαλλικά;"
+    },
+    "solution": "Je ne vois rien."
+   },
+   "tags": [
+    "negation",
+    "ne_pas"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_006",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "el": "Ενεστώτας ρημάτων σε -er"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε -er όπως parler (μιλώ) κλίνονται με σταθερές καταλήξεις και υποχρεωτικό υποκείμενο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε μιλώ, μιλάς, μιλάει. Στα γαλλικά το πρώτο πρόσωπο χρειάζεται je (εγώ): Je parle français (Μιλώ γαλλικά). Οι καταλήξεις για parler (μιλώ) είναι -e, -es, -e, -ons, -ez, -ent. Η προφορά συχνά είναι ίδια, γι' αυτό το υποκείμενο είναι απαραίτητο. Το ίδιο μοτίβο ακολουθούν travailler (δουλεύω) και étudier (μελετώ).\n\nΚλίση του parler:\n- je | parle\n- tu | parles\n- il/elle/on | parle\n- nous | parlons\n- vous | parlez\n- ils/elles | parlent"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά οι καταλήξεις ακούγονται· στα γαλλικά τα -er ρήματα ακούγονται ίδια σε je/tu/il αλλά γράφονται διαφορετικά."
+   },
+   "examples": [
+    {
+     "l1": "Μιλάω γαλλικά.",
+     "l2": "Je parle français.",
+     "hint": {
+      "el": "πρώτο ενικό: parle"
+     }
+    },
+    {
+     "l1": "Δουλεύω κάθε μέρα.",
+     "l2": "Je travaille chaque jour.",
+     "hint": {
+      "el": "ρήμα σε -er: travailler"
+     }
+    },
+    {
+     "l1": "Μελετάμε στο σπίτι.",
+     "l2": "Nous étudions à la maison.",
+     "hint": {
+      "el": "πληθυντικός: étudions"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / p / a / r / l / e / s",
+    "correct": "J / e /   / p / a / r / l / e",
+    "why": {
+     "el": "Μην γράφεις 'Je parles' στο πρώτο ενικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς κλίνεται το parler στο vous;"
+    },
+    "solution": "vous parlez"
+   },
+   "tags": [
+    "present",
+    "er_verben",
+    "endungen"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_007",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "el": "Ενεστώτας ρημάτων σε -ir"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε -ir όπως finir (τελειώνω) έχουν καταλήξεις -is, -is, -it, -issons, -issez, -issent."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε τελειώνω, τελειώνεις, τελειώνει. Στα γαλλικά το finir (τελειώνω) απαιτεί υποκείμενο: Je finis le travail (Τελειώνω τη δουλειά). Το πληθυντικό δείχνει καθαρά τη διαφορά: nous finissons (τελειώνουμε), vous finissez (τελειώνετε). Άλλα κοινά ρήματα είναι choisir (επιλέγω) και réussir (πετυχαίνω). Η κατάληξη -ent στον πληθυντικό συχνά δεν προφέρεται.\n\nΚλίση του finir:\n- je | finis\n- tu | finis\n- il/elle/on | finit\n- nous | finissons\n- vous | finissez\n- ils/elles | finissent"
+   },
+   "contrast": {
+    "el": "Τα -ir ρήματα παίρνουν στον πληθυντικό -issons/-issez, κάτι που δεν υπάρχει στα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Τελειώνω τη δουλειά.",
+     "l2": "Je finis le travail.",
+     "hint": {
+      "el": "πρώτο ενικό: finis"
+     }
+    },
+    {
+     "l1": "Επιλέγω ένα βιβλίο.",
+     "l2": "Je choisis un livre.",
+     "hint": {
+      "el": "ρήμα σε -ir: choisis"
+     }
+    },
+    {
+     "l1": "Τελειώνουμε στις έξι.",
+     "l2": "Nous finissons à six heures.",
+     "hint": {
+      "el": "πληθυντικός: finissons"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / f / i / n / i",
+    "correct": "J / e /   / f / i / n / i / s",
+    "why": {
+     "el": "Μην λες 'Je fini' χωρίς τελικό 's'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια κατάληξη έχει το finir με nous;"
+    },
+    "solution": "nous finissons"
+   },
+   "tags": [
+    "present",
+    "ir_verben",
+    "issons"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_008",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "el": "Ενεστώτας ρημάτων σε -re"
+   },
+   "summary": {
+    "el": "Τα ρήματα σε -re όπως attendre (περιμένω) έχουν καταλήξεις όπως -s, -s, -, -ons, -ez, -ent."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Περιμένω το λεωφορείο. Στα γαλλικά το attendre (περιμένω) κλίνεται: J'attends le bus (Περιμένω το λεωφορείο), με υποχρεωτικό υποκείμενο. Το τρίτο ενικό είναι il attend (αυτό περιμένει). Κοινά ρήματα είναι vendre (πουλώ) και entendre (ακούω). Στα ελληνικά δεν υπάρχει αντίστοιχη ομάδα καταλήξεων, οπότε απομνημόνευσε το μοτίβο με το υποκείμενο.\n\nΚλίση του attendre:\n- je | attends\n- tu | attends\n- il/elle/on | attend\n- nous | attendons\n- vous | attendez\n- ils/elles | attendent"
+   },
+   "contrast": {
+    "el": "Τα -re ρήματα χάνουν το -re και προσθέτουν -s/-t: il attend."
+   },
+   "examples": [
+    {
+     "l1": "Περιμένω το λεωφορείο.",
+     "l2": "J'attends le bus.",
+     "hint": {
+      "el": "πρώτο ενικό: attends"
+     }
+    },
+    {
+     "l1": "Πουλάω το αυτοκίνητο.",
+     "l2": "Je vends la voiture.",
+     "hint": {
+      "el": "ρήμα σε -re: vends"
+     }
+    },
+    {
+     "l1": "Ακούω τον πατέρα μου.",
+     "l2": "J'entends mon père.",
+     "hint": {
+      "el": "άμεσο αντικείμενο: mon père"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / ' / a / t / t / e / n / d / e /   / l / e /   / b / u / s",
+    "correct": "J / ' / a / t / t / e / n / d / s /   / l / e /   / b / u / s / .",
+    "why": {
+     "el": "Μην λες 'J'attende le bus' στο παρόν."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'αυτός περιμένει' με το attendre;"
+    },
+    "solution": "il attend"
+   },
+   "tags": [
+    "present",
+    "re_verben"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_009",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "el": "Συχνά ανώμαλα ρήματα"
+   },
+   "summary": {
+    "el": "Τα venir (έρχομαι), partir (φεύγω) και dormir (κομάμαι) έχουν ανώμαλες μορφές στον ενικό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε έρχομαι, φεύγω, κοιμάμαι. Στα γαλλικά τα venir (έρχομαι), partir (φεύγω) και dormir (κομάμαι) αλλάζουν μορφή: Je viens de Grèce (Έρχομαι από την Ελλάδα), Je pars à huit heures (Φεύγω στις οκτώ), Je dors à onze heures (Κομάμαι στις έντεκα). Στον πληθυντικό έχουμε nous venons (ερχόμαστε), nous partons (φεύγουμε), nous dormons (κομόμαστε). Μην τα μεταφράζεις λέξη προς λέξη.\n\nΣυχνά ανώμαλα ρήματα:\n- je | viens | pars | dors\n- tu | viens | pars | dors\n- il/elle/on | vient | part | dort\n- nous | venons | partons | dormons\n- vous | venez | partez | dormez\n- ils/elles | viennent | partent | dorment"
+   },
+   "contrast": {
+    "el": "Όπως και στα ελληνικά, υπάρχουν ανώμαλα ρήματα· στα γαλλικά πρέπει να μάθουμε τους τύπους (venir → je viens)."
+   },
+   "examples": [
+    {
+     "l1": "Έρχομαι από την Ελλάδα.",
+     "l2": "Je viens de Grèce.",
+     "hint": {
+      "el": "προέλευση: de Grèce"
+     }
+    },
+    {
+     "l1": "Φεύγω στις οκτώ.",
+     "l2": "Je pars à huit heures.",
+     "hint": {
+      "el": "ώρα: à huit heures"
+     }
+    },
+    {
+     "l1": "Κομάμαι στις έντεκα.",
+     "l2": "Je dors à onze heures.",
+     "hint": {
+      "el": "ρήμα: dormir"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / v / e / n / e",
+    "correct": "J / e /   / v / i / e / n / s",
+    "why": {
+     "el": "Μην λες 'Je vene' αντί 'Je viens'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'φεύγουμε' με το partir;"
+    },
+    "solution": "nous partons"
+   },
+   "tags": [
+    "present",
+    "irregular"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_011",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 50,
+   "title": {
+    "el": "Αυτοπαθή ρήματα"
+   },
+   "summary": {
+    "el": "Τα αυτοπαθή ρήματα χρησιμοποιούν αντικαταστάσεις πριν από το ρήμα."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε πλένομαι και με λένε Άννα. Στα γαλλικά το αυτοπαθές δείχνεται με αντωνυμία: Je me lave (Πλένομαι), Je m'appelle Ana (Με λένε Άννα). Στον πληθυντικό λέμε Nous nous levons (Σηκωνόμαστε). Η αντωνυμία μπαίνει πριν από το ρήμα, όπως συχνά και στα ελληνικά, αλλά είναι υποχρεωτική. Στα παραδείγματα βλέπεις την έκπτωση: je me (εγώ με), je m' (εγώ μ').\n\nΚλίση του se laver:\n- je | me lave\n- tu | te laves\n- il/elle/on | se lave\n- nous | nous lavons\n- vous | vous lavez\n- ils/elles | se lavent"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν μέση φωνή· τα γαλλικά χρησιμοποιούν αντωνυμία me/te/se πριν το ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Πλένομαι.",
+     "l2": "Je me lave.",
+     "hint": {
+      "el": "αντωνυμία πριν: me lave"
+     }
+    },
+    {
+     "l1": "Με λένε Άννα.",
+     "l2": "Je m'appelle Ana.",
+     "hint": {
+      "el": "έκπτωση: m'appelle"
+     }
+    },
+    {
+     "l1": "Σηκωνόμαστε στις επτά.",
+     "l2": "Nous nous levons à sept heures.",
+     "hint": {
+      "el": "πληθυντικός: nous levons"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / l / a / v / e /   / ( / γ / ι / α /   / τ / ο / ν /   / ε / α / υ / τ / ό /   / μ / ο / υ / )",
+    "correct": "J / e /   / m / e /   / l / a / v / e",
+    "why": {
+     "el": "Μην λες 'Je lave' για το πλένομαι."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'με λένε Άννα' με αυτοπαθές ρήμα;"
+    },
+    "solution": "Je m'appelle Anna."
+   },
+   "tags": [
+    "reflexiv",
+    "pronomen"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_012",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 60,
+   "title": {
+    "el": "Προστακτική"
+   },
+   "summary": {
+    "el": "Η προστακτική έχει τρία πρόσωπα, χωρίς υποκείμενο, και η άρνηση χρησιμοποιεί ne ... pas."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Μίλα! ή Μην τρως. Στα γαλλικά η προστακτική χρησιμοποιεί μόνο τα πρόσωπα tu, nous, vous, χωρίς υποκείμενο: Parle (Μίλα), Partons (Ας φύγουμε), Parlez (Μιλήστε). Η άρνηση είναι Ne parle pas (Μην μιλάς), Ne mange pas (Μην τρως). Σε αυτοπαθή ρήματα η αντωνυμία αλλάζει θέση: Lève-toi (Σήκω), αλλά στην άρνηση λέμε ne te lève pas (μην σηκώνεσαι). Για ευγένεια προτιμάμε το vous: Parlez lentement, s'il vous plaît (Μιλήστε αργά, παρακαλώ).\n\nΤύποι προστακτικής:\n- affirmatif, tu | parle\n- affirmatif, nous | parlons\n- affirmatif, vous | parlez\n- négatif, tu | ne parle pas\n- négatif, nous | ne parlons pas\n- négatif, vous | ne parlez pas\n- affirmatif, tu (αυτοπαθές) | lève-toi\n- négatif, tu (αυτοπαθές) | ne te lève pas"
+   },
+   "contrast": {
+    "el": "Η ελληνική προστακτική έχει δικούς τύπους· η γαλλική είναι χωρίς υποκείμενο και αρνείται με ne … pas γύρω από το ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Μίλα!",
+     "l2": "Parle !",
+     "hint": {
+      "el": "χωρίς υποκείμενο: parle"
+     }
+    },
+    {
+     "l1": "Ας φύγουμε.",
+     "l2": "Partons !",
+     "hint": {
+      "el": "πληθυντικός: partons"
+     }
+    },
+    {
+     "l1": "Μην τρως.",
+     "l2": "Ne mange pas.",
+     "hint": {
+      "el": "άρνηση: ne mange pas"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "T / u /   / p / a / r / l / e /   / !",
+    "correct": "P / a / r / l / e /   / !",
+    "why": {
+     "el": "Μην βάζεις υποκείμενο: 'Tu parle !' είναι λάθος στην προστακτική."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς σχηματίζεται η αρνητική προστακτική με το parler;"
+    },
+    "solution": "Ne parle pas !"
+   },
+   "tags": [
+    "imperativ",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_013",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 70,
+   "title": {
+    "el": "Άμεσος μέλλοντας"
+   },
+   "summary": {
+    "el": "Ο άμεσος μέλλοντας γίνεται με το aller στον ενεστώτα και απαρέμφατο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Θα δουλέψω με το θα. Στα γαλλικά χρησιμοποιούμε το aller (πηγαίνω) συν απαρέμφατο: Je vais travailler (Θα δουλέψω). Το σχήμα είναι υποχρεωτικό με υποκείμενο: Tu vas étudier (Θα μελετήσεις), Ils vont partir (Θα φύγουν). Για προγραμματισμένες ενέργειες μπορεί να χρησιμοποιηθεί και ο απλός μέλλοντας, αλλά στο Α1 ο κοντινός μέλλοντας είναι πιο συχνός. Μην βάζεις να ανάμεσα στα δύο ρήματα.\n\nΆμεσος μέλλοντας με το aller:\n- je | vais travailler\n- tu | vas travailler\n- il/elle/on | va travailler\n- nous | allons travailler\n- vous | allez travailler\n- ils/elles | vont travailler"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά δηλώνουν μέλλοντα με «θα»· τα γαλλικά με aller + απαρέμφατο."
+   },
+   "examples": [
+    {
+     "l1": "Θα δουλέψω.",
+     "l2": "Je vais travailler.",
+     "hint": {
+      "el": "aller + infinitif: travailler"
+     }
+    },
+    {
+     "l1": "Θα μελετήσεις;",
+     "l2": "Tu vas étudier ?",
+     "hint": {
+      "el": "ερώτηση: vas étudier"
+     }
+    },
+    {
+     "l1": "Θα φύγουν αύριο.",
+     "l2": "Ils vont partir demain.",
+     "hint": {
+      "el": "πληθυντικός: vont partir"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / v / a / i / s /   / é / t / u / d / i / e",
+    "correct": "J / e /   / v / a / i / s /   / é / t / u / d / i / e / r",
+    "why": {
+     "el": "Μην λες 'Je vais étudie' αντί 'Je vais étudier'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'Θα φάμε' με το aller;"
+    },
+    "solution": "Nous allons manger."
+   },
+   "tags": [
+    "futur_proche",
+    "aller"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "el": "Οριστικό άρθρο και γένος"
+   },
+   "summary": {
+    "el": "Το οριστικό άρθρο έχει μορφές le, la, l', les και συμφωνεί με γένος και αριθμό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά έχουμε τρία γένη και κλίνουμε το άρθρο: ο, τον, του. Στα γαλλικά δεν υπάρχουν πτώσεις. Υπάρχουν δύο γένη: le (αρσενικό), la (θηλυκό), l' (πριν από φωνήεν), les (πληθυντικό). Το βιβλίο είναι le livre (το βιβλίο), το σπίτι είναι la maison (το σπίτι). Το γένος πρέπει να μαθαίνεται μαζί με το ουσιαστικό.\n\nΟριστικό άρθρο:\n- αρσενικό ενικός | le | le livre\n- θηλυκό ενικός | la | la maison\n- φωνήεν ενικός | l' | l'école\n- πληθυντικός | les | les livres"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν τρία γένη· τα γαλλικά δύο, και το γένος δεν συμπίπτει με το ελληνικό."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο είναι εδώ.",
+     "l2": "Le livre est ici.",
+     "hint": {
+      "el": "άρθρο: le"
+     }
+    },
+    {
+     "l1": "Το σπίτι είναι μεγάλο.",
+     "l2": "La maison est grande.",
+     "hint": {
+      "el": "άρθρο: la"
+     }
+    },
+    {
+     "l1": "Τα βιβλία είναι πάνω στο τραπέζι.",
+     "l2": "Les livres sont sur la table.",
+     "hint": {
+      "el": "πληθυντικός: les"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / e /   / m / a / i / s / o / n",
+    "correct": "l / a /   / m / a / i / s / o / n",
+    "why": {
+     "el": "Μην λες 'le maison', γιατί maison είναι θηλυκό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο άρθρο ταιριάζει στο 'livre';"
+    },
+    "solution": "le livre"
+   },
+   "tags": [
+    "artikel",
+    "genus"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "el": "Αόριστο άρθρο"
+   },
+   "summary": {
+    "el": "Το αόριστο άρθρο είναι un, une, des και συμφωνεί με γένος και αριθμό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε ένα βιβλίο, μια γυναίκα, κάποια παιδιά. Στα γαλλικά το un (ένα αρσενικό), une (ένα θηλυκό) και des (κάποια/πολλά στον πληθυντικό) δείχνουν αόριστο αριθμό. Λέμε un livre (ένα βιβλίο), une femme (μια γυναίκα), des enfants (παιδιά). Στην άρνηση το άρθρο γίνεται συχνά pas de: Je n'ai pas d'enfants (Δεν έχω παιδιά).\n\nΑόριστο άρθρο:\n- αρσενικό ενικός | un | un livre\n- θηλυκό ενικός | une | une femme\n- πληθυντικός | des | des enfants"
+   },
+   "contrast": {
+    "el": "Το αόριστο άρθρο στα γαλλικά είναι un/une κατά γένος, ενώ στα ελληνικά ένας/μία/ένα."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα βιβλίο.",
+     "l2": "J'ai un livre.",
+     "hint": {
+      "el": "αρσενικό: un"
+     }
+    },
+    {
+     "l1": "Αυτή είναι μια γυναίκα.",
+     "l2": "C'est une femme.",
+     "hint": {
+      "el": "θηλυκό: une"
+     }
+    },
+    {
+     "l1": "Υπάρχουν παιδιά στον κήπο.",
+     "l2": "Il y a des enfants dans le jardin.",
+     "hint": {
+      "el": "πληθυντικός: des"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "u / n /   / f / e / m / m / e",
+    "correct": "u / n / e /   / f / e / m / m / e",
+    "why": {
+     "el": "Μην λες 'un femme' αντί 'une femme'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο αόριστο άρθρο χρησιμοποιούμε με θηλυκό ουσιαστικό;"
+    },
+    "solution": "une femme"
+   },
+   "tags": [
+    "artikel",
+    "un_une"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "el": "Μερικό άρθρο"
+   },
+   "summary": {
+    "el": "Το μερικό άρθρο du, de la, de l', des δείχνει απροσδιόριστη ποσότητα."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά συχνά λέμε Θέλω ψωμί χωρίς άρθρο. Στα γαλλικά για μη μετρήσιμα πράγματα χρησιμοποιούμε μερικό άρθρο: du (αρσενικό), de la (θηλυκό), de l' (πριν από φωνήεν). Λέμε Je mange du pain (Τρώω ψωμί), J'écoute de la musique (Ακούω μουσική), Il y a de l'eau (Υπάρχει νερό). Στην άρνηση γίνεται pas de.\n\nΜερικό άρθρο:\n- αρσενικό | du | du pain\n- θηλυκό | de la | de la musique\n- φωνήεν | de l' | de l'eau\n- πληθυντικός | des | des légumes"
+   },
+   "contrast": {
+    "el": "Το μερικό άρθρο du/de la για μη μετρήσιμα δεν υπάρχει στα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Θέλω ψωμί.",
+     "l2": "Je veux du pain.",
+     "hint": {
+      "el": "μερικό: du pain"
+     }
+    },
+    {
+     "l1": "Ακούω μουσική.",
+     "l2": "J'écoute de la musique.",
+     "hint": {
+      "el": "θηλυκό: de la musique"
+     }
+    },
+    {
+     "l1": "Υπάρχει νερό.",
+     "l2": "Il y a de l'eau.",
+     "hint": {
+      "el": "έκπτωση: de l'eau"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / m / a / n / g / e /   / p / a / i / n",
+    "correct": "J / e /   / m / a / n / g / e /   / d / u /   / p / a / i / n / .",
+    "why": {
+     "el": "Μην λες 'Je mange pain' χωρίς μερικό άρθρο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'ακούω μουσική' με μερικό άρθρο;"
+    },
+    "solution": "J'écoute de la musique."
+   },
+   "tags": [
+    "teilungsartikel",
+    "du_de_la"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_004",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 40,
+   "title": {
+    "el": "Συμπυκνωμένα άρθρα"
+   },
+   "summary": {
+    "el": "Το à και το de ενώνονται με le και les σε au, aux, du, des."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε στον κινηματογράφο ή του καθηγητή με μία λέξη ή πτώση. Στα γαλλικά το à (σε) με le γίνεται au (στον), με les γίνεται aux (στους). Το de (από/του) με le γίνεται du (του), με les γίνεται des (των). Έτσι λέμε Je vais au cinéma (Πηγαίνω στον κινηματογράφο) και le livre du professeur (το βιβλίο του καθηγητή). Δεν λέμε à le.\n\nΣυμπυκνωμένα άρθρα:\n- à + le | au | au cinéma\n- à + les | aux | aux amis\n- de + le | du | du professeur\n- de + les | des | des chambres"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά δεν ενώνουν πρόθεση και άρθρο· τα γαλλικά à + le → au, de + le → du."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στον κινηματογράφο.",
+     "l2": "Je vais au cinéma.",
+     "hint": {
+      "el": "à + le: au"
+     }
+    },
+    {
+     "l1": "Μιλάω στους φίλους.",
+     "l2": "Je parle aux amis.",
+     "hint": {
+      "el": "à + les: aux"
+     }
+    },
+    {
+     "l1": "Το βιβλίο του καθηγητή είναι εδώ.",
+     "l2": "Le livre du professeur est ici.",
+     "hint": {
+      "el": "de + le: du"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "à /   / l / e /   / c / i / n / é / m / a",
+    "correct": "a / u /   / c / i / n / é / m / a",
+    "why": {
+     "el": "Μην λες 'à le cinéma'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Τι δίνει το à συν το le;"
+    },
+    "solution": "au cinéma"
+   },
+   "tags": [
+    "kontraktion",
+    "au_du"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_005",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 50,
+   "title": {
+    "el": "Έκπτωση με απόστροφο"
+   },
+   "summary": {
+    "el": "Ορισμένες λέξεις χάνουν το φωνήεν τους πριν από φωνήεν και γράφονται με απόστροφο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά δεν έχουμε υποχρεωτική έκπτωση αυτού του τύπου. Στα γαλλικά το οριστικό άρθρο γίνεται l' (το/η): l'homme (ο άντρας). Το de γίνεται d' (του/της): d'Ana (της Άννας). Το je γίνεται j' (εγώ) πριν από φωνήεν: j'ai (έχω). Το me γίνεται m' (με): je m'appelle (με λένε). Η απόστροφος είναι ορθογραφικά υποχρεωτική. Για κατοχή λέμε le livre de Paul (το βιβλίο του Παύλου), όχι με ξενικό γενικό σίγμα.\n\nΕκπτώσεις:\n- le/la | l' | l'homme\n- de | d' | d'Ana\n- je | j' | j'ai\n- me | m' | je m'appelle\n- si | s' | s'il vous plaît"
+   },
+   "contrast": {
+    "el": "Έκπτωση: le/la γίνονται l' πριν από φωνήεν — δεν υπάρχει αντίστοιχο στα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Ο άντρας είναι εδώ.",
+     "l2": "L'homme est ici.",
+     "hint": {
+      "el": "άρθρο: l'"
+     }
+    },
+    {
+     "l1": "Το βιβλίο της Άννας.",
+     "l2": "Le livre d'Ana.",
+     "hint": {
+      "el": "de: d'"
+     }
+    },
+    {
+     "l1": "Έχω χρόνο.",
+     "l2": "J'ai le temps.",
+     "hint": {
+      "el": "je: j'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / e /   / h / o / m / m / e",
+    "correct": "l / ' / h / o / m / m / e",
+    "why": {
+     "el": "Μην γράφεις 'le homme' χωρίς έκπτωση."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γράφουμε το de πριν από το Ana;"
+    },
+    "solution": "l'homme"
+   },
+   "tags": [
+    "elision",
+    "l"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_006",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 60,
+   "title": {
+    "el": "Γένος ουσιαστικών"
+   },
+   "summary": {
+    "el": "Τα γαλλικά έχουν αρσενικό και θηλυκό, χωρίς ουδέτερο, και το γένος μαθαίνεται με το άρθρο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά έχουμε αρσενικό, θηλυκό και ουδέτερο: ο άντρας, η γυναίκα, το βιβλίο. Στα γαλλικά δεν υπάρχει ουδέτερο: le pain (το ψωμί) είναι αρσενικό, la ville (η πόλη) είναι θηλυκό, l'école (το σχολείο) είναι επίσης θηλυκό. Ορισμένες καταλήξεις βοηθούν, αλλά το άρθρο είναι το πιο σίγουρο στήριγμα. Το γένος επηρεάζει άρθρο, επίθετο και μερικές αντωνυμίες.\n\nΓένος ουσιαστικών:\n- αρσενικό | le pain | το ψωμί\n- αρσενικό | le livre | το βιβλίο\n- θηλυκό | la maison | το σπίτι\n- θηλυκό | l'école | το σχολείο"
+   },
+   "contrast": {
+    "el": "Το γένος δεν μεταφέρεται από τα ελληνικά· πρέπει να μαθαίνεται με το άρθρο (l'école είναι θηλυκό)."
+   },
+   "examples": [
+    {
+     "l1": "Το ψωμί είναι φρέσκο.",
+     "l2": "Le pain est frais.",
+     "hint": {
+      "el": "αρσενικό: le pain"
+     }
+    },
+    {
+     "l1": "Η πόλη είναι όμορφη.",
+     "l2": "La ville est belle.",
+     "hint": {
+      "el": "θηλυκό: la ville"
+     }
+    },
+    {
+     "l1": "Το σχολείο είναι κοντά.",
+     "l2": "L'école est près.",
+     "hint": {
+      "el": "θηλυκό: l'école"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / e /   / m / a / i / s / o / n",
+    "correct": "l / a /   / m / a / i / s / o / n",
+    "why": {
+     "el": "Μην θεωρείς ότι το γένος είναι ίδιο με το ελληνικό: 'le maison' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο γένος έχει το 'école';"
+    },
+    "solution": "l'école (θηλυκό)"
+   },
+   "tags": [
+    "genus",
+    "nomen"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_007",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 70,
+   "title": {
+    "el": "Πληθυντικός αριθμός"
+   },
+   "summary": {
+    "el": "Ο πληθυντικός σχηματίζεται συνήθως με -s, αλλά ορισμένα ουσιαστικά έχουν -x ή -aux."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά ο πληθυντικός αλλάζει συχνά την κατάληξη και τον τόνο. Στα γαλλικά προσθέτουμε συνήθως -s: le livre (το βιβλίο) γίνεται les livres (τα βιβλία). Το -s δεν προφέρεται πάντα, γι' αυτό το άρθρο les (τα) είναι σημαντικό. Λέμε l'enfant (το παιδί) και les enfants (τα παιδιά), l'animal (το ζώο) και les animaux (τα ζώα). Για ποσότητα, το chaque (κάθε) μένει στον ενικό: chaque jour (κάθε μέρα), ενώ το tout (όλος) συμφωνεί: tous les jours (κάθε μέρα/όλες τις μέρες).\n\nΠληθυντικός:\n- le livre | les livres | συνήθως -s\n- l'enfant | les enfants | -s\n- l'animal | les animaux | -aux\n- le bateau | les bateaux | -eaux\n- ποσότητα | chaque jour / tous les jours | chaque με ενικό"
+   },
+   "contrast": {
+    "el": "Ο γαλλικός πληθυντικός είναι συνήθως -s, αλλά υπάρχουν ανώμαλοι τύποι (animal → animaux) και το άρθρο αλλάζει."
+   },
+   "examples": [
+    {
+     "l1": "Τα βιβλία είναι εδώ.",
+     "l2": "Les livres sont ici.",
+     "hint": {
+      "el": "πληθυντικός: les"
+     }
+    },
+    {
+     "l1": "Τα παιδιά παίζουν.",
+     "l2": "Les enfants jouent.",
+     "hint": {
+      "el": "-s: enfants"
+     }
+    },
+    {
+     "l1": "Τα ζώα είναι στο πάρκο.",
+     "l2": "Les animaux sont dans le parc.",
+     "hint": {
+      "el": "-aux: animaux"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / e / s /   / l / i / v / r / e",
+    "correct": "l / e / s /   / l / i / v / r / e / s",
+    "why": {
+     "el": "Μην γράφεις 'les livre' χωρίς -s."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γίνεται το 'animal' στον πληθυντικό;"
+    },
+    "solution": "les animaux"
+   },
+   "tags": [
+    "plural",
+    "les",
+    "irregular"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_008",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "el": "Προσωπικές αντωνυμίες και ευγένεια"
+   },
+   "summary": {
+    "el": "Οι υποχρεωτικές προσωπικές αντωνυμίες είναι je, tu, il/elle/on, nous, vous, ils/elles."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά μπορούμε να πούμε Μένω χωρίς εγώ. Στα γαλλικά το υποκείμενο είναι υποχρεωτικό: Je vis à Berlin (Μένω στο Βερολίνο). Για έναν φίλο λέμε tu (εσύ): Tu parles grec ? (Μιλάς ελληνικά;). Για ευγένεια ή πολλά πρόσωπα λέμε vous (εσείς): Vous êtes français ? (Είστε Γάλλος;), Vous êtes grecs ? (Είστε Έλληνες;). Οι τονισμένες μορφές όπως moi (εγώ) δίνουν έμφαση: Moi, je travaille (Εγώ δουλεύω).\n\nΠροσωπικές αντωνυμίες:\n- πρώτο ενικό | je | Je parle grec.\n- δεύτερο ενικό | tu | Tu parles grec ?\n- τρίτο ενικό | il/elle/on | Il travaille.\n- πρώτο πληθυντικό | nous | Nous parlons.\n- δεύτερο πληθυντικό/ευγένεια | vous | Vous parlez français ?\n- τρίτο πληθυντικό | ils/elles | Elles travaillent.\n- τονισμένες αντωνυμίες | moi / toi / lui / elle / nous / vous / eux / elles | avec moi, pour toi, chez moi, c'est moi, c'est toi"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν πληθυντικό ευγενείας· τα γαλλικά χρησιμοποιούν vous και για πληθυντικό και για ευγένεια."
+   },
+   "examples": [
+    {
+     "l1": "Είσαι Έλληνας;",
+     "l2": "Tu es grec ?",
+     "hint": {
+      "el": "ανεπίσημο: tu"
+     }
+    },
+    {
+     "l1": "Είστε Γάλλος;",
+     "l2": "Vous êtes français ?",
+     "hint": {
+      "el": "ευγένεια: vous"
+     }
+    },
+    {
+     "l1": "Είστε Έλληνες;",
+     "l2": "Vous êtes grecs ?",
+     "hint": {
+      "el": "πληθυντικός: vous"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "V / o / u / s /   / e / s /   / g / r / e / c",
+    "correct": "V / o / u / s /   / ê / t / e / s /   / g / r / e / c / .",
+    "why": {
+     "el": "Μην λες 'Vous es grec' στο ευγενικό ή πληθυντικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε χρησιμοποιούμε το vous αντί για το tu;"
+    },
+    "solution": "vous (πληθυντικός ή ευγένεια)"
+   },
+   "tags": [
+    "pronomen",
+    "vous",
+    "hoeflichkeit"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_009",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "el": "Αντωνυμίες άμεσου αντικειμένου"
+   },
+   "summary": {
+    "el": "Οι αντωνυμίες me, te, le, la, l', nous, vous, les αντικαθιστούν το άμεσο αντικείμενο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Τον βλέπω και το αντικείμενο μπορεί να δείχνει πρόσωπο. Στα γαλλικά δεν υπάρχει προσωπικό a: Je vois Ana (Βλέπω την Άννα). Οι αντωνυμίες μπαίνουν πριν από το ρήμα: Je te vois (Σε βλέπω), Je le vois (Τον βλέπω), Je la vois (Την βλέπω). Πριν από φωνήεν γίνεται l' ή m': Il m'appelle (Αυτός με φωνάζει). Στον πληθυντικό λέμε Je les vois (Τους βλέπω).\n\nΆμεσο αντικείμενο:\n- me/m' | πρώτο ενικό αντικείμενο | Il m'appelle.\n- te | δεύτερο ενικό αντικείμενο | Je te vois.\n- le | αρσενικό ενικό αντικείμενο | Je le vois.\n- la | θηλυκό ενικό αντικείμενο | Je la vois.\n- nous | πρώτο πληθυντικό αντικείμενο | Il nous voit.\n- vous | δεύτερο πληθυντικό αντικείμενο | Je vous vois.\n- les | πληθυντικό αντικείμενο | Je les vois."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν την αντωνυμία μετά το ρήμα· τα γαλλικά πριν (le/la/les)."
+   },
+   "examples": [
+    {
+     "l1": "Βλέπω τον Παύλο.",
+     "l2": "Je le vois.",
+     "hint": {
+      "el": "αρσενικό: le"
+     }
+    },
+    {
+     "l1": "Βλέπω την Άννα.",
+     "l2": "Je vois Ana.",
+     "hint": {
+      "el": "χωρίς προσωπικό a: Ana"
+     }
+    },
+    {
+     "l1": "Αυτός με φωνάζει.",
+     "l2": "Il m'appelle.",
+     "hint": {
+      "el": "έκπτωση: m'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / v / o / i / s /   / à /   / A / n / a",
+    "correct": "J / e /   / v / o / i / s /   / A / n / a / .",
+    "why": {
+     "el": "Μην λες 'Je vois à Ana'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει η αντωνυμία άμεσου αντικειμένου;"
+    },
+    "solution": "Je la vois."
+   },
+   "tags": [
+    "objektpronomen",
+    "stellung"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_010",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "el": "Αντωνυμίες έμμεσου αντικειμένου"
+   },
+   "summary": {
+    "el": "Οι αντωνυμίες me, te, lui, nous, vous, leur αντικαθιστούν πρόσωπα με à."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Του δίνω το βιβλίο. Στα γαλλικά το έμμεσο αντικείμενο για πρόσωπα αντικαθίσταται από me (μου), te (σου), lui (του/της), nous (μας), vous (σας), leur (τους). Λέμε Je lui donne le livre (Του δίνω το βιβλίο) και Je leur écris (Τους γράφω). Οι αντωνυμίες μπαίνουν πριν από το ρήμα. Για πράγματα δεν χρησιμοποιούμε τον ίδιο τύπο με αυτόν τον τρόπο.\n\nΈμμεσο αντικείμενο:\n- me | σε μένα | Il me parle.\n- te | σε σένα | Je te parle.\n- lui | σε αυτόν/αυτήν | Je lui donne le livre.\n- nous | σε εμάς | Il nous parle.\n- vous | σε εσάς | Je vous parle.\n- leur | σε αυτούς/αυτές | Je leur écris."
+   },
+   "contrast": {
+    "el": "Τα έμμεσα αντικείμενα είναι lui (ενικός) και leur (πληθυντικός), πριν το ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Δίνω το βιβλίο στον Παύλο.",
+     "l2": "Je lui donne le livre.",
+     "hint": {
+      "el": "έμμεσο: lui"
+     }
+    },
+    {
+     "l1": "Τους γράφω.",
+     "l2": "Je leur écris.",
+     "hint": {
+      "el": "πληθυντικό: leur"
+     }
+    },
+    {
+     "l1": "Αυτός μου μιλάει.",
+     "l2": "Il me parle.",
+     "hint": {
+      "el": "πρώτο ενικό: me"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / d / o / n / n / e /   / l / e /   / l / i / v / r / e /   / à /   / l / u / i",
+    "correct": "J / e /   / l / u / i /   / d / o / n / n / e /   / l / e /   / l / i / v / r / e / .",
+    "why": {
+     "el": "Μην λες 'Je donne le livre à lui' αντί για την κανονική αντωνυμία."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια αντωνυμία χρησιμοποιούμε για 'τους' σε έμμεσο αντικείμενο;"
+    },
+    "solution": "leur"
+   },
+   "tags": [
+    "objektpronomen",
+    "lui_leur"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_011",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 40,
+   "title": {
+    "el": "Κτητικά επιθετικά"
+   },
+   "summary": {
+    "el": "Τα κτητικά mon, ma, mes κ.λπ. μπαίνουν πριν από το ουσιαστικό και συμφωνούν με αυτό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε το βιβλίο μου, με το κτητικό μετά το ουσιαστικό. Στα γαλλικά το κτητικό μπαίνει πριν: mon livre (το βιβλίο μου). Συμφωνεί με το αντικείμενο, όχι μόνο με τον κάτοχο: ma maison (το σπίτι μου), mes livres (τα βιβλία μου). Για ευγένεια χρησιμοποιούμε votre (σας): votre livre (το βιβλίο σας). Δεν βάζουμε παράλληλα οριστικό άρθρο.\n\nΚτητικά επιθετικά:\n- je | mon / ma / mes | mon livre\n- tu | ton / ta / tes | ta sœur\n- il/elle | son / sa / ses | sa maison\n- nous | notre / nos | notre famille\n- vous | votre / vos | votre livre\n- ils/elles | leur / leurs | leurs enfants"
+   },
+   "contrast": {
+    "el": "Τα γαλλικά κτητικά συμφωνούν με το ουσιαστικό, όχι με τον κάτοχο (mon livre, ma maison)."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο μου είναι εδώ.",
+     "l2": "Mon livre est ici.",
+     "hint": {
+      "el": "αρσενικό: mon"
+     }
+    },
+    {
+     "l1": "Η αδελφή σου είναι γιατρός.",
+     "l2": "Ta sœur est médecin.",
+     "hint": {
+      "el": "θηλυκό: ta"
+     }
+    },
+    {
+     "l1": "Τα παιδιά τους παίζουν.",
+     "l2": "Leurs enfants jouent.",
+     "hint": {
+      "el": "πληθυντικός: leurs"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "m / a /   / l / i / v / r / e",
+    "correct": "m / o / n /   / l / i / v / r / e",
+    "why": {
+     "el": "Μην λες 'ma livre', γιατί livre είναι αρσενικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'το σπίτι μου' αν το maison είναι θηλυκό;"
+    },
+    "solution": "ma maison"
+   },
+   "tags": [
+    "possessiv",
+    "kongruenz"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_012",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 50,
+   "title": {
+    "el": "Δεικτικά επιθετικά"
+   },
+   "summary": {
+    "el": "Τα ce, cet, cette, ces δείχνουν πράγματα και πρόσωπα, με -ci και -là για απόσταση."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά έχουμε αυτός και εκείνος. Στα γαλλικά χρησιμοποιούμε ce (αρσενικό), cet (πριν από φωνήεν), cette (θηλυκό), ces (πληθυντικό): ce livre (αυτό το βιβλίο), cet homme (αυτός ο άντρας), cette femme (αυτή η γυναίκα), ces enfants (αυτά τα παιδιά). Για σαφήνεια προσθέτουμε -ci (εδώ) ή -là (εκεί): ce livre-ci (αυτό εδώ), ce livre-là (αυτό εκεί).\n\nΔεικτικά επιθετικά:\n- αρσενικό | ce | ce livre\n- αρσενικό πριν από φωνήεν | cet | cet homme\n- θηλυκό | cette | cette femme\n- πληθυντικός | ces | ces enfants\n- απόσταση | -ci / -là | ce livre-ci / ce livre-là"
+   },
+   "contrast": {
+    "el": "Τα δεικτικά είναι ce/cet/cette/ces· το cet χρησιμοποιείται πριν από αρσενικό με φωνήεν."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό το βιβλίο είναι ωραίο.",
+     "l2": "Ce livre est beau.",
+     "hint": {
+      "el": "αρσενικό: ce"
+     }
+    },
+    {
+     "l1": "Αυτή η γυναίκα είναι καθηγήτρια.",
+     "l2": "Cette femme est professeur.",
+     "hint": {
+      "el": "θηλυκό: cette"
+     }
+    },
+    {
+     "l1": "Αυτά τα παιδιά είναι εδώ.",
+     "l2": "Ces enfants sont ici.",
+     "hint": {
+      "el": "πληθυντικός: ces"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "c / e /   / f / e / m / m / e",
+    "correct": "c / e / t / t / e /   / f / e / m / m / e",
+    "why": {
+     "el": "Μην λες 'ce femme' αντί 'cette femme'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή χρησιμοποιούμε πριν από φωνήεν σε αρσενικό ουσιαστικό;"
+    },
+    "solution": "cet homme"
+   },
+   "tags": [
+    "demonstrativ",
+    "cet"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_005",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 60,
+   "title": {
+    "el": "Θέση αντωνυμιών αντικειμένου"
+   },
+   "summary": {
+    "el": "Οι αντωνυμίες αντικειμένου μπαίνουν πριν από το ρήμα, αλλά στην καταφατική προστακτική μπαίνουν μετά με παύλα."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Μου το δίνει με τις αντωνυμίες πριν από το ρήμα. Στα γαλλικά η σειρά είναι παρόμοια σε κανονική πρόταση: Il me le donne (Αυτός μου το δίνει). Στην αρνητική πρόταση μένουν πριν: Il ne me le donne pas (Δεν μου το δίνει). Στην καταφατική προστακτική μπαίνουν μετά με παύλα: Donne-le-moi (Δώσ' το μου), Appelle-moi (Πάρε μου τηλέφωνο), Lève-toi (Σήκω). Μην τις αφήνεις μετά το ρήμα σε κανονική πρόταση.\n\nΘέση αντωνυμιών:\n- κανονική πρόταση | αντωνυμία + ρήμα | Il me le donne.\n- άρνηση | ne + αντωνυμία + ρήμα + pas | Il ne me le donne pas.\n- καταφατική προστακτική | ρήμα + αντωνυμία | Donne-le-moi.\n- αρνητική προστακτική | ne + ρήμα + pas | Ne me le donne pas."
+   },
+   "contrast": {
+    "el": "Στην κατάφαση οι αντωνυμίες μπαίνουν πριν το ρήμα· στην καταφατική προστακτική μετά, με παύλα."
+   },
+   "examples": [
+    {
+     "l1": "Αυτός μου το δίνει.",
+     "l2": "Il me le donne.",
+     "hint": {
+      "el": "πριν από το ρήμα: me"
+     }
+    },
+    {
+     "l1": "Δώσ' το μου.",
+     "l2": "Donne-le-moi.",
+     "hint": {
+      "el": "προστακτική: Donne-le-moi"
+     }
+    },
+    {
+     "l1": "Μην μου το δίνεις.",
+     "l2": "Ne me le donne pas.",
+     "hint": {
+      "el": "άρνηση: ne"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I / l /   / d / o / n / n / e /   / m / e /   / l / e",
+    "correct": "I / l /   / m / e /   / l / e /   / d / o / n / n / e / .",
+    "why": {
+     "el": "Μην λες 'Il donne me le' σε κανονική πρόταση."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνουν οι αντωνυμίες στην καταφατική προστακτική;"
+    },
+    "solution": "Donne-le-moi."
+   },
+   "tags": [
+    "pronomen",
+    "imperativ",
+    "stellung"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_dec_013",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "el": "Συμφωνία και θέση επιθέτων"
+   },
+   "summary": {
+    "el": "Τα επίθετα συμφωνούν σε γένος και αριθμό και συνήθως μπαίνουν μετά το ουσιαστικό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά το επίθετο κλίνεται και συχνά μπαίνει πριν από το ουσιαστικό: ο καλός άνθρωπος. Στα γαλλικά το επίθετο συμφωνεί: l'homme gentil (ο ευγενικός άντρας), la maison blanche (το άσπρο σπίτι). Πολλά κοινά επίθετα μπαίνουν μετά το ουσιαστικό: une voiture rouge (ένα κόκκινο αυτοκίνητο). Μερικά συχνά επίθετα όπως grand (μεγάλος) και petit (μικρός) μπορούν να μπουν μπροστά: un grand jardin (ένας μεγάλος κήπος). Για ένταση, το très (πολύ) συνοδεύει επίθετο: très grand (πολύ μεγάλος), ενώ το beaucoup (πολύ) συνοδεύει ρήμα ή ουσιαστικό: beaucoup de travail (πολύ δουλειά).\n\nΣυμφωνία επιθέτων:\n- gentil | gentille | gentils/gentilles\n- blanc | blanche | blancs/blanches\n- rouge | rouge | rouges\n- grand | grande | grands/grandes"
+   },
+   "contrast": {
+    "el": "Τα γαλλικά επίθετα συνήθως έπονται και παίρνουν θηλυκό τύπο (blanc → blanche), ενώ στα ελληνικά συμφωνούν με κατάληξη."
+   },
+   "examples": [
+    {
+     "l1": "Ο άντρας είναι ευγενικός.",
+     "l2": "L'homme est gentil.",
+     "hint": {
+      "el": "αρσενικό: gentil"
+     }
+    },
+    {
+     "l1": "Το σπίτι είναι άσπρο.",
+     "l2": "La maison est blanche.",
+     "hint": {
+      "el": "θηλυκό: blanche"
+     }
+    },
+    {
+     "l1": "Έχω ένα κόκκινο αυτοκίνητο.",
+     "l2": "J'ai une voiture rouge.",
+     "hint": {
+      "el": "χρώμα μετά: rouge"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / a /   / m / a / i / s / o / n /   / b / l / a / n / c",
+    "correct": "l / a /   / m / a / i / s / o / n /   / b / l / a / n / c / h / e",
+    "why": {
+     "el": "Μην λες 'la maison blanc' χωρίς θηλυκή κατάληξη."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς συμφωνεί το blanc με το maison;"
+    },
+    "solution": "la maison blanche"
+   },
+   "tags": [
+    "adjektiv",
+    "stellung",
+    "feminnin"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "el": "Προθέσεις τόπου"
+   },
+   "summary": {
+    "el": "Οι προθέσεις à, dans, sur, sous, devant, derrière δείχνουν θέση με διαφορετικές αποχρώσεις."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά χρησιμοποιούμε συχνά το σε: στο σπίτι, πάνω στο τραπέζι. Στα γαλλικά υπάρχουν ειδικές προθέσεις: à (σε γενικό τόπο), dans (μέσα σε), sur (πάνω σε), sous (κάτω από), devant (μπροστά από), derrière (πίσω από). Λέμε Je suis à la maison (Είμαι στο σπίτι) και Le livre est sur la table (Το βιβλίο είναι πάνω στο τραπέζι). Η επιλογή δεν είναι πάντα ίδια με τα ελληνικά.\n\nΠροθέσεις τόπου:\n- à | σε | à la maison\n- dans | μέσα σε | dans le jardin\n- sur | πάνω σε | sur la table\n- sous | κάτω από | sous la table\n- devant | μπροστά από | devant la porte\n- derrière | πίσω από | derrière la maison"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «σε/πάνω»· τα γαλλικά dans (μέσα), sur (πάνω), à (σε σημείο), chez (σε πρόσωπο)."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι στο σπίτι.",
+     "l2": "Je suis à la maison.",
+     "hint": {
+      "el": "γενικός τόπος: à"
+     }
+    },
+    {
+     "l1": "Το βιβλίο είναι πάνω στο τραπέζι.",
+     "l2": "Le livre est sur la table.",
+     "hint": {
+      "el": "πάνω: sur"
+     }
+    },
+    {
+     "l1": "Ο σκύλος είναι κάτω από το τραπέζι.",
+     "l2": "Le chien est sous la table.",
+     "hint": {
+      "el": "κάτω: sous"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / s / u / i / s /   / d / a / n / s /   / l / a /   / m / a / i / s / o / n /   / ( / σ / τ / ο /   / π / ο / ύ /   / ε / ί / σ / α / ι / )",
+    "correct": "J / e /   / s / u / i / s /   / à /   / l / a /   / m / a / i / s / o / n / .",
+    "why": {
+     "el": "Μην χρησιμοποιείς πάντα 'dans' για το σπίτι: 'Je suis dans la maison' δεν είναι η συνήθης απάντηση στο πού είσαι."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση χρησιμοποιούμε για 'πάνω στο τραπέζι';"
+    },
+    "solution": "sur la table"
+   },
+   "tags": [
+    "praepositionen",
+    "ort"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "el": "Η πρόθεση chez"
+   },
+   "summary": {
+    "el": "Το chez (στο σπίτι/στον χώρο κάποιου) αντικαθιστά εκφράσεις όπως στο σπίτι μου ή στον γιατρό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε στο σπίτι μου, στο σπίτι σου, στον γιατρό. Στα γαλλικά χρησιμοποιούμε το chez (στον χώρο/στο σπίτι): chez moi (στο σπίτι μου), chez toi (στο σπίτι σου), chez le médecin (στον γιατρό). Με αντωνυμίες: chez lui (στο σπίτι του), chez eux (στο σπίτι τους). Λέμε Je vais chez le médecin (Πηγαίνω στον γιατρό). Δεν χρησιμοποιούμε à για αυτό το νόημα.\n\nΗ πρόθεση chez:\n- chez moi | στο σπίτι μου | Je suis chez moi.\n- chez toi | στο σπίτι σου | Tu es chez toi.\n- chez lui/elle | στο σπίτι του/της | Il est chez lui.\n- chez nous | στο σπίτι μας | Nous sommes chez nous.\n- chez vous | στο σπίτι σας | Vous êtes chez vous.\n- chez eux/elles | στο σπίτι τους | Ils sont chez eux."
+   },
+   "contrast": {
+    "el": "Το chez (στο σπίτι κάποιου/στον γιατρό) δεν έχει ακριβές αντίστοιχο στα ελληνικά."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι στο σπίτι μου.",
+     "l2": "Je suis chez moi.",
+     "hint": {
+      "el": "οίκος: chez moi"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στον γιατρό.",
+     "l2": "Je vais chez le médecin.",
+     "hint": {
+      "el": "επαγγελματίας: chez le médecin"
+     }
+    },
+    {
+     "l1": "Τρώμε στον Πωλ.",
+     "l2": "Nous mangeons chez Paul.",
+     "hint": {
+      "el": "όνομα: chez Paul"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / v / a / i / s /   / à /   / l / e /   / m / é / d / e / c / i / n",
+    "correct": "J / e /   / v / a / i / s /   / c / h / e / z /   / l / e /   / m / é / d / e / c / i / n / .",
+    "why": {
+     "el": "Μην λες 'Je vais à le médecin' αντί 'Je vais chez le médecin'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'στο σπίτι μου' με μία λέξη;"
+    },
+    "solution": "chez moi"
+   },
+   "tags": [
+    "praepositionen",
+    "chez"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "el": "Προθέσεις με πόλεις και χώρες"
+   },
+   "summary": {
+    "el": "Με πόλεις χρησιμοποιούμε συνήθως à, με χώρες ανάλογα με το γένος και τον αριθμό."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε στο Παρίσι, στη Γαλλία, στην Ελλάδα. Στα γαλλικά οι πόλεις παίρνουν συνήθως à: Je vis à Paris (Μένω στο Παρίσι). Οι θηλυκές χώρες παίρνουν en: Je vais en France (Πηγαίνω στη Γαλλία), Je vais en Grèce (Πηγαίνω στην Ελλάδα). Οι αρσενικές χώρες παίρνουν au: Je vais au Canada (Πηγαίνω στον Καναδά). Για προέλευση λέμε Je viens de Grèce (Έρχομαι από την Ελλάδα).\n\nΠόλεις και χώρες:\n- πόλη | à | à Paris\n- θηλυκή χώρα | en | en France\n- αρσενική χώρα | au | au Canada\n- χώρες στον πληθυντικό | aux | aux États-Unis\n- προέλευση | de | de Grèce"
+   },
+   "contrast": {
+    "el": "Χώρες: en για θηλυκά, au για αρσενικό, aux για πληθυντικά — τα ελληνικά βάζουν πάντα άρθρο."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στο Παρίσι.",
+     "l2": "Je vis à Paris.",
+     "hint": {
+      "el": "πόλη: à"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στην Ελλάδα.",
+     "l2": "Je vais en Grèce.",
+     "hint": {
+      "el": "θηλυκή χώρα: en"
+     }
+    },
+    {
+     "l1": "Έρχομαι από τη Γαλλία.",
+     "l2": "Je viens de France.",
+     "hint": {
+      "el": "προέλευση: de"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / v / a / i / s /   / à /   / l / a /   / F / r / a / n / c / e",
+    "correct": "J / e /   / v / a / i / s /   / e / n /   / F / r / a / n / c / e / .",
+    "why": {
+     "el": "Μην λες 'Je vais à la France' αντί 'Je vais en France'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση χρησιμοποιούμε με θηλυκές χώρες για κατεύθυνση;"
+    },
+    "solution": "en France"
+   },
+   "tags": [
+    "praepositionen",
+    "laender"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_004",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 40,
+   "title": {
+    "el": "Προθέσεις χρόνου"
+   },
+   "summary": {
+    "el": "Για ώρες χρησιμοποιούμε à, για ημέρες το οριστικό άρθρο, για μήνες και εποχές το en."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε στις οκτώ, τη Δευτέρα, τον Ιανουάριο. Στα γαλλικά για ώρα λέμε à (σε): à huit heures (στις οκτώ). Για την ώρα λέμε Il est une heure (Είναι μία η ώρα) και Il est huit heures (Είναι οκτώ η ώρα). Για ημέρες χρησιμοποιούμε το άρθρο χωρίς πρόθεση: le lundi (τη Δευτέρα). Για μήνες, εποχές και χρόνια λέμε en: en janvier (τον Ιανουάριο), en été (το καλοκαίρι). Για διάρκεια από παρελθόν μέχρι τώρα λέμε depuis (εδώ και): depuis deux ans (εδώ και δύο χρόνια).\n\nΧρόνος:\n- ώρα | à | à huit heures\n- ώρα (απάντηση) | il est | Il est huit heures.\n- ημέρα | άρθρο | le lundi\n- μήνας | en | en janvier\n- εποχή | en | en été\n- χρονική διάρκεια | depuis | depuis deux ans"
+   },
+   "contrast": {
+    "el": "Χρόνος: en για μήνες/εποχές, le για ημέρες, à για ώρες."
+   },
+   "examples": [
+    {
+     "l1": "Το μάθημα αρχίζει στις οκτώ.",
+     "l2": "Le cours commence à huit heures.",
+     "hint": {
+      "el": "ώρα: à"
+     }
+    },
+    {
+     "l1": "Τη Δευτέρα δουλεύω.",
+     "l2": "Le lundi, je travaille.",
+     "hint": {
+      "el": "ημέρα: le"
+     }
+    },
+    {
+     "l1": "Τον Ιανουάριο κάνει κρύο.",
+     "l2": "En janvier, il fait froid.",
+     "hint": {
+      "el": "μήνας: en"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / n /   / l / u / n / d / i",
+    "correct": "l / e /   / l / u / n / d / i",
+    "why": {
+     "el": "Μην λες 'en lundi' για ημέρα της εβδομάδας."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση χρησιμοποιούμε για τους μήνες;"
+    },
+    "solution": "en janvier"
+   },
+   "tags": [
+    "praepositionen",
+    "zeit"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_005",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 50,
+   "title": {
+    "el": "Μέσα μετακίνησης"
+   },
+   "summary": {
+    "el": "Για μέσα μετακίνησης χρησιμοποιούμε συνήθως en για κλειστά οχήματα και à για ανοιχτά ή περπάτημα."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε με το λεωφορείο και με τα πόδια. Στα γαλλικά λέμε en bus (με το λεωφορείο), en voiture (με αυτοκίνητο), en train (με τρένο), αλλά à pied (με τα πόδια), à vélo (με ποδήλατο). Η πρόθεση με δεν μεταφράζεται πάντα με avec. Λέμε Je vais au travail en bus (Πηγαίνω στη δουλειά με το λεωφορείο).\n\nΜέσα μετακίνησης:\n- λεωφορείο | en | en bus\n- αυτοκίνητο | en | en voiture\n- τρένο | en | en train\n- πόδια | à | à pied\n- ποδήλατο | à | à vélo"
+   },
+   "contrast": {
+    "el": "Μέσα μεταφοράς: à pied, en bus, à vélo — με πρόθεση που δεν μεταφράζεται με «με»."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στη δουλειά με το λεωφορείο.",
+     "l2": "Je vais au travail en bus.",
+     "hint": {
+      "el": "όχημα: en"
+     }
+    },
+    {
+     "l1": "Πηγαίνω με τα πόδια.",
+     "l2": "Je vais à pied.",
+     "hint": {
+      "el": "πόδια: à"
+     }
+    },
+    {
+     "l1": "Αυτός έρχεται με το τρένο.",
+     "l2": "Il vient en train.",
+     "hint": {
+      "el": "τρένο: en"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / n /   / p / i / e / d",
+    "correct": "à /   / p / i / e / d",
+    "why": {
+     "el": "Μην λες 'en pied' αντί 'à pied'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση χρησιμοποιούμε για το ποδήλατο;"
+    },
+    "solution": "à vélo"
+   },
+   "tags": [
+    "praepositionen",
+    "verkehrsmittel"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_001",
+   "level": "A1",
+   "category": "etre_avoir_aller",
+   "order": 10,
+   "title": {
+    "el": "Το ρήμα être"
+   },
+   "summary": {
+    "el": "Το être (είμαι) απαιτεί υποκείμενο και συνδέει ιδιότητες, επαγγέλματα και τόπο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Είμαι δάσκαλος και συχνά παραλείπουμε το εγώ. Στα γαλλικά το être (είμαι) χρειάζεται πάντα υποκείμενο: je (εγώ), tu (εσύ), il (αυτό). Για επάγγελμα δεν βάζουμε άρθρο: Je suis professeur (Είμαι δάσκαλος). Για εθνικότητα ή τόπο λέμε Je suis grec (Είμαι Έλληνας) και Je suis à Athènes (Είμαι στην Αθήνα). Δεν χρησιμοποιούμε εδώ το avoir (έχω).\n\nΚλίση του être:\n- je | suis\n- tu | es\n- il/elle/on | est\n- nous | sommes\n- vous | êtes\n- ils/elles | sont"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά παραλείπουν το υποκείμενο· τα γαλλικά απαιτούν πάντα υποκείμενο, και στο επάγγελμα δεν μπαίνει άρθρο."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι δάσκαλος.",
+     "l2": "Je suis professeur.",
+     "hint": {
+      "el": "επάγγελμα: professeur"
+     }
+    },
+    {
+     "l1": "Είμαι στην Αθήνα.",
+     "l2": "Je suis à Athènes.",
+     "hint": {
+      "el": "τόπος: à Athènes"
+     }
+    },
+    {
+     "l1": "Αυτή είναι Ελληνίδα.",
+     "l2": "Elle est grecque.",
+     "hint": {
+      "el": "θηλυκό: grecque"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / s / u / i / s /   / u / n /   / p / r / o / f / e / s / s / e / u / r",
+    "correct": "J / e /   / s / u / i / s /   / p / r / o / f / e / s / s / e / u / r / .",
+    "why": {
+     "el": "Μην λες 'Je suis un professeur' για επάγγελμα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'Είμαι δάσκαλος' χωρίς άρθρο;"
+    },
+    "solution": "Je suis professeur."
+   },
+   "tags": [
+    "etre",
+    "subjekt",
+    "beruf"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_002",
+   "level": "A1",
+   "category": "etre_avoir_aller",
+   "order": 20,
+   "title": {
+    "el": "Το ρήμα avoir"
+   },
+   "summary": {
+    "el": "Το avoir (έχω) δείχνει κατοχή, ηλικία και σωματικές καταστάσεις."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Έχω ένα βιβλίο, αλλά Είμαι είκοσι χρονών ή Πεινάω. Στα γαλλικά η κατοχή είναι J'ai un livre (Έχω ένα βιβλίο), η ηλικία είναι J'ai vingt ans (Είμαι είκοσι χρονών) και η κατάσταση είναι J'ai faim (Πεινάω). Για σωματικές καταστάσεις λέμε επίσης J'ai froid (Κρυώνω), J'ai chaud (Ζεσταίνομαι), J'ai sommeil (Νυστάζω), J'ai peur (Φοβάμαι). Για ανάγκη λέμε J'ai besoin de travailler (Έχω ανάγκη να δουλέψω). Στην άρνηση έχουμε Je n'ai pas (δεν έχω).\n\nΚλίση του avoir:\n- je | j'ai\n- tu | as\n- il/elle/on | a\n- nous | avons\n- vous | avez\n- ils/elles | ont"
+   },
+   "contrast": {
+    "el": "Την ηλικία τα ελληνικά τη λένε με «είμαι»· τα γαλλικά με avoir: J'ai vingt ans."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα βιβλίο.",
+     "l2": "J'ai un livre.",
+     "hint": {
+      "el": "κατοχή: j'ai"
+     }
+    },
+    {
+     "l1": "Είμαι είκοσι δύο χρονών.",
+     "l2": "J'ai vingt-deux ans.",
+     "hint": {
+      "el": "ηλικία: vingt-deux ans"
+     }
+    },
+    {
+     "l1": "Δεν έχω παιδιά.",
+     "l2": "Je n'ai pas d'enfants.",
+     "hint": {
+      "el": "άρνηση: n'ai pas"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / s / u / i / s /   / v / i / n / g / t /   / a / n / s",
+    "correct": "J / ' / a / i /   / v / i / n / g / t /   / a / n / s / .",
+    "why": {
+     "el": "Μην λες 'Je suis vingt ans' για ηλικία."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς εκφράζουμε την ηλικία στα γαλλικά;"
+    },
+    "solution": "J'ai vingt ans."
+   },
+   "tags": [
+    "avoir",
+    "alter"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_003",
+   "level": "A1",
+   "category": "etre_avoir_aller",
+   "order": 30,
+   "title": {
+    "el": "Το ρήμα aller"
+   },
+   "summary": {
+    "el": "Το aller (πηγαίνω) δείχνει μετάβαση και σχηματίζει τον μέλλοντα με απαρέμφατο."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Πηγαίνω στο σχολείο και Θα δουλέψω. Στα γαλλικά το aller (πηγαίνω) δείχνει μετάβαση: Je vais à Paris (Πηγαίνω στο Παρίσι), Je vais à l'école (Πηγαίνω στο σχολείο). Με αρσενικό τόπο γίνεται Je vais au cinéma (Πηγαίνω στον κινηματογράφο). Για κατάσταση λέμε Je vais bien (Είμαι καλά). Για άμεσο μέλλον χρησιμοποιούμε aller plus infinitive: Je vais travailler (Θα δουλέψω). Το υποκείμενο είναι υποχρεωτικό.\n\nΚλίση του aller:\n- je | vais\n- tu | vas\n- il/elle/on | va\n- nous | allons\n- vous | allez\n- ils/elles | vont"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά «πηγαίνω» δεν δίνουν μέλλοντα· το γαλλικό aller + απαρέμφατο σχηματίζει τον άμεσο μέλλοντα."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στο σχολείο.",
+     "l2": "Je vais à l'école.",
+     "hint": {
+      "el": "κατεύθυνση: à l'école"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στον κινηματογράφο.",
+     "l2": "Je vais au cinéma.",
+     "hint": {
+      "el": "σύμπτυξη: au cinéma"
+     }
+    },
+    {
+     "l1": "Θα δουλέψω.",
+     "l2": "Je vais travailler.",
+     "hint": {
+      "el": "μέλλοντας: aller travailler"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / v / a / i / s /   / à /   / l / e /   / c / i / n / é / m / a",
+    "correct": "J / e /   / v / a / i / s /   / a / u /   / c / i / n / é / m / a / .",
+    "why": {
+     "el": "Μην λες 'Je vais à le cinéma'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς σχηματίζουμε τον άμεσο μέλλοντα;"
+    },
+    "solution": "Je vais étudier."
+   },
+   "tags": [
+    "aller",
+    "futur_proche"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_004",
+   "level": "A1",
+   "category": "etre_avoir_aller",
+   "order": 40,
+   "title": {
+    "el": "Το ρήμα faire"
+   },
+   "summary": {
+    "el": "Το faire (κάνω) χρησιμοποιείται για δραστηριότητες και απρόσωπες εκφράσεις καιρού."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Τι κάνεις; και Κάνει κρύο. Στα γαλλικά το faire (κάνω) δίνει Je fais mes devoirs (Κάνω τα μαθήματά μου) και, στον καιρό, χρειάζεται απρόσωπο il (αυτό): Il fait froid (Κάνει κρύο), Il fait chaud (Κάνει ζέστη), Il fait beau (Έχει καλό καιρό), Il fait du vent (Φυσάει). Για βροχή ή χιόνι λέμε Il pleut (Βρέχει) και Il neige (Χιονίζει). Η ερώτηση είναι Que faites-vous ? (Τι κάνετε;).\n\nΚλίση του faire:\n- je | fais\n- tu | fais\n- il/elle/on | fait\n- nous | faisons\n- vous | faites\n- ils/elles | font"
+   },
+   "contrast": {
+    "el": "Ο καιρός στα ελληνικά λέγεται χωρίς υποκείμενο («κάνει κρύο»)· στα γαλλικά χρειάζεται il: il fait froid."
+   },
+   "examples": [
+    {
+     "l1": "Τι κάνετε;",
+     "l2": "Que faites-vous ?",
+     "hint": {
+      "el": "ευγένεια: vous"
+     }
+    },
+    {
+     "l1": "Κάνει κρύο.",
+     "l2": "Il fait froid.",
+     "hint": {
+      "el": "καιρός: il fait froid"
+     }
+    },
+    {
+     "l1": "Κάνω τα μαθήματά μου.",
+     "l2": "Je fais mes devoirs.",
+     "hint": {
+      "el": "δραστηριότητα: mes devoirs"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "F / a / i / t /   / f / r / o / i / d",
+    "correct": "I / l /   / f / a / i / t /   / f / r / o / i / d / .",
+    "why": {
+     "el": "Μην λες 'Fait froid' χωρίς 'il'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο υποκείμενο χρειάζεται ο καιρός στα γαλλικά;"
+    },
+    "solution": "Il fait froid."
+   },
+   "tags": [
+    "faire",
+    "wetter",
+    "il"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_005",
+   "level": "A1",
+   "category": "etre_avoir_aller",
+   "order": 50,
+   "title": {
+    "el": "Το il y a"
+   },
+   "summary": {
+    "el": "Το il y a (υπάρχει/υπάρχουν) είναι αμετάβλητο και δείχνει ύπαρξη ή ποσότητα."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε Υπάρχει ένα φαρμακείο και Υπάρχουν δύο μαγαζιά, αλλάζοντας αριθμό. Στα γαλλικά το il y a (υπάρχει/υπάρχουν) μένει ίδιο: Il y a une pharmacie (Υπάρχει ένα φαρμακείο), Il y a deux magasins (Υπάρχουν δύο μαγαζιά). Σε αντίθεση με το être (είμαι), το il y a δείχνει ύπαρξη: Il y a un livre sur la table (Υπάρχει ένα βιβλίο πάνω στο τραπέζι), ενώ η θέση λέγεται Le livre est sur la table (Το βιβλίο είναι πάνω στο τραπέζι). Στην άρνηση: Il n'y a pas (δεν υπάρχει).\n\nΧρήση του il y a:\n- ενικός | Il y a une pharmacie.\n- πληθυντικός | Il y a deux magasins.\n- άρνηση | Il n'y a pas de billets.\n- μερική ποσότητα | Il y a du lait.\n- ερώτηση | Est-ce qu'il y a une pharmacie ici ?"
+   },
+   "contrast": {
+    "el": "Το «υπάρχει» στα ελληνικά είναι ένα ρήμα· στα γαλλικά il y a, αμετάβλητο σε ενικό και πληθυντικό."
+   },
+   "examples": [
+    {
+     "l1": "Υπάρχει ένα σούπερ μάρκετ.",
+     "l2": "Il y a un supermarché.",
+     "hint": {
+      "el": "ύπαρξη: il y a"
+     }
+    },
+    {
+     "l1": "Υπάρχουν δύο μαγαζιά.",
+     "l2": "Il y a deux magasins.",
+     "hint": {
+      "el": "πληθυντικός: deux magasins"
+     }
+    },
+    {
+     "l1": "Έχει ήλιο.",
+     "l2": "Il y a du soleil.",
+     "hint": {
+      "el": "καιρός: du soleil"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I / l /   / a /   / u / n /   / s / u / p / e / r / m / a / r / c / h / é",
+    "correct": "I / l /   / y /   / a /   / u / n /   / s / u / p / e / r / m / a / r / c / h / é / .",
+    "why": {
+     "el": "Μην λες 'Il a un supermarché'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λέμε 'Υπάρχουν δύο μαγαζιά' χωρίς αλλαγή αριθμού;"
+    },
+    "solution": "Il y a deux magasins."
+   },
+   "tags": [
+    "il_y_a",
+    "existenz"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_010",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "el": "Δυνατά ρήματα: pouvoir, vouloir, devoir"
+   },
+   "summary": {
+    "el": "Τα pouvoir (μπορώ), vouloir (θέλω) και devoir (πρέπει) ακολουθούνται από απαρέμφατο χωρίς να."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά λέμε μπορώ να πάω. Στα γαλλικά το pouvoir (μπορώ) δίνει Je peux venir (Μπορώ να έρθω), χωρίς να ή που. Το vouloir (θέλω) δίνει Je veux travailler (Θέλω να δουλέψω). Για ευγένεια λέμε Je voudrais (θα ήθελα) και Pouvez-vous m'aider, s'il vous plaît ? (Μπορείτε να με βοηθήσετε, παρακαλώ;). Το devoir (πρέπει) είναι προσωπικό: Je dois partir (Πρέπει να φύγω).\n\nΚλίση των pouvoir, vouloir, devoir:\n- je | peux | veux | dois\n- tu | peux | veux | dois\n- il/elle/on | peut | veut | doit\n- nous | pouvons | voulons | devons\n- vous | pouvez | voulez | devez\n- ils/elles | peuvent | veulent | doivent"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «μπορώ να» + υποτακτική· τα γαλλικά pouvoir + απαρέμφατο χωρίς que."
+   },
+   "examples": [
+    {
+     "l1": "Μπορώ να έρθω;",
+     "l2": "Je peux venir ?",
+     "hint": {
+      "el": "χωρίς να: venir"
+     }
+    },
+    {
+     "l1": "Θέλω να δουλέψω.",
+     "l2": "Je veux travailler.",
+     "hint": {
+      "el": "απαρέμφατο: travailler"
+     }
+    },
+    {
+     "l1": "Μπορείτε να με βοηθήσετε, παρακαλώ;",
+     "l2": "Pouvez-vous m'aider, s'il vous plaît ?",
+     "hint": {
+      "el": "ευγένεια: s'il vous plaît"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J / e /   / p / e / u / x /   / q / u / e /   / v / e / n / i / r",
+    "correct": "J / e /   / n / e /   / p / e / u / x /   / q / u / e /   / v / e / n / i / r / .",
+    "why": {
+     "el": "Μην λες 'Je peux que venir'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ζητάμε ευγενικά βοήθεια με το pouvoir;"
+    },
+    "solution": "Pourriez-vous m'aider ?"
+   },
+   "tags": [
+    "modalverben",
+    "pouvoir",
+    "infinitiv"
+   ]
+  }
+ ]
+}

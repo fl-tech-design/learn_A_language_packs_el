@@ -1,0 +1,2307 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "el",
+  "l2": "en"
+ },
+ "ui_languages": [
+  "el"
+ ],
+ "l1_variant": "el-GR",
+ "l2_variant": "en-GB",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors"
+  ]
+ },
+ "field_docs": {
+  "id": "Σταθερό αναγνωριστικό μπλοκ, μορφή gr_a1_<l2>_<area>_<nnn> (κλειδί προόδου)",
+  "level": "Επίπεδο CEFR, π.χ. A1",
+  "category": "Κωδικός κατηγορίας από το categories",
+  "order": "Σειρά ταξινόμησης μέσα στην κατηγορία, ανά 10",
+  "title": "Τίτλος για το UI, ανά γλώσσα UI",
+  "summary": "Μία πρόταση για τη λίστα, ανά γλώσσα UI",
+  "explanation": "Λεπτομερής εξήγηση, ανά γλώσσα UI",
+  "contrast": "Βασική διαφορά L1 - L2, ανά γλώσσα UI",
+  "examples": "Λίστα από {l1, l2, hint?}; hint ανά γλώσσα UI",
+  "pitfall": "{wrong, correct, why}; wrong/correct στη L2, why ανά γλώσσα UI",
+  "quick_check": "{task (γλώσσα UI), solution (L2), accepted (L2, προαιρετικό)}",
+  "prerequisites": "προαιρετικό, IDs μπλοκ που πρέπει να διαβαστούν πρώτα",
+  "exam_focus": "προαιρετικό, υπόδειξη εξέτασης, ανά γλώσσα UI",
+  "tags": "ελεύθερες λέξεις-κλειδιά για φίλτρο/αναζήτηση"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "el": "Αρχάριος"
+   },
+   "can_do": {
+    "el": "Να κατανοεί και να σχηματίζει απλές προτάσεις για τον εαυτό του και την καθημερινή ζωή."
+   },
+   "exams": []
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Δομή πρότασης και σειρά λέξεων"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ερωτήσεις και άρνηση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 3,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ρήματα και χρόνοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 4,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Ουσιαστικά και άρθρα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αντωνυμίες"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Επίθετα, επιρρήματα, σύγκριση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Προθέσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Σύνδεσμοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "sein_haben_werden",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "be, have (είμαι, έχω)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Τροπικά ρήματα (can, must, should)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "numbers_time",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "el": "Αριθμοί, ώρα και ημερομηνία"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_en_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "el": "Σειρά λέξεων: υποκείμενο, ρήμα, αντικείμενο"
+   },
+   "summary": {
+    "el": "Τα αγγλικά έχουν σταθερή σειρά υποκείμενο, ρήμα, αντικείμενο και βάζουν τον τόπο πριν από τον χρόνο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά αλλάζουν ελεύθερα τη σειρά για να τονίσουν κάτι: Βλέπω τον άντρα, Τον άντρα βλέπω, και παραλείπουν το υποκείμενο (μένω). Τα αγγλικά έχουν σταθερή σειρά: πρώτα το υποκείμενο, μετά το ρήμα και μετά το αντικείμενο, I live in Bern (Μένω στη Βέρνη), I see the man (Βλέπω τον άντρα), She works in a shop (Δουλεύει σε ένα μαγαζί). Ο τόπος μπαίνει πριν από τον χρόνο: I go to Berlin on Monday (Πηγαίνω στο Βερολίνο τη Δευτέρα). Τα επιρρήματα συχνότητας μπαίνουν πριν από το κύριο ρήμα αλλά μετά το be: I always get up at seven (Σηκώνομαι πάντα στις επτά), He is always late (Αργεί πάντα). Και εκεί που τα ελληνικά δεν έχουν υποκείμενο, τα αγγλικά βάζουν το τυπικό it: It rains (Βρέχει), It is cold (Κάνει κρύο), It is eight o'clock (Είναι οκτώ η ώρα).\n\nΣταθερές θέσεις μέσα στην αγγλική πρόταση:\n- Υποκείμενο | πρώτο, πάντα παρόν | I live in Bern.\n- Ρήμα | δεύτερο | She works in a shop.\n- Αντικείμενο | μετά το ρήμα | I see the man.\n- Τόπος | πριν από τον χρόνο | I go to Berlin on Monday.\n- Χρόνος | μετά τον τόπο | I go to Berlin on Monday.\n- Επίρρημα συχνότητας | πριν από το κύριο ρήμα | I always get up at seven.\n- Επίρρημα συχνότητας | μετά το be | He is always late.\n- Τυπικό υποκείμενο it | στην αρχή για τον καιρό | It rains.\n- Τυπικό υποκείμενο it | στην αρχή για την ώρα | It is eight o'clock."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ελεύθερη σειρά· τα αγγλικά σταθερή σειρά SVO, με το επίρρημα συχνότητας πριν το κύριο ρήμα αλλά μετά το be."
+   },
+   "examples": [
+    {
+     "l1": "Βλέπω τον άντρα.",
+     "l2": "I see the man.",
+     "hint": {
+      "el": "σταθερή σειρά: I see the man"
+     }
+    },
+    {
+     "l1": "Πηγαίνω στο Βερολίνο τη Δευτέρα.",
+     "l2": "I go to Berlin on Monday.",
+     "hint": {
+      "el": "τόπος πριν από χρόνο"
+     }
+    },
+    {
+     "l1": "Βρέχει.",
+     "l2": "It rains.",
+     "hint": {
+      "el": "τυπικό υποκείμενο: it"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "T / h / e /   / m / a / n /   / s / e / e /   / I",
+    "correct": "I /   / s / e / e /   / t / h / e /   / m / a / n / .",
+    "why": {
+     "el": "Η ελεύθερη ελληνική σειρά δεν μεταφέρεται, άρα το 'The man see I' είναι λάθος, και το βρέχει χρειάζεται υποκείμενο, άρα το 'Rains' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το επίρρημα συχνότητας όταν το ρήμα είναι be;"
+    },
+    "solution": "μετά το be: He is always late."
+   },
+   "tags": [
+    "wortstellung",
+    "svo",
+    "adverbien"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "el": "Άρνηση: don't, doesn't, didn't, no"
+   },
+   "summary": {
+    "el": "Η άρνηση γίνεται με don't, doesn't ή didn't και βασική μορφή, με not στο be και στα τροπικά, και επιτρέπεται μόνο μία άρνηση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν το δεν πριν από το ρήμα και το επαναλαμβάνουν στα αντικείμενα: Δεν βλέπω τίποτα, Δεν ήρθε κανείς, Δεν πήγα ποτέ. Τα αγγλικά χρειάζονται βοηθητικό ρήμα: don't (δεν) για τα περισσότερα πρόσωπα, doesn't για το τρίτο ενικό και didn't για τον αόριστο, και μετά μένει η βασική μορφή: I don't work (Δεν δουλεύω), He doesn't work (Δεν δουλεύει), I didn't work (Δεν δούλεψα). Το be και τα τροπικά δεν παίρνουν do (βοηθητικό ρήμα): I am not tired (Δεν είμαι κουρασμένος), He isn't here (Δεν είναι εδώ), I can't come (Δεν μπορώ να έρθω). Μπροστά από ουσιαστικό χρησιμοποιούμε no ή not any: I have no car (Δεν έχω αυτοκίνητο), I haven't got any money (Δεν έχω χρήματα). Η απαγόρευση λέγεται με mustn't: You mustn't smoke here (Απαγορεύεται να καπνίζεις εδώ). Και το σημαντικότερο: μόνο μία άρνηση στην πρόταση, άρα λέμε I don't see anything ή I see nothing (Δεν βλέπω τίποτα).\n\nΠού μπαίνει η άρνηση και ποια μορφή ακολουθεί:\n- don't | πριν από τη βασική μορφή | I don't work.\n- doesn't | τρίτο ενικό | He doesn't work.\n- didn't | αόριστος | I didn't work.\n- am not | μετά το be | I am not tired.\n- isn't | μετά το be | He isn't here.\n- aren't | μετά το be | They aren't at home.\n- can't | τροπικό ρήμα | I can't come.\n- mustn't | απαγόρευση | You mustn't smoke here.\n- no | πριν από ουσιαστικό | I have no car.\n- not any | με have got | I haven't got any money.\n- anything | μία άρνηση | I don't see anything.\n- nothing | μία άρνηση | I see nothing.\n- nobody | μία άρνηση | Nobody comes.\n- never | μία άρνηση | I never go to Berlin.\n- anywhere | μία άρνηση | I don't go anywhere."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά αρνούνται με «δεν» + ρήμα· τα αγγλικά με do/does/did + not + απαρέμφατο."
+   },
+   "examples": [
+    {
+     "l1": "Δεν δουλεύω σήμερα.",
+     "l2": "I don't work today.",
+     "hint": {
+      "el": "άρνηση: don't work"
+     }
+    },
+    {
+     "l1": "Δεν δουλεύει εδώ.",
+     "l2": "He doesn't work here.",
+     "hint": {
+      "el": "τρίτο ενικό: doesn't work"
+     }
+    },
+    {
+     "l1": "Δεν βλέπω τίποτα.",
+     "l2": "I don't see anything.",
+     "hint": {
+      "el": "μία άρνηση: anything"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / n / o /   / l / i / k / e /   / c / o / f / f / e / e /   / / /   / I /   / d / o / n / ' / t /   / s / e / e /   / n / o / t / h / i / n / g",
+    "correct": "I /   / d / o / n / ' / t /   / l / i / k / e /   / c / o / f / f / e / e / . /   / / /   / I /   / d / o / n / ' / t /   / s / e / e /   / a / n / y / t / h / i / n / g / .",
+    "why": {
+     "el": "Το δεν γίνεται don't και όχι not ή no μπροστά από το ρήμα, άρα το 'I no like coffee' είναι λάθος, και η διπλή άρνηση όπως 'I don't see nothing' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς αρνείσαι το ρήμα work στο τρίτο ενικό;"
+    },
+    "solution": "He doesn't work."
+   },
+   "tags": [
+    "negation",
+    "dont",
+    "doesnt"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "el": "Ερωτήσεις με do, does και did"
+   },
+   "summary": {
+    "el": "Οι ερωτήσεις γίνονται με do, does ή did πριν από το υποκείμενο, ενώ το be και τα τροπικά μπαίνουν μόνα τους στην αρχή."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά ρωτούν μόνο με τον επιτονισμό: Μένεις στο Βερολίνο; Τα αγγλικά χρειάζονται βοηθητικό ρήμα στην αρχή: do για τα περισσότερα πρόσωπα, does για το τρίτο ενικό, did για τον αόριστο, και μετά το ρήμα μένει στη βασική μορφή: Do you live in Berlin? (Μένεις στο Βερολίνο;), Does she work here? (Δουλεύει εδώ;), Did you go to Athens? (Πήγες στην Αθήνα;). Το be και τα τροπικά δεν παίρνουν do: Are you tired? (Είσαι κουρασμένος;), Is there a pharmacy? (Υπάρχει φαρμακείο;), Can you help me? (Μπορείς να με βοηθήσεις;). Στις ερωτήσεις με ερωτηματική λέξη η σειρά είναι λέξη, βοηθητικό, υποκείμενο: Where do you live? (Πού μένεις;), What does this mean? (Τι σημαίνει αυτό;), How much does this cost? (Πόσο κοστίζει αυτό;). Όταν ρωτάμε για το υποκείμενο δεν βάζουμε do: Who lives here? (Ποιος μένει εδώ;), What happens? (Τι συμβαίνει;). Στις σύντομες απαντήσεις επαναλαμβάνουμε το βοηθητικό: Yes, I do, No, I don't, Yes, I am, No, she isn't.\n\nΕίδη ερωτήσεων, πρότυπο και παράδειγμα:\n- Ερώτηση ναι ή όχι | do + υποκείμενο + βασική μορφή | Do you live in Berlin?\n- Τρίτο ενικό | does + υποκείμενο + βασική μορφή | Does she work here?\n- Αόριστος | did + υποκείμενο + βασική μορφή | Did you go to Athens?\n- Με be | be στην αρχή, χωρίς do | Are you tired?\n- Με there | is there ή are there | Is there a pharmacy?\n- Με τροπικό | τροπικό στην αρχή | Can you help me?\n- Τόπος | where + do + υποκείμενο | Where do you live?\n- Σημασία | what + does + υποκείμενο | What does this mean?\n- Τιμή | how much + does + υποκείμενο | How much does this cost?\n- Χρόνος | when + does + υποκείμενο | When does the train leave?\n- Αιτία | why + do + υποκείμενο | Why do you learn English?\n- Καταγωγή | where + be + υποκείμενο | Where are you from?\n- Ώρα | what time + do + υποκείμενο | What time do you get up?\n- Επιλογή | which + ουσιαστικό + do | Which book do you want?\n- Ποσότητα | how many + ουσιαστικό + do | How many books do you have?\n- Κτήση | whose + ουσιαστικό + be | Whose book is this?\n- Ηλικία | how old + be | How old are you?\n- Ερώτηση υποκειμένου | who χωρίς do | Who lives here?\n- Ερώτηση υποκειμένου | what χωρίς do | What happens?\n- Σύντομη απάντηση | yes ή no + βοηθητικό | Yes, I do. No, I don't.\n- Σύντομη απάντηση με be | yes ή no + be | Yes, I am. No, she isn't."
+   },
+   "contrast": {
+    "el": "Οι ελληνικές ερωτήσεις δεν χρειάζονται βοηθητικό· οι αγγλικές ερωτήσεις ναι/όχι θέλουν do/does/did πριν το υποκείμενο."
+   },
+   "examples": [
+    {
+     "l1": "Μένεις στο Βερολίνο;",
+     "l2": "Do you live in Berlin?",
+     "hint": {
+      "el": "ερώτηση: do you live"
+     }
+    },
+    {
+     "l1": "Πού μένεις;",
+     "l2": "Where do you live?",
+     "hint": {
+      "el": "W-ερώτηση: where do you live"
+     }
+    },
+    {
+     "l1": "Ποιος μένει εδώ;",
+     "l2": "Who lives here?",
+     "hint": {
+      "el": "υποκείμενο: χωρίς do"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Y / o / u /   / l / i / v / e /   / i / n /   / B / e / r / l / i / n / ? /   / / /   / W / h / e / r / e /   / y / o / u /   / l / i / v / e / ?",
+    "correct": "D / o /   / y / o / u /   / l / i / v / e /   / i / n /   / B / e / r / l / i / n / ? /   / / /   / W / h / e / r / e /   / d / o /   / y / o / u /   / l / i / v / e / ?",
+    "why": {
+     "el": "Η ελληνική ερώτηση με επιτονισμό δεν αρκεί, άρα το 'You live in Berlin?' και το 'Where you live?' είναι λάθος ως κανονικές ερωτήσεις."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ρωτάς στα αγγλικά αν κάποιος μένει στο Βερολίνο;"
+    },
+    "solution": "Does he live in Berlin?"
+   },
+   "tags": [
+    "fragen",
+    "do_does_did"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_013",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "el": "Αόριστες αντωνυμίες και άρνηση"
+   },
+   "summary": {
+    "el": "Επειδή τα αγγλικά επιτρέπουν μόνο μία άρνηση, μετά από αρνητικό ρήμα χρησιμοποιούμε anything, anyone και anywhere."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε Δεν βλέπω τίποτα, Δεν ήρθε κανείς, Δεν πήγα ποτέ, με δύο αρνητικά στην ίδια πρόταση. Τα αγγλικά επιτρέπουν μόνο μία: ή αρνείσαι το ρήμα και βάζεις anyone (κανείς), anything (τίποτα), anywhere (πουθενά), ή αφήνεις το ρήμα θετικό και βάζεις no one, nobody (κανείς), nothing (τίποτα), nowhere (πουθενά). Έτσι λέμε I don't see anything ή I see nothing (Δεν βλέπω τίποτα), Nobody comes (Δεν έρχεται κανείς), I don't go anywhere (Δεν πηγαίνω πουθενά). Στην κατάφαση χρησιμοποιούμε someone, somebody (κάποιος), something (κάτι), somewhere (κάπου). Το never (ποτέ) αρνείται μόνο του: I never go to Berlin (Δεν πηγαίνω ποτέ στο Βερολίνο). Τα who (ποιος), what (τι), which (ποιος από πολλούς) και whose (τίνος) είναι ερωτηματικές λέξεις και μπαίνουν στην αρχή της ερώτησης.\n\nΚατάφαση, ερώτηση ή άρνηση και αρνητική λέξη:\n- someone | anyone | no one | No one is here.\n- somebody | anybody | nobody | Nobody comes.\n- something | anything | nothing | I don't see anything.\n- somewhere | anywhere | nowhere | I don't go anywhere.\n- some | any | no | I have no money.\n- always | ever | never | I never go to Berlin."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά επιτρέπουν διπλή άρνηση· τα αγγλικά χρησιμοποιούν μία μόνο (nothing ή not … anything)."
+   },
+   "examples": [
+    {
+     "l1": "Δεν βλέπω τίποτα.",
+     "l2": "I don't see anything.",
+     "hint": {
+      "el": "μία άρνηση: don't ... anything"
+     }
+    },
+    {
+     "l1": "Δεν έρχεται κανείς.",
+     "l2": "Nobody comes.",
+     "hint": {
+      "el": "μία άρνηση: nobody"
+     }
+    },
+    {
+     "l1": "Κάποιος είναι στην πόρτα.",
+     "l2": "Someone is at the door.",
+     "hint": {
+      "el": "κατάφαση: someone"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / d / o / n / ' / t /   / s / e / e /   / n / o / t / h / i / n / g /   / / /   / N / o / b / o / d / y /   / d / o / e / s / n / ' / t /   / c / o / m / e",
+    "correct": "I /   / s / e / e /   / n / o / t / h / i / n / g / . /   / / /   / N / o / b / o / d / y /   / c / o / m / e / s / .",
+    "why": {
+     "el": "Δύο αρνήσεις στην ίδια πρόταση είναι λάθος, άρα το 'I don't see nothing' και το 'Nobody doesn't come' δεν στέκουν."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς μεταφράζεις το Δεν βλέπω τίποτα χωρίς διπλή άρνηση;"
+    },
+    "solution": "I see nothing. / I don't see anything."
+   },
+   "tags": [
+    "negation",
+    "indefinit",
+    "double_negation"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "el": "Ενεστώτας: ομαλή κλίση"
+   },
+   "summary": {
+    "el": "Στον αγγλικό απλό ενεστώτα το ρήμα μένει ίδιο σε όλα τα πρόσωπα εκτός από το he/she/it, και η αντωνυμία αναφέρεται πάντα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το ρήμα σε κάθε πρόσωπο (κάνω, κάνεις, κάνει) και παραλείπουν συνήθως την αντωνυμία: το κάνω σημαίνει ήδη εγώ κάνω. Τα αγγλικά απαιτούν πάντα την αντωνυμία, αλλά το ρήμα μένει σχεδόν ίδιο: work (δουλεύω) δίνει I work, you work, he/she/it works, we work, you work, they work. Μόνο το τρίτο ενικό παίρνει -s: he works (αυτός δουλεύει). Το ίδιο ισχύει για live (μένω): I live, he lives, και για play (παίζω): I play, he plays. Μετά από -s, -sh, -ch, -x ή -o προστίθεται -es: go (πηγαίνω) δίνει he goes και watch (βλέπω) δίνει he watches. Ο απλός ενεστώτας δηλώνει συνήθεια: I work every day (Δουλεύω κάθε μέρα), ενώ για τη στιγμή που μιλάμε τα αγγλικά χρησιμοποιούν άλλη μορφή: I am working now (Δουλεύω τώρα), κάτι που τα ελληνικά το δηλώνουν με τον ίδιο ενεστώτα.\n\nΑπλός ενεστώτας των work (δουλεύω) και live (μένω), μόνο το he/she/it παίρνει -s:\n- I | work | live\n- you (ενικός) | work | live\n- he/she/it | works | lives\n- we | work | live\n- you (πληθυντικός) | work | live\n- they | work | live"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά το ρήμα κλίνεται σε έξι πρόσωπα· στα αγγλικά το ρήμα μένει ίδιο και παίρνει -s μόνο στο he/she/it."
+   },
+   "examples": [
+    {
+     "l1": "Μένω στο Βερολίνο.",
+     "l2": "I live in Berlin.",
+     "hint": {
+      "el": "live: I live"
+     }
+    },
+    {
+     "l1": "Δουλεύει κάθε μέρα.",
+     "l2": "He works every day.",
+     "hint": {
+      "el": "τρίτο ενικό: he works"
+     }
+    },
+    {
+     "l1": "Παίζουμε μαζί.",
+     "l2": "We play together.",
+     "hint": {
+      "el": "πληθυντικός: we play"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / i / v / e /   / i / n /   / B / e / r / l / i / n /   / / /   / h / e /   / w / o / r / k",
+    "correct": "I /   / l / i / v / e /   / i / n /   / B / e / r / l / i / n /   / / /   / h / e /   / w / o / r / k / s",
+    "why": {
+     "el": "Η παράλειψη της αντωνυμίας όπως στα ελληνικά δίνει 'live in Berlin' και το τρίτο ενικό χάνει το -s σε 'he work'; σωστό είναι 'I live in Berlin' και 'he works'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο τύπος του he για το live;"
+    },
+    "solution": "he lives"
+   },
+   "tags": [
+    "verb",
+    "present_simple",
+    "third_person"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "el": "Τρίτο ενικό: κανόνες γραφής"
+   },
+   "summary": {
+    "el": "Μόνο το τρίτο ενικό παίρνει κατάληξη, και η γραφή του -s ακολουθεί κανόνες που εξαρτώνται από το τέλος του ρήματος."
+   },
+   "explanation": {
+    "el": "Στα ελληνικά αλλάζει κάθε πρόσωπο (κάνω, κάνεις, κάνει, κάνουμε), ενώ στα αγγλικά αλλάζει μόνο το τρίτο ενικό. Μετά από φωνήεν και y προσθέτουμε απλό -s: play (παίζω) δίνει he plays (αυτός παίζει). Μετά από σύμφωνο και y το y γίνεται -ies: study (μελετώ) δίνει he studies και try (προσπαθώ) δίνει he tries. Μετά από -s, -sh, -ch, -x και -o προσθέτουμε -es: watch (βλέπω) δίνει he watches, wash (πλένω) δίνει he washes, fix (φτιάχνω) δίνει he fixes, miss (χάνω) δίνει he misses, go (πηγαίνω) δίνει he goes και do (κάνω) δίνει he does. Το have (έχω) έχει δικό του τύπο, he has (αυτός έχει). Τα άλλα πέντε πρόσωπα μένουν πάντα ίδια, άρα η ελληνική συνήθεια να κλίνουμε κάθε πρόσωπο εδώ δεν χρειάζεται.\n\nΤρίτο ενικό με -s, -es, -ies και ο ανώμαλος τύπος has:\n- I | work | watch | go | have\n- you (ενικός) | work | watch | go | have\n- he/she/it | works | watches | goes | has\n- we | work | watch | go | have\n- you (πληθυντικός) | work | watch | go | have\n- they | work | watch | go | have"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά δεν υπάρχει τέτοιος κανόνας γραφής· στα αγγλικά μετά από σύμφωνο + y γίνεται -ies και μετά από -s/-ch/-sh/-o μπαίνει -es."
+   },
+   "examples": [
+    {
+     "l1": "Μελετάει κάθε βράδυ.",
+     "l2": "She studies every evening.",
+     "hint": {
+      "el": "με -ies: she studies"
+     }
+    },
+    {
+     "l1": "Πηγαίνει στο σχολείο με το λεωφορείο.",
+     "l2": "He goes to school by bus.",
+     "hint": {
+      "el": "με -es: he goes"
+     }
+    },
+    {
+     "l1": "Έχει ένα καινούριο αυτοκίνητο.",
+     "l2": "She has a new car.",
+     "hint": {
+      "el": "ανώμαλο: she has"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "h / e /   / g / o /   / / /   / h / e /   / s / t / u / d / y / s",
+    "correct": "h / e /   / g / o / e / s /   / / /   / h / e /   / s / t / u / d / i / e / s",
+    "why": {
+     "el": "Το τρίτο ενικό δεν μένει γυμνό και δεν παίρνει παντού απλό -s, άρα το 'he go' και το 'he studys' είναι λάθος, σωστό είναι 'he goes' και 'he studies'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γράφεται το τρίτο ενικό του study και του watch;"
+    },
+    "solution": "study → studies, watch → watches"
+   },
+   "tags": [
+    "present_simple",
+    "spelling",
+    "third_person"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_005",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "el": "Διαρκής ενεστώτας: be και -ing"
+   },
+   "summary": {
+    "el": "Ο διαρκής ενεστώτας γίνεται με am, is ή are και ρήμα σε -ing και δηλώνει κάτι που συμβαίνει τώρα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν τον ίδιο ενεστώτα για συνήθεια και για τη στιγμή που μιλάμε (διαβάζω κάθε μέρα, διαβάζω τώρα). Τα αγγλικά ξεχωρίζουν: για το τώρα βάζουν am, is ή are και το ρήμα σε -ing, I am reading now (Διαβάζω τώρα), She is working (Δουλεύει τώρα), They are playing (Παίζουν τώρα). Στην ερώτηση το be μπαίνει πρώτο: Are you listening? (Ακούς;). Στη γραφή το τελικό -e φεύγει: write, writing (γράφω), make, making (φτιάχνω), come, coming (έρχομαι), take, taking (παίρνω). Μετά από τονισμένο βραχύ φωνήεν το σύμφωνο διπλασιάζεται: run, running (τρέχω), sit, sitting (κάθομαι), get, getting (παίρνω), put, putting (βάζω), stop, stopping (σταματώ), plan, planning (σχεδιάζω). Το y μένει: study, studying (μελετώ), play, playing (παίζω). Στη βρετανική γραφή το travel δίνει travelling (ταξιδεύω) με δύο l.\n\nΔιαρκής ενεστώτας: το be αλλάζει, το -ing μένει ίδιο:\n- I | am | working | I am working now.\n- you (ενικός) | are | working | You are working today.\n- he/she/it | is | working | She is working now.\n- we | are | working | We are working together.\n- you (πληθυντικός) | are | working | You are working very well.\n- they | are | working | They are working in the garden."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν έναν ενεστώτα· τα αγγλικά ξεχωρίζουν Present Simple (συνήθεια) και Present Continuous (τώρα) με be + -ing."
+   },
+   "examples": [
+    {
+     "l1": "Διαβάζω τώρα.",
+     "l2": "I am reading now.",
+     "hint": {
+      "el": "τώρα: I am reading"
+     }
+    },
+    {
+     "l1": "Δουλεύει στο σπίτι σήμερα.",
+     "l2": "She is working at home today.",
+     "hint": {
+      "el": "διαρκείας: she is working"
+     }
+    },
+    {
+     "l1": "Ακούς;",
+     "l2": "Are you listening?",
+     "hint": {
+      "el": "ερώτηση: are you listening"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / r / e / a / d /   / n / o / w /   / / /   / I /   / w / o / r / k / i / n / g",
+    "correct": "I /   / a / m /   / r / e / a / d / i / n / g /   / n / o / w /   / / /   / I /   / a / m /   / w / o / r / k / i / n / g",
+    "why": {
+     "el": "Οι ελληνόφωνοι λένε 'I read now' αντί για 'I am reading now' ή ξεχνούν το be και λένε 'I working'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες στα αγγλικά ότι διαβάζεις αυτή τη στιγμή;"
+    },
+    "solution": "I am reading."
+   },
+   "tags": [
+    "present_continuous",
+    "ing",
+    "now"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_006",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "el": "Απλός και διαρκής ενεστώτας"
+   },
+   "summary": {
+    "el": "Ο απλός ενεστώτας δηλώνει συνήθεια και ο διαρκής κάτι που γίνεται τώρα, ενώ τα ελληνικά χρησιμοποιούν έναν ενεστώτα και για τα δύο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε διαβάζω κάθε μέρα και διαβάζω τώρα με τον ίδιο τύπο, και ο αόριστος διάβασα είναι άλλος χρόνος. Τα αγγλικά ξεχωρίζουν τη συνήθεια από τη στιγμή: I read every day (Διαβάζω κάθε μέρα) και I am reading now (Διαβάζω τώρα). Σήματα του απλού ενεστώτα είναι τα always (πάντα), usually (συνήθως), often (συχνά), sometimes (μερικές φορές), never (ποτέ) και every day (κάθε μέρα), ενώ του διαρκούς τα now (τώρα), at the moment (αυτή τη στιγμή) και today (σήμερα). Τα ρήματα κατάστασης δεν παίρνουν -ing: I know (ξέρω), I want (θέλω), I need (χρειάζομαι), I understand (καταλαβαίνω). Το ίδιο ισχύει για το like (μου αρέσει): τα ελληνικά λένε Μου αρέσει το βιβλίο και Μου αρέσουν τα βιβλία, τα αγγλικά όμως κάνουν τον άνθρωπο υποκείμενο: I like the book (Μου αρέσει το βιβλίο), I like the books (Μου αρέσουν τα βιβλία).\n\nΠοια μορφή διαλέγουμε ανάλογα με την κατάσταση:\n- Συνήθεια | απλός ενεστώτας | I read every day.\n- Επανάληψη | απλός ενεστώτας | She often works at home.\n- Μόνιμη κατάσταση | απλός ενεστώτας | He lives in Bern.\n- Τώρα | διαρκής ενεστώτας | I am reading now.\n- Προσωρινά, σήμερα | διαρκής ενεστώτας | She is working today.\n- Αυτή τη στιγμή | διαρκής ενεστώτας | They are playing at the moment.\n- Ρήμα κατάστασης: know | απλός ενεστώτας | I know the answer.\n- Ρήμα κατάστασης: want | απλός ενεστώτας | I want a coffee.\n- Ρήμα κατάστασης: need | απλός ενεστώτας | I need more time.\n- Ρήμα κατάστασης: understand | απλός ενεστώτας | I understand the question.\n- Ρήμα κατάστασης: like | απλός ενεστώτας | I like the book.\n- Ρήμα κατάστασης: like | απλός ενεστώτας | I like the books.\n- Ερώτηση με like | απλός ενεστώτας | Do you like the music?\n- Άρνηση με like | απλός ενεστώτας | I don't like coffee."
+   },
+   "contrast": {
+    "el": "Στα ελληνικά η διαφορά φαίνεται από τα επιρρήματα· στα αγγλικά αλλάζει και ο χρόνος του ρήματος."
+   },
+   "examples": [
+    {
+     "l1": "Διαβάζω κάθε μέρα.",
+     "l2": "I read every day.",
+     "hint": {
+      "el": "συνήθεια: I read"
+     }
+    },
+    {
+     "l1": "Διαβάζω τώρα.",
+     "l2": "I am reading now.",
+     "hint": {
+      "el": "τώρα: I am reading"
+     }
+    },
+    {
+     "l1": "Θέλω έναν καφέ.",
+     "l2": "I want a coffee.",
+     "hint": {
+      "el": "κατάσταση: I want"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / a / m /   / r / e / a / d / i / n / g /   / e / v / e / r / y /   / d / a / y /   / / /   / I /   / a / m /   / k / n / o / w / i / n / g",
+    "correct": "I /   / r / e / a / d /   / e / v / e / r / y /   / d / a / y /   / / /   / I /   / k / n / o / w",
+    "why": {
+     "el": "Η συνήθεια δεν μπαίνει σε διαρκή μορφή και τα ρήματα κατάστασης δεν παίρνουν -ing, άρα το 'I am reading every day' και το 'I am knowing' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή διαλέγεις με το every day και ποια με το now;"
+    },
+    "solution": "every day → Present Simple, now → Present Continuous"
+   },
+   "tags": [
+    "present_simple",
+    "present_continuous",
+    "signalwoerter"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_007",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 50,
+   "title": {
+    "el": "Αόριστος: ομαλά ρήματα σε -ed"
+   },
+   "summary": {
+    "el": "Ο αόριστος των ομαλών ρημάτων γίνεται με -ed σε όλα τα πρόσωπα, ενώ η άρνηση και η ερώτηση γίνονται με didn't και did."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά φτιάχνουν τον αόριστο αλλάζοντας το τέλος του ρήματος: δούλεψα, έγραψα, μελέτησα. Τα αγγλικά κάνουν κάτι παρόμοιο με τα ομαλά ρήματα, αλλά χρησιμοποιούν ένα μόνο τέλος για όλα τα πρόσωπα: work (δουλεύω) δίνει worked (δούλεψα), play (παίζω) δίνει played (έπαιξα). Αν το ρήμα τελειώνει σε -e, προσθέτουμε μόνο -d: live δίνει lived (έμενα) και like δίνει liked (μου άρεσε). Μετά από σύμφωνο και y το y γίνεται -ied: study δίνει studied (μελέτησα), try δίνει tried (προσπάθησα). Μετά από τονισμένο βραχύ φωνήεν το σύμφωνο διπλασιάζεται: stopped (σταμάτησα), planned (σχεδίασα), και στη βρετανική γραφή travelled (ταξίδεψα) με δύο l. Η άρνηση και η ερώτηση θέλουν did και γυμνή βασική μορφή: I didn't work (Δεν δούλεψα), Did you work? (Δούλεψες;).\n\nΟμαλός αόριστος, άρνηση με didn't και ερώτηση με did:\n- work | worked | I didn't work | Did you work?\n- play | played | I didn't play | Did you play?\n- live | lived | I didn't live | Did you live?\n- like | liked | I didn't like | Did you like?\n- study | studied | I didn't study | Did you study?\n- try | tried | I didn't try | Did you try?\n- stop | stopped | I didn't stop | Did you stop?\n- plan | planned | I didn't plan | Did you plan?\n- travel | travelled | I didn't travel | Did you travel?"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ξεχωριστούς τύπους αορίστου· στα αγγλικά το ομαλό ρήμα παίρνει -ed και η άρνηση γίνεται με didn't + απαρέμφατο."
+   },
+   "examples": [
+    {
+     "l1": "Δούλεψα χθες.",
+     "l2": "I worked yesterday.",
+     "hint": {
+      "el": "ομαλός αόριστος: worked"
+     }
+    },
+    {
+     "l1": "Δεν δούλεψα χθες.",
+     "l2": "I didn't work yesterday.",
+     "hint": {
+      "el": "άρνηση: didn't work"
+     }
+    },
+    {
+     "l1": "Ταξίδεψες με το τρένο;",
+     "l2": "Did you travel by train?",
+     "hint": {
+      "el": "ερώτηση: did you travel"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / d / i / d / n / ' / t /   / w / o / r / k / e / d /   / / /   / D / i / d /   / y / o / u /   / w / o / r / k / e / d / ?",
+    "correct": "I /   / d / i / d / n / ' / t /   / w / o / r / k /   / / /   / D / i / d /   / y / o / u /   / w / o / r / k / ?",
+    "why": {
+     "el": "Μετά το did το ρήμα μένει στη βασική μορφή, άρα το 'I didn't worked' και το 'Did you worked?' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς γίνεται η άρνηση του worked στον αόριστο;"
+    },
+    "solution": "I didn't work."
+   },
+   "tags": [
+    "past_simple",
+    "ed",
+    "didnt"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_008",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 60,
+   "title": {
+    "el": "Αόριστος: ανώμαλα ρήματα"
+   },
+   "summary": {
+    "el": "Τα ανώμαλα ρήματα δεν παίρνουν -ed αλλά δική τους μορφή αορίστου, που πρέπει να τη μάθεις μαζί με το ρήμα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν και αυτά ανώμαλους αορίστους: πήγα, ήρθα, είδα, έφαγα. Τα αγγλικά κάνουν το ίδιο, αλλά οι τύποι είναι άλλοι και δεν βγαίνουν με κανόνα: go (πηγαίνω) δίνει went (πήγα), come (έρχομαι) δίνει came (ήρθα), see (βλέπω) δίνει saw (είδα), eat (τρώω) δίνει ate (έφαγα). Ο τύπος ισχύει για όλα τα πρόσωπα: I went, he went, they went. Η άρνηση και η ερώτηση γίνονται όπως στα ομαλά ρήματα, με did και βασική μορφή: I didn't go (Δεν πήγα), Did you go? (Πήγες;). Προσοχή στο read (διαβάζω): γράφεται ίδιο στον αόριστο αλλά ακούγεται διαφορετικά. Επειδή δεν υπάρχει κανόνας, οι ανώμαλοι τύποι μαθαίνονται απέξω, όπως και οι δικοί μας στα ελληνικά.\n\nΟι σημαντικότεροι ανώμαλοι αόριστοι με παράδειγμα και σημασία:\n- go | went | I went to Athens. | πηγαίνω\n- come | came | She came home late. | έρχομαι\n- see | saw | I saw the film. | βλέπω\n- eat | ate | We ate bread. | τρώω\n- drink | drank | He drank water. | πίνω\n- read | read | I read the book. | διαβάζω\n- write | wrote | She wrote a letter. | γράφω\n- take | took | He took the bus. | παίρνω\n- get | got | I got a new bike. | παίρνω\n- make | made | She made a cake. | φτιάχνω\n- do | did | I did my homework. | κάνω\n- have | had | We had time. | έχω\n- buy | bought | He bought milk. | αγοράζω\n- bring | brought | She brought the book. | φέρνω\n- think | thought | I thought about it. | σκέφτομαι\n- say | said | He said hello. | λέω\n- tell | told | She told me the news. | λέω σε κάποιον\n- give | gave | I gave him the book. | δίνω\n- find | found | We found the key. | βρίσκω\n- put | put | He put the book on the table. | βάζω\n- know | knew | I knew the answer. | ξέρω\n- meet | met | We met Anna. | συναντώ"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά ο αόριστος σχηματίζεται με καταλήξεις· στα αγγλικά πολλά βασικά ρήματα έχουν ανώμαλο τύπο."
+   },
+   "examples": [
+    {
+     "l1": "Πήγα στην Αθήνα χθες.",
+     "l2": "I went to Athens yesterday.",
+     "hint": {
+      "el": "ανώμαλο: went"
+     }
+    },
+    {
+     "l1": "Είδα την ταινία.",
+     "l2": "I saw the film.",
+     "hint": {
+      "el": "ανώμαλο: saw"
+     }
+    },
+    {
+     "l1": "Δεν πήγα στο σχολείο.",
+     "l2": "I didn't go to school.",
+     "hint": {
+      "el": "άρνηση: didn't go"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / g / o / e / d /   / / /   / I /   / d / i / d / n / ' / t /   / w / e / n / t",
+    "correct": "I /   / w / e / n / t /   / / /   / I /   / d / i / d / n / ' / t /   / g / o",
+    "why": {
+     "el": "Τα ανώμαλα ρήματα δεν παίρνουν -ed και μετά το didn't μένει η βασική μορφή, άρα το 'I goed' και το 'I didn't went' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο αόριστος του go και ποιος του see;"
+    },
+    "solution": "go → went, see → saw"
+   },
+   "tags": [
+    "past_simple",
+    "irregular"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_010",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 70,
+   "title": {
+    "el": "Παρακείμενος: have και μετοχή"
+   },
+   "summary": {
+    "el": "Ο παρακείμενος γίνεται με have ή has και μετοχή και συνδέει το παρελθόν με το τώρα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε Εδώ και δύο χρόνια μένω στο Βερολίνο με ενεστώτα, τα αγγλικά όμως θέλουν παρακείμενο: I have lived here for two years (Μένω εδώ τα τελευταία δύο χρόνια). Ο τύπος γίνεται με have ή has και μετοχή: been, done, seen, eaten, gone, written, made, taken, had, got, read, bought. Στον λόγο λέμε σύντομα I've (έχω) και she's (έχει). Για εμπειρία χωρίς συγκεκριμένο χρόνο χρησιμοποιούμε ever (ποτέ σε ερώτηση) και never (ποτέ σε άρνηση): Have you ever been to London? (Έχεις πάει ποτέ στο Λονδίνο;), I have never eaten that (Δεν το έχω φάει ποτέ). Για το κοντινό παρελθόν έχουμε just (μόλις), already (ήδη) και yet (ακόμα): I have just finished (Μόλις τελείωσα), I have already eaten (Έχω ήδη φάει), I haven't finished yet (Δεν έχω τελειώσει ακόμα). Με τελειωμένο χρόνο ο παρακείμενος απαγορεύεται: I saw him yesterday (Τον είδα χθες). Το since (από) δηλώνει αφετηρία: I have known her since Monday (Την ξέρω από τη Δευτέρα).\n\nΒασική μορφή, αόριστος και μετοχή για τον παρακείμενο:\n- be | was/were | been | I have been to Berlin.\n- do | did | done | I have done my homework.\n- see | saw | seen | I have seen the film.\n- eat | ate | eaten | She has eaten breakfast.\n- go | went | gone | He has gone to Athens.\n- write | wrote | written | I have written a letter.\n- make | made | made | She has made a cake.\n- take | took | taken | He has taken the bus.\n- have | had | had | We have had lunch.\n- get | got | got | I have got up early today.\n- read | read | read | I have read the book.\n- buy | bought | bought | She has bought milk.\n- say | said | said | He has said nothing.\n- give | gave | given | I have given him the book.\n- find | found | found | We have found the key.\n- know | knew | known | I have known her since Monday."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «μένω εδώ από τη Δευτέρα» με ενεστώτα· τα αγγλικά χρησιμοποιούν Present Perfect (have + μετοχή) με since/for."
+   },
+   "examples": [
+    {
+     "l1": "Έχεις πάει ποτέ στο Λονδίνο;",
+     "l2": "Have you ever been to London?",
+     "hint": {
+      "el": "εμπειρία: have you ever been"
+     }
+    },
+    {
+     "l1": "Εδώ και δύο χρόνια μένω εδώ.",
+     "l2": "I have lived here for two years.",
+     "hint": {
+      "el": "διάρκεια: for two years"
+     }
+    },
+    {
+     "l1": "Δεν έχω τελειώσει ακόμα.",
+     "l2": "I haven't finished yet.",
+     "hint": {
+      "el": "yet: haven't finished"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / h / a / v / e /   / s / e / e / n /   / h / i / m /   / y / e / s / t / e / r / d / a / y /   / / /   / I /   / l / i / v / e /   / h / e / r / e /   / s / i / n / c / e /   / t / w / o /   / y / e / a / r / s",
+    "correct": "I /   / s / a / w /   / h / i / m /   / y / e / s / t / e / r / d / a / y /   / / /   / I /   / h / a / v / e /   / l / i / v / e / d /   / h / e / r / e /   / f / o / r /   / t / w / o /   / y / e / a / r / s",
+    "why": {
+     "el": "Με τελειωμένο χρόνο ο παρακείμενος είναι λάθος, άρα το 'I have seen him yesterday' δεν στέκει, και το ελληνικό εδώ και δεν γίνεται since με διάρκεια, άρα το 'I live here since two years' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς δηλώνεις στα αγγλικά ότι μένεις εδώ από τη Δευτέρα;"
+    },
+    "solution": "I have lived here since Monday."
+   },
+   "tags": [
+    "present_perfect",
+    "since_for",
+    "participle"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_011",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 80,
+   "title": {
+    "el": "Μέλλοντας: will και going to"
+   },
+   "summary": {
+    "el": "Τα αγγλικά δηλώνουν το μέλλον με will, με going to ή με διαρκή ενεστώτα για κλεισμένα ραντεβού."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν σχεδόν πάντα το θα μπροστά από το ρήμα: θα μάθω, θα πάω. Τα αγγλικά έχουν τρεις δρόμους. Το will (θα) μπαίνει για απόφαση τη στιγμή που μιλάμε και για υπόσχεση, με γυμνή βασική μορφή: I will learn tomorrow (Θα μάθω αύριο), I'll call you (Θα σε πάρω τηλέφωνο). Το going to (πρόκειται να) δηλώνει σχέδιο που το έχουμε ήδη σκεφτεί: I am going to visit Anna (Θα επισκεφτώ την Άννα). Ο διαρκής ενεστώτας δηλώνει κλεισμένο ραντεβού: I am meeting Anna tomorrow (Συναντώ την Άννα αύριο). Μετά από if (αν) και when (όταν) δεν μπαίνει will, όπως και τα ελληνικά δεν βάζουν θα στην υποθετική πρόταση: If I have time, I will come (Αν έχω χρόνο, θα έρθω), When I get home, I will call you (Όταν φτάσω σπίτι, θα σε πάρω τηλέφωνο).\n\nΤρεις ways να πούμε το μέλλον, χωρίς will μετά από if και when:\n- will | απόφαση τη στιγμή που μιλάμε | I will learn tomorrow.\n- will | υπόσχεση | I'll call you.\n- will | πρόβλεψη | It will rain tomorrow.\n- going to | σχέδιο και πρόθεση | I am going to visit Anna.\n- going to | πρόβλεψη με σημάδια | It is going to rain.\n- διαρκής ενεστώτας | κλεισμένο ραντεβού | I am meeting Anna tomorrow.\n- if και when | ενεστώτας στη δευτερεύουσα | When I get home, I will call you."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά δηλώνουν μέλλοντα πάντα με «θα»· τα αγγλικά ξεχωρίζουν will (απόφαση τώρα) και be going to (σχέδιο)."
+   },
+   "examples": [
+    {
+     "l1": "Θα μάθω αγγλικά αύριο.",
+     "l2": "I will learn English tomorrow.",
+     "hint": {
+      "el": "μέλλον: I will learn"
+     }
+    },
+    {
+     "l1": "Θα επισκεφτώ την Άννα.",
+     "l2": "I am going to visit Anna.",
+     "hint": {
+      "el": "σχέδιο: going to visit"
+     }
+    },
+    {
+     "l1": "Αν έχω χρόνο, θα έρθω.",
+     "l2": "If I have time, I will come.",
+     "hint": {
+      "el": "if: χωρίς will"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I / f /   / I /   / w / i / l / l /   / h / a / v / e /   / t / i / m / e /   / / /   / I /   / w / i / l / l /   / t / o /   / g / o",
+    "correct": "I / f /   / I /   / h / a / v / e /   / t / i / m / e /   / / /   / I /   / w / i / l / l /   / g / o",
+    "why": {
+     "el": "Μετά το if και το when δεν μπαίνει will, άρα το 'If I will have time' είναι λάθος, και μετά το will το ρήμα μένει γυμνό, άρα το 'I will to go' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή χρησιμοποιείς για ένα κλεισμένο ραντεβού αύριο;"
+    },
+    "solution": "I'm going to meet her tomorrow."
+   },
+   "tags": [
+    "future",
+    "will",
+    "going_to"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_013",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 90,
+   "title": {
+    "el": "Προστακτική και ευγενικές παρακλήσεις"
+   },
+   "summary": {
+    "el": "Η προστακτική είναι η γυμνή βασική μορφή χωρίς αντωνυμία, και η ευγένεια γίνεται με please, could και would."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν προστακτική με δικό της τύπο (κάθισε, καθίστε) και χρησιμοποιούν τον πληθυντικό εσείς για ευγένεια: Μιλάτε αγγλικά; Τα αγγλικά δεν έχουν αντωνυμία ευγενείας και δεν αλλάζουν το ρήμα: η προστακτική είναι η βασική μορφή, Sit down (Κάθισε), Open the book (Άνοιξε το βιβλίο), Be quiet (Κάνε ησυχία), Come here (Έλα εδώ), Let's go (Πάμε). Η άρνηση γίνεται με don't: Don't be late (Μην αργήσεις), Don't do that (Μην το κάνεις αυτό). Την ευγένεια τη δίνουν το please (παρακαλώ), το could (θα μπορούσες) και το would (θα ήθελες): Could you open the window, please? (Μπορείτε να ανοίξετε το παράθυρο, παρακαλώ;), Could I have the bill, please? (Μπορώ να έχω τον λογαριασμό, παρακαλώ;), Would you like a coffee? (Θα θέλατε έναν καφέ;). Έτσι το ίδιο you χρησιμεύει και για έναν και για πολλούς, και η ευγένεια φαίνεται από τις άλλες λέξεις.\n\nΠροστακτική, αρνητική προστακτική και ευγενική παράκληση:\n- sit down | Sit down. | Don't sit down. | Please sit down.\n- open | Open the book. | Don't open the book. | Could you open the book, please?\n- be | Be quiet. | Don't be late. | Could you be quiet, please?\n- come | Come here. | Don't come here. | Could you come here, please?\n- do | Do that. | Don't do that. | Could you do that, please?\n- close | Close the door. | Don't close the door. | Could you close the door, please?\n- help | Help me. | Don't help me. | Could you help me, please?\n- wait | Wait here. | Don't wait here. | Could you wait here, please?\n- go | Let's go. | Don't go. | Would you like to go?"
+   },
+   "contrast": {
+    "el": "Η ελληνική προστακτική έχει δικούς τύπους· η αγγλική είναι το απαρέμφατο χωρίς to, και η ευγένεια δηλώνεται με could/would you."
+   },
+   "examples": [
+    {
+     "l1": "Κάθισε, σε παρακαλώ.",
+     "l2": "Please sit down.",
+     "hint": {
+      "el": "ευγένεια: please"
+     }
+    },
+    {
+     "l1": "Μπορείτε να ανοίξετε το παράθυρο, παρακαλώ;",
+     "l2": "Could you open the window, please?",
+     "hint": {
+      "el": "παράκληση: could you"
+     }
+    },
+    {
+     "l1": "Μην αργήσεις.",
+     "l2": "Don't be late.",
+     "hint": {
+      "el": "άρνηση: don't be"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "N / o / t /   / b / e /   / l / a / t / e",
+    "correct": "D / o / n / ' / t /   / b / e /   / l / a / t / e / .",
+    "why": {
+     "el": "Η ευγένεια δεν γίνεται με πληθυντικό αντωνυμίας αλλά με could και please, και η αρνητική προστακτική θέλει don't, άρα το 'Not be late' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ζητάς ευγενικά να ανοίξει κάποιος το παράθυρο;"
+    },
+    "solution": "Could you open the window, please?"
+   },
+   "tags": [
+    "imperativ",
+    "could_you",
+    "hoeflichkeit"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_005",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 100,
+   "title": {
+    "el": "Φραστικά ρήματα και θέση αντικειμένου"
+   },
+   "summary": {
+    "el": "Στα χωριζόμενα φραστικά ρήματα η αντωνυμία μπαίνει υποχρεωτικά ανάμεσα στο ρήμα και το μόριο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε ξυπνάω και κλείνω το φως με ένα ρήμα, ενώ τα αγγλικά χρησιμοποιούν ρήμα και μόριο: get up (σηκώνομαι), turn off (κλείνω, σβήνω). Στα χωριζόμενα φραστικά ρήματα το ουσιαστικό μπαίνει είτε ανάμεσα είτε στο τέλος: turn on the light ή turn the light on (άναψε το φως). Η αντωνυμία όμως μπαίνει υποχρεωτικά ανάμεσα: turn it on (άναψέ το), put it on (φόρεσέ το), pick me up (πάρε με), και ποτέ στο τέλος. Στα μη χωριζόμενα, όπως look after (φροντίζω) και look for (ψάχνω), το αντικείμενο μένει μετά: look after the children, look after them (φροντίζω τα παιδιά). Προσοχή και στις αντωνυμίες: τα ελληνικά τις βάζουν πριν από το ρήμα (μου το δίνει), τα αγγλικά τις βάζουν μετά και σε μορφή αντικειμένου: He gives it to me (Μου το δίνει).\n\nΧωριζόμενα και μη χωριζόμενα φραστικά ρήματα με ουσιαστικό και αντωνυμία:\n- get up | σηκώνομαι | I get up at seven. | χωρίς αντικείμενο\n- turn on | ανάβω, ανοίγω | I turn on the tap. | I turn it on.\n- turn off | σβήνω, κλείνω | I turn off the light. | I turn it off.\n- put on | φοράω | I put on my jumper. | I put it on.\n- take off | βγάζω | I take off my shoes. | I take them off.\n- pick up | μαζεύω | I pick up the books. | I pick them up.\n- pick up | παίρνω κάποιον | I pick up my friend. | Pick me up at eight.\n- look after | φροντίζω | I look after the children. | I look after them.\n- look for | ψάχνω | I look for my key. | I look for it."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν προθήματα· στα αγγλικά τα phrasal verbs κρατούν το μόριο, και με αντωνυμία αυτή μπαίνει ανάμεσα."
+   },
+   "examples": [
+    {
+     "l1": "Σηκώνομαι στις επτά.",
+     "l2": "I get up at seven.",
+     "hint": {
+      "el": "φραστικό: get up"
+     }
+    },
+    {
+     "l1": "Άναψε το φως.",
+     "l2": "Turn on the light.",
+     "hint": {
+      "el": "ουσιαστικό: turn on the light"
+     }
+    },
+    {
+     "l1": "Άναψέ το.",
+     "l2": "Turn it on.",
+     "hint": {
+      "el": "αντωνυμία στη μέση: turn it on"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "t / u / r / n /   / o / n /   / i / t /   / / /   / p / u / t /   / o / n /   / i / t /   / / /   / l / o / o / k /   / a / f / t / e / r /   / t / h / e / y",
+    "correct": "t / u / r / n /   / i / t /   / o / n /   / / /   / p / u / t /   / i / t /   / o / n /   / / /   / l / o / o / k /   / a / f / t / e / r /   / t / h / e / m",
+    "why": {
+     "el": "Η αντωνυμία δεν μπαίνει στο τέλος, άρα το 'turn on it' και το 'put on it' είναι λάθος, και μετά το look after η αντωνυμία είναι αντικείμενο, άρα το 'look after they' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει η αντωνυμία στο turn on όταν το αντικείμενο είναι it;"
+    },
+    "solution": "turn it on"
+   },
+   "tags": [
+    "phrasal_verbs",
+    "objektstellung"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_009",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 110,
+   "title": {
+    "el": "Ο αόριστος του be: was και were"
+   },
+   "summary": {
+    "el": "Το be έχει στον αόριστο δύο μορφές, was για το I και το he/she/it και were για το you, το we και το they."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το είμαι στον αόριστο σε έξι τύπους (ήμουν, ήσουν, ήταν, ήμασταν, ήσασταν, ήταν), ενώ τα αγγλικά έχουν μόνο δύο: was (ήμουν, ήταν) και were (ήσουν, ήμασταν, ήσασταν, ήταν). Το I και το he/she/it παίρνουν was, τα υπόλοιπα πρόσωπα were. Η άρνηση γίνεται με wasn't και weren't, όχι με didn't: I wasn't tired (Δεν ήμουν κουρασμένος). Στην ερώτηση το ρήμα μπαίνει πρώτο, χωρίς do: Was she at school? (Ήταν στο σχολείο;), Were you at home? (Ήσουν στο σπίτι;). Το ίδιο ισχύει και για την ύπαρξη: There was a shop (Υπήρχε ένα μαγαζί), There were two shops (Υπήρχαν δύο μαγαζιά), ενώ τα ελληνικά αλλάζουν μόνο το ρήμα υπάρχει, χωρίς τυπικό υποκείμενο.\n\nwas και were σε όλα τα πρόσωπα, με άρνηση και παράδειγμα:\n- I | was | I wasn't | I was tired.\n- you (ενικός) | were | you weren't | You were at home.\n- he/she/it | was | he/she/it wasn't | She was at school.\n- we | were | we weren't | We were in Athens.\n- you (πληθυντικός) | were | you weren't | You were late.\n- they | were | they weren't | They were at home."
+   },
+   "contrast": {
+    "el": "Το ελληνικό «ήμουν» έχει τύπο για κάθε πρόσωπο· το be έχει στον αόριστο μόνο δύο τύπους: was και were."
+   },
+   "examples": [
+    {
+     "l1": "Ήμουν κουρασμένος.",
+     "l2": "I was tired.",
+     "hint": {
+      "el": "αόριστος: I was"
+     }
+    },
+    {
+     "l1": "Ήσουν στο σπίτι;",
+     "l2": "Were you at home?",
+     "hint": {
+      "el": "ερώτηση: were you"
+     }
+    },
+    {
+     "l1": "Υπήρχαν δύο μαγαζιά.",
+     "l2": "There were two shops.",
+     "hint": {
+      "el": "πληθυντικός: there were"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / w / e / r / e /   / / /   / t / h / e / y /   / w / a / s",
+    "correct": "I /   / w / a / s /   / / /   / t / h / e / y /   / w / e / r / e",
+    "why": {
+     "el": "Το I και το he/she/it θέλουν was και τα υπόλοιπα were, άρα το 'I were' και το 'they was' είναι λάθος, και η άρνηση γίνεται με wasn't ή weren't, όχι με didn't."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή του be στον αόριστο ταιριάζει με το they;"
+    },
+    "solution": "they were"
+   },
+   "tags": [
+    "be",
+    "past_simple",
+    "was_were"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "el": "Τα άρθρα a, an και the"
+   },
+   "summary": {
+    "el": "Το a και το an είναι αόριστα άρθρα για μετρήσιμο ενικό, ενώ το the είναι οριστικό και μένει αναλλοίωτο."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά έχουν οριστικό άρθρο που κλίνεται (ο, η, το, τον, τη, του, τα) και δεν έχουν αόριστο άρθρο, παρά μόνο τα ένας, μία, ένα που σημαίνουν και τον αριθμό ένα. Τα αγγλικά έχουν δύο αόριστα άρθρα, a και an, και ένα οριστικό, the, που δεν αλλάζει ποτέ: the book (το βιβλίο), the books (τα βιβλία). Η επιλογή ανάμεσα σε a και an γίνεται με τον ήχο και όχι με το γράμμα: a book (ένα βιβλίο), a table (ένα τραπέζι), a university (ένα πανεπιστήμιο), αλλά an apple (ένα μήλο), an hour (μία ώρα), an umbrella (μία ομπρέλα), γιατί το hour αρχίζει από φωνήεν ήχο και το university από ήχο y. Το a ή an μπαίνει μόνο σε μετρήσιμο ενικό, και υποχρεωτικά στο επάγγελμα: I am a teacher (Είμαι δάσκαλος).\n\na και an ανάλογα με τον ήχο, the αναλλοίωτο σε ενικό και πληθυντικό:\n- a | πριν από σύμφωνο ήχο | a book | ένα βιβλίο\n- a | πριν από σύμφωνο ήχο | a table | ένα τραπέζι\n- a | πριν από ήχο y | a university | ένα πανεπιστήμιο\n- an | πριν από φωνήεν ήχο | an apple | ένα μήλο\n- an | πριν από βωβό h | an hour | μία ώρα\n- an | πριν από φωνήεν ήχο | an umbrella | μία ομπρέλα\n- the | οριστικό, ενικός | the book | το βιβλίο\n- the | οριστικό, πληθυντικός | the books | τα βιβλία\n- the | συγκεκριμένη ομάδα | the team | η ομάδα\n- a | επάγγελμα | I am a teacher. | Είμαι δάσκαλος."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν γένος στο άρθρο· το αγγλικό a/an εξαρτάται από τον ήχο (an hour, a university) και το the είναι ίδιο για όλα τα γένη."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα βιβλίο.",
+     "l2": "I have a book.",
+     "hint": {
+      "el": "αόριστο: a book"
+     }
+    },
+    {
+     "l1": "Τρώω ένα μήλο.",
+     "l2": "I am eating an apple.",
+     "hint": {
+      "el": "φωνήεν: an apple"
+     }
+    },
+    {
+     "l1": "Το βιβλίο είναι στο τραπέζι.",
+     "l2": "The book is on the table.",
+     "hint": {
+      "el": "οριστικό: the book"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "a /   / a / p / p / l / e /   / / /   / a /   / h / o / u / r /   / / /   / a / n /   / u / n / i / v / e / r / s / i / t / y",
+    "correct": "a / n /   / a / p / p / l / e /   / / /   / a / n /   / h / o / u / r /   / / /   / a /   / u / n / i / v / e / r / s / i / t / y",
+    "why": {
+     "el": "Η επιλογή γίνεται με τον ήχο και όχι με το γράμμα, άρα το 'a apple', το 'a hour' και το 'an university' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο άρθρο μπαίνει πριν από το hour και ποιο πριν από το university;"
+    },
+    "solution": "an hour, a university"
+   },
+   "tags": [
+    "artikel",
+    "a_an",
+    "the"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "el": "Πού δεν μπαίνει άρθρο"
+   },
+   "summary": {
+    "el": "Τα αγγλικά αφήνουν το άρθρο έξω σε γενικούς πληθυντικούς, σε ονόματα, σε γεύματα και σε σταθερές εκφράσεις."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν άρθρο σχεδόν παντού: ο Γιάννης, τα βιβλία, το πρωινό. Τα αγγλικά το αφήνουν έξω όταν μιλάμε γενικά: I like books (Μου αρέσουν τα βιβλία), Books are expensive (Τα βιβλία είναι ακριβά). Τα ονόματα και οι πόλεις μπαίνουν γυμνά: John lives in Berlin (Ο Γιάννης μένει στο Βερολίνο). Τα γεύματα δεν παίρνουν άρθρο: I have breakfast at home (Παίρνω πρωινό στο σπίτι). Το ίδιο ισχύει για σταθερές εκφράσεις: at home (στο σπίτι), at school (στο σχολείο), go to bed (πηγαίνω για ύπνο), by bus (με το λεωφορείο), I go to school by bus (Πηγαίνω στο σχολείο με το λεωφορείο). Μόνο το επάγγελμα κρατά το αόριστο άρθρο: I am a teacher (Είμαι δάσκαλος). Όταν μιλάμε για συγκεκριμένα πράγματα, το the επιστρέφει: The book is new (Το βιβλίο είναι καινούριο).\n\nΧωρίς άρθρο στα γενικά, στα ονόματα και στα γεύματα, με άρθρο στα συγκεκριμένα:\n- Γενικός πληθυντικός | χωρίς the | I like books.\n- Γενική δήλωση | χωρίς the | Books are expensive.\n- Ονόματα | χωρίς the | John lives in Berlin.\n- Πόλεις και χώρες | χωρίς the | She lives in Greece.\n- Γεύματα | χωρίς the | I have breakfast at home.\n- Αθλήματα | χωρίς the | I play football.\n- Σταθερές εκφράσεις | χωρίς the | I go to school by bus.\n- Σταθερές εκφράσεις | χωρίς the | He is at home.\n- Σταθερές εκφράσεις | χωρίς the | I go to bed at ten.\n- Επάγγελμα | με a | She is a doctor.\n- Συγκεκριμένο πράγμα | με the | The book is new."
+   },
+   "contrast": {
+    "el": "Στα ελληνικά το άρθρο μπαίνει συχνά· στα αγγλικά δεν μπαίνει σε γεύματα, ονόματα, γλώσσες και γενικές έννοιες."
+   },
+   "examples": [
+    {
+     "l1": "Μου αρέσουν τα βιβλία.",
+     "l2": "I like books.",
+     "hint": {
+      "el": "γενικά: χωρίς the"
+     }
+    },
+    {
+     "l1": "Ο Γιάννης μένει στο Βερολίνο.",
+     "l2": "John lives in Berlin.",
+     "hint": {
+      "el": "όνομα: χωρίς the"
+     }
+    },
+    {
+     "l1": "Παίρνω πρωινό στο σπίτι.",
+     "l2": "I have breakfast at home.",
+     "hint": {
+      "el": "γεύμα: have breakfast"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "t / h / e /   / J / o / h / n /   / l / i / v / e / s /   / i / n /   / B / e / r / l / i / n /   / / /   / I /   / l / i / k / e /   / t / h / e /   / b / o / o / k / s /   / ( / a / l / l / g / e / m / e / i / n / )",
+    "correct": "J / o / h / n /   / l / i / v / e / s /   / i / n /   / B / e / r / l / i / n /   / / /   / I /   / l / i / k / e /   / b / o / o / k / s",
+    "why": {
+     "el": "Το ελληνικό άρθρο μεταφέρεται συχνά λάθος, άρα το 'the John lives in Berlin' είναι λάθος, και για γενική δήλωση το 'I like the books' αντί για 'I like books' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Μπαίνει άρθρο πριν από το breakfast και πριν από το John;"
+    },
+    "solution": "χωρίς άρθρο: breakfast, John"
+   },
+   "tags": [
+    "artikel",
+    "null_article"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "el": "Ο πληθυντικός των ουσιαστικών"
+   },
+   "summary": {
+    "el": "Ο πληθυντικός γίνεται συνήθως με -s, αλλά υπάρχουν κανόνες γραφής και ανώμαλοι τύποι που μαθαίνονται μαζί με το ουσιαστικό."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά σχηματίζουν τον πληθυντικό με προβλέψιμα τέλη (-οι, -ες, -α) και αλλάζουν και το άρθρο: ο φίλος, οι φίλοι, το βιβλίο, τα βιβλία. Τα αγγλικά έχουν μόνο ένα άρθρο, the, και προσθέτουν συνήθως -s: book, books (βιβλίο, βιβλία). Μετά από -s, -ss, -sh, -ch, -x προσθέτουμε -es: bus, buses (λεωφορείο), watch, watches (ρολόι), box, boxes (κουτί), glass, glasses (ποτήρι). Μετά από σύμφωνο και y το y γίνεται -ies: city, cities (πόλη), baby, babies (μωρό), family, families (οικογένεια). Κάποια ουσιαστικά σε -f ή -fe κάνουν -ves: knife, knives (μαχαίρι), leaf, leaves (φύλλο). Άλλα αλλάζουν τελείως: man, men (άντρας), woman, women (γυναίκα), child, children (παιδί), person, people (άνθρωπος), foot, feet (πόδι), tooth, teeth (δόντι), mouse, mice (ποντίκι). Μερικά μένουν ίδια: sheep (πρόβατο), fish (ψάρι), και το trousers (παντελόνι) είναι πάντα πληθυντικός.\n\nΚανόνες γραφής και ανώμαλοι πληθυντικοί:\n- book | books | -s\n- table | tables | -s\n- day | days | -s μετά από φωνήεν και y\n- box | boxes | -es μετά από x\n- bus | buses | -es μετά από s\n- watch | watches | -es μετά από ch\n- glass | glasses | -es μετά από ss\n- city | cities | -ies μετά από σύμφωνο και y\n- baby | babies | -ies\n- family | families | -ies\n- knife | knives | -ves\n- leaf | leaves | -ves\n- man | men | ανώμαλο\n- woman | women | ανώμαλο\n- child | children | ανώμαλο\n- person | people | ανώμαλο\n- foot | feet | ανώμαλο\n- tooth | teeth | ανώμαλο\n- mouse | mice | ανώμαλο\n- sheep | sheep | χωρίς αλλαγή\n- fish | fish | χωρίς αλλαγή\n- trousers | trousers | πάντα πληθυντικός\n- biscuit | biscuits | -s\n- crisp | crisps | -s\n- sweet | sweets | -s\n- trainer | trainers | -s\n- jumper | jumpers | -s"
+   },
+   "contrast": {
+    "el": "Ο ελληνικός πληθυντικός έχει καταλήξεις ανά γένος· ο αγγλικός -s/-es, με -y → -ies και ανώμαλους τύπους."
+   },
+   "examples": [
+    {
+     "l1": "Έχω δύο βιβλία.",
+     "l2": "I have two books.",
+     "hint": {
+      "el": "πληθυντικός: two books"
+     }
+    },
+    {
+     "l1": "Τα παιδιά παίζουν στον κήπο.",
+     "l2": "The children are playing in the garden.",
+     "hint": {
+      "el": "ανώμαλο: children"
+     }
+    },
+    {
+     "l1": "Υπάρχουν τρία λεωφορεία.",
+     "l2": "There are three buses.",
+     "hint": {
+      "el": "με -es: buses"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "c / h / i / l / d / s /   / / /   / m / a / n / s /   / / /   / p / e / o / p / l / e / s /   / / /   / t / w / o /   / b / o / o / k",
+    "correct": "c / h / i / l / d / r / e / n /   / / /   / m / e / n /   / / /   / p / e / o / p / l / e /   / / /   / t / w / o /   / b / o / o / k / s",
+    "why": {
+     "el": "Οι ανώμαλοι πληθυντικοί δεν παίρνουν -s, άρα το 'childs', το 'mans' και το 'peoples' είναι λάθος, και μετά από αριθμό το ουσιαστικό θέλει πληθυντικό, άρα το 'two book' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιος είναι ο πληθυντικός του child και ποιος του city;"
+    },
+    "solution": "children, cities"
+   },
+   "tags": [
+    "plural",
+    "irregular",
+    "spelling"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_004",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 40,
+   "title": {
+    "el": "Μετρήσιμα, μη μετρήσιμα, some και any"
+   },
+   "summary": {
+    "el": "Τα μη μετρήσιμα ουσιαστικά δεν παίρνουν a ούτε πληθυντικό, και η ποσότητα δηλώνεται με some, any, much, many ή a lot of."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά μετρούν κανονικά τα βιβλία (ένα βιβλίο, δύο βιβλία) αλλά λένε πληροφορίες και συμβουλές σε πληθυντικό. Τα αγγλικά έχουν άλλη λογική: τα information (πληροφορίες) και advice (συμβουλές) είναι μη μετρήσιμα, μένουν σε ενικό και δεν παίρνουν ποτέ a ούτε -s. Το ίδιο ισχύει για bread (ψωμί), milk (γάλα), water (νερό), money (χρήματα) και music (μουσική). Για να τα μετρήσουμε βάζουμε μονάδα: a glass of water (ένα ποτήρι νερό), a piece of bread (ένα κομμάτι ψωμί). Στην κατάφαση χρησιμοποιούμε some (λίγα, λίγο), στην ερώτηση και στην άρνηση any (καθόλου): some books, some milk, any books, any milk. Η ποσότητα θέλει many (πολλά) για μετρήσιμα και much (πολύ) για μη μετρήσιμα, ενώ το a lot of (πολλά, πολύ) πάει παντού. Ρωτάμε How many? (Πόσα;) για μετρήσιμα και How much? (Πόσο;) για μη μετρήσιμα.\n\nsome στην κατάφαση, any σε ερώτηση και άρνηση, much και many ανάλογα με τον τύπο:\n- Μετρήσιμο ενικός | a book | any book | one book\n- Μετρήσιμο πληθυντικός | some books | any books | many books\n- Μετρήσιμο πληθυντικός | some biscuits | any biscuits | a lot of biscuits\n- Μετρήσιμο πληθυντικός | some crisps | any crisps | a lot of crisps\n- Μη μετρήσιμο | some milk | any milk | much milk\n- Μη μετρήσιμο | some bread | any bread | a lot of bread\n- Μη μετρήσιμο | some money | any money | much money\n- Μη μετρήσιμο | some information | any information | a lot of information\n- Μη μετρήσιμο | some advice | any advice | a lot of advice\n- Μη μετρήσιμο | some music | any music | a lot of music\n- Μη μετρήσιμο | some rubbish | any rubbish | a lot of rubbish\n- Μονάδα μέτρησης | a glass of water | any glass of water | two glasses of water\n- Μονάδα μέτρησης | a piece of bread | any piece of bread | two pieces of bread"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «πολύ/λίγο» για όλα· τα αγγλικά ξεχωρίζουν μετρήσιμα (many, a few) και μη μετρήσιμα (much, a little)."
+   },
+   "examples": [
+    {
+     "l1": "Μήπως έχεις γάλα;",
+     "l2": "Have you got any milk?",
+     "hint": {
+      "el": "ερώτηση: any milk"
+     }
+    },
+    {
+     "l1": "Πόσα βιβλία έχεις;",
+     "l2": "How many books do you have?",
+     "hint": {
+      "el": "μετρήσιμα: how many"
+     }
+    },
+    {
+     "l1": "Θα ήθελα ένα ποτήρι νερό.",
+     "l2": "I would like a glass of water.",
+     "hint": {
+      "el": "μονάδα: a glass of water"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "m / a / n / y /   / m / o / n / e / y /   / / /   / i / n / f / o / r / m / a / t / i / o / n / s /   / / /   / a / d / v / i / c / e / s",
+    "correct": "m / u / c / h /   / m / o / n / e / y /   / / /   / i / n / f / o / r / m / a / t / i / o / n /   / / /   / a / d / v / i / c / e",
+    "why": {
+     "el": "Το money και το information είναι μη μετρήσιμα, άρα το 'many money', το 'informations' και το 'advices' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πότε χρησιμοποιείς how much και πότε how many;"
+    },
+    "solution": "how much = μη μετρήσιμα, how many = μετρήσιμα"
+   },
+   "tags": [
+    "quantitaet",
+    "some_any",
+    "much_many"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_005",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 50,
+   "title": {
+    "el": "Ύπαρξη: there is και there are"
+   },
+   "summary": {
+    "el": "Τα αγγλικά δηλώνουν ύπαρξη με there και be, και το be συμφωνεί με το ουσιαστικό που ακολουθεί."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε υπάρχει φαρμακείο και υπάρχουν εισιτήρια, με το ρήμα μόνο και το ουσιαστικό σε ονομαστική. Τα αγγλικά χρειάζονται ένα τυπικό υποκείμενο, το there, μαζί με το be: There is a supermarket (Υπάρχει ένα σούπερ μάρκετ), There are two shops (Υπάρχουν δύο μαγαζιά). Το be κοιτάζει το ουσιαστικό που έρχεται μετά: ενικός ή μη μετρήσιμο θέλει is, πληθυντικός θέλει are, There is some milk (Υπάρχει λίγο γάλα). Η άρνηση γίνεται με isn't ή aren't και any: There isn't a station (Δεν υπάρχει σταθμός), There aren't any tickets (Δεν υπάρχουν εισιτήρια). Στην ερώτηση το be μπαίνει πριν από το there: Is there a pharmacy here? (Υπάρχει φαρμακείο εδώ;), Are there any tickets? (Υπάρχουν εισιτήρια;). Στον αόριστο έχουμε There was a shop και There were two shops.\n\nΎπαρξη σε ενικό και πληθυντικό, σε κατάφαση, άρνηση και ερώτηση:\n- there is | ενικός | There is a supermarket.\n- there is | μη μετρήσιμο | There is some milk.\n- there are | πληθυντικός | There are two shops.\n- there isn't | άρνηση ενικού | There isn't a station.\n- there aren't | άρνηση πληθυντικού | There aren't any tickets.\n- is there | ερώτηση ενικού | Is there a pharmacy here?\n- are there | ερώτηση πληθυντικού | Are there any tickets?\n- there was | αόριστος ενικού | There was a shop.\n- there were | αόριστος πληθυντικού | There were two shops.\n- there's | σύντομη μορφή | There's a book on the table."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «υπάρχει/υπάρχουν» με ένα ρήμα· στα αγγλικά το there is/are συμφωνεί με το επόμενο ουσιαστικό."
+   },
+   "examples": [
+    {
+     "l1": "Υπάρχει ένα σούπερ μάρκετ εδώ.",
+     "l2": "There is a supermarket here.",
+     "hint": {
+      "el": "ενικός: there is"
+     }
+    },
+    {
+     "l1": "Υπάρχει φαρμακείο εδώ;",
+     "l2": "Is there a pharmacy here?",
+     "hint": {
+      "el": "ερώτηση: is there"
+     }
+    },
+    {
+     "l1": "Δεν υπάρχουν εισιτήρια.",
+     "l2": "There aren't any tickets.",
+     "hint": {
+      "el": "πληθυντικός: there aren't"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "E / x / i / s / t / s /   / a /   / p / h / a / r / m / a / c / y / ? /   / / /   / T / h / e / r / e /   / i / s /   / t / w / o /   / s / h / o / p / s",
+    "correct": "I / s /   / t / h / e / r / e /   / a /   / p / h / a / r / m / a / c / y / ? /   / / /   / T / h / e / r / e /   / a / r / e /   / t / w / o /   / s / h / o / p / s",
+    "why": {
+     "el": "Το ελληνικό υπάρχει δεν μεταφράζεται με it, άρα το 'Exists a pharmacy?' είναι λάθος, και ο πληθυντικός θέλει are, άρα το 'There is two shops' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ρωτάς αν υπάρχουν εισιτήρια;"
+    },
+    "solution": "Are there any tickets?"
+   },
+   "tags": [
+    "there_is",
+    "there_are",
+    "existence"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_011",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 60,
+   "title": {
+    "el": "Ποσότητα: every, each, all, both, no"
+   },
+   "summary": {
+    "el": "Το every και το each συντάσσονται μόνο με ενικό, ενώ το all και το both θέλουν πληθυντικό."
+   },
+   "explanation": {
+    "el": "Το ελληνικό κάθε μένει αναλλοίωτο σε γένος και πτώση (κάθε άντρας, κάθε γυναίκα, κάθε παιδί), ενώ το όλοι, όλες, όλα κλίνεται κατά γένος και αριθμό. Τα αγγλικά δεν κλίνουν τίποτα, προσέχουν όμως τον αριθμό: every (κάθε) και each (καθένας) θέλουν πάντα ενικό, every day (κάθε μέρα), every child (κάθε παιδί), each child (καθένα από τα παιδιά). Το all (όλοι) και το both (και οι δύο) θέλουν πληθυντικό: all children (όλα τα παιδιά), all the books (όλα τα βιβλία), both books (και τα δύο βιβλία). Το no (κανένα) αρνείται μόνο του το ουσιαστικό, χωρίς άλλο αρνητικό: no children (κανένα παιδί), και μόνο του λέμε none (κανένα). Για αυτό δεν βάζουμε δύο αρνήσεις για το ίδιο πράγμα στην ίδια πρόταση.\n\nΠοιος αριθμός ακολουθεί κάθε λέξη ποσότητας:\n- every | ενικός | every day | κάθε μέρα\n- every | ενικός | every child | κάθε παιδί\n- each | ενικός | each child | καθένα από τα παιδιά\n- all | πληθυντικός | all children | όλα τα παιδιά\n- all | πληθυντικός | all the books | όλα τα βιβλία\n- both | πληθυντικός | both books | και τα δύο βιβλία\n- no | ενικός ή πληθυντικός | no children | κανένα παιδί\n- none | μόνο του | There are none. | κανένα"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «κάθε μέρα» με ενικό· στα αγγλικά every/each θέλουν ενικό, ενώ all/both πληθυντικό."
+   },
+   "examples": [
+    {
+     "l1": "Διαβάζω κάθε μέρα.",
+     "l2": "I read every day.",
+     "hint": {
+      "el": "ενικός: every day"
+     }
+    },
+    {
+     "l1": "Όλα τα παιδιά είναι εδώ.",
+     "l2": "All the children are here.",
+     "hint": {
+      "el": "πληθυντικός: all the children"
+     }
+    },
+    {
+     "l1": "Δεν έχω παιδιά.",
+     "l2": "I have no children.",
+     "hint": {
+      "el": "μία άρνηση: no children"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "e / v / e / r / y /   / d / a / y / s /   / / /   / e / v / e / r / y /   / c / h / i / l / d / r / e / n",
+    "correct": "e / v / e / r / y /   / d / a / y /   / / /   / e / v / e / r / y /   / c / h / i / l / d",
+    "why": {
+     "el": "Μετά το every και το each το ουσιαστικό μένει σε ενικό, άρα το 'every days' και το 'every children' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Τι αριθμό θέλει το ουσιαστικό μετά το every;"
+    },
+    "solution": "ενικό: every day"
+   },
+   "tags": [
+    "quantitaet",
+    "every_each",
+    "all_both"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_006",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "el": "Προσωπικές αντωνυμίες και ευγένεια"
+   },
+   "summary": {
+    "el": "Τα αγγλικά έχουν ξεχωριστή μορφή για υποκείμενο και για αντικείμενο, αναφέρουν πάντα το υποκείμενο και δεν έχουν αντωνυμία ευγενείας."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά παραλείπουν την αντωνυμία (μένω) και κλίνουν τις άλλες (εγώ, εμένα, μου), τα αγγλικά όμως απαιτούν πάντα υποκείμενο: I live in Berlin (Μένω στο Βερολίνο). Οι αντωνυμίες έχουν μορφή υποκειμένου (I, you, he, she, it, we, they) και μορφή αντικειμένου (me, you, him, her, it, us, them), χωρίς άλλες πτώσεις. Μετά από ρήμα ή πρόθεση μπαίνει η μορφή αντικειμένου: I see him (Τον βλέπω), She helps me (Με βοηθάει), This is for them (Αυτό είναι για αυτούς). Αν το υποκείμενο και το αντικείμενο είναι το ίδιο πρόσωπο, χρησιμοποιούμε αυτοπαθητική σε -self: I wash myself (Πλένομαι), I enjoy myself (Περνάω καλά), ενώ τα ελληνικά έχουν παθητική κατάληξη. Αντωνυμία ευγενείας δεν υπάρχει: το ελληνικό εσείς στον πληθυντικό (Μιλάτε αγγλικά;) αποδίδεται με could (θα μπορούσες), would (θα ήθελες) και please (παρακαλώ), Could you help me, please? (Μπορείτε να με βοηθήσετε, παρακαλώ;) και Would you like a coffee? (Θα θέλατε έναν καφέ;).\n\nΜορφές υποκειμένου, αντικειμένου και αυτοπαθητικές αντωνυμίες:\n- I | me | myself | I wash myself.\n- you (ενικός) | you | yourself | You help me.\n- he/she/it | him/her/it | himself/herself/itself | I see him.\n- we | us | ourselves | We enjoy ourselves.\n- you (πληθυντικός) | you | yourselves | This is for you.\n- they | them | themselves | This is for them."
+   },
+   "contrast": {
+    "el": "Οι ελληνικές αντωνυμίες κλίνονται με πτώσεις· στα αγγλικά το υποκείμενο (they) και το αντικείμενο (them) έχουν διαφορετικό τύπο."
+   },
+   "examples": [
+    {
+     "l1": "Τον βλέπω.",
+     "l2": "I see him.",
+     "hint": {
+      "el": "αντικείμενο: him"
+     }
+    },
+    {
+     "l1": "Με βοηθάει.",
+     "l2": "She helps me.",
+     "hint": {
+      "el": "αντικείμενο: me"
+     }
+    },
+    {
+     "l1": "Μπορείτε να με βοηθήσετε, παρακαλώ;",
+     "l2": "Could you help me, please?",
+     "hint": {
+      "el": "ευγένεια: could you"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "l / i / v / e /   / i / n /   / B / e / r / l / i / n /   / / /   / I /   / w / a / s / h /   / m / e",
+    "correct": "I /   / l / i / v / e /   / i / n /   / B / e / r / l / i / n /   / / /   / I /   / w / a / s / h /   / m / y / s / e / l / f",
+    "why": {
+     "el": "Το υποκείμενο δεν παραλείπεται όπως στο ελληνικό μένω, άρα το 'live in Berlin' είναι λάθος, και τα αυτοπαθητικά θέλουν -self, άρα το 'I wash me' αντί για 'I wash myself' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή αντικειμένου αντιστοιχεί στο they;"
+    },
+    "solution": "them"
+   },
+   "tags": [
+    "pronomen",
+    "object_pronomen",
+    "personalpronomen"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_007",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "el": "Κτητικά και γενική με απόστροφο"
+   },
+   "summary": {
+    "el": "Τα κτητικά μπαίνουν πριν από το ουσιαστικό και μένουν αναλλοίωτα, ενώ η κτήση προσώπου δηλώνεται με απόστροφο και s."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν την κτήση μετά το ουσιαστικό (το βιβλίο μου) ή σε γενική (το βιβλίο της Άννας). Τα αγγλικά βάζουν το κτητικό πριν από το ουσιαστικό και δεν το αλλάζουν ποτέ: my book (το βιβλίο μου), your car (το αυτοκίνητό σου), his sister (η αδελφή του), her brother (ο αδελφός της), its colour (το χρώμα του), our house (το σπίτι μας), their children (τα παιδιά τους). Το his είναι για άντρα και το her για γυναίκα, άρα δεν συμφωνούν με το πράγμα αλλά με τον κάτοχο. Άρθρο δεν μπαίνει μαζί με κτητικό. Για πρόσωπα και ζώα χρησιμοποιούμε απόστροφο και s: Anna's book (το βιβλίο της Άννας), the man's car (το αυτοκίνητο του άντρα), my parents' house (το σπίτι των γονιών μου), the children's toys (τα παιχνίδια των παιδιών). Για πράγματα προτιμούμε το of (του): the door of the room (η πόρτα του δωματίου). Ρωτάμε με whose (τίνος): Whose book is this? (Τίνος είναι αυτό το βιβλίο;).\n\nΚτητικά πριν από το ουσιαστικό και γενική με απόστροφο ή of:\n- I | my | my book | το βιβλίο μου\n- you (ενικός) | your | your car | το αυτοκίνητό σου\n- he | his | his sister | η αδελφή του\n- she | her | her brother | ο αδελφός της\n- it | its | its colour | το χρώμα του\n- we | our | our house | το σπίτι μας\n- you (πληθυντικός) | your | your children | τα παιδιά σας\n- they | their | their children | τα παιδιά τους\n- Anna | Anna's | Anna's book | το βιβλίο της Άννας\n- the man | the man's | the man's car | το αυτοκίνητο του άντρα\n- my parents | my parents' | my parents' house | το σπίτι των γονιών μου\n- the children | the children's | the children's toys | τα παιχνίδια των παιδιών\n- the room | of the room | the door of the room | η πόρτα του δωματίου"
+   },
+   "contrast": {
+    "el": "Η ελληνική γενική δηλώνεται με άρθρο και κατάληξη· η αγγλική με 's στον ενικό και απόστροφο μετά τον πληθυντικό."
+   },
+   "examples": [
+    {
+     "l1": "Το βιβλίο μου είναι καινούριο.",
+     "l2": "My book is new.",
+     "hint": {
+      "el": "κτητικό: my book"
+     }
+    },
+    {
+     "l1": "Το βιβλίο της Άννας είναι στο τραπέζι.",
+     "l2": "Anna's book is on the table.",
+     "hint": {
+      "el": "γενική: Anna's book"
+     }
+    },
+    {
+     "l1": "Τίνος είναι αυτό το βιβλίο;",
+     "l2": "Whose book is this?",
+     "hint": {
+      "el": "ερώτηση κτήσης: whose"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "b / o / o / k /   / m / y /   / / /   / t / h / e /   / m / y /   / b / o / o / k",
+    "correct": "m / y /   / b / o / o / k",
+    "why": {
+     "el": "Το κτητικό μπαίνει πριν από το ουσιαστικό και χωρίς άρθρο, άρα το 'book my' και το 'the my book' είναι λάθος, και το his είναι για άντρα ενώ το her για γυναίκα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες στα αγγλικά το σπίτι των γονιών μου;"
+    },
+    "solution": "my parents' house"
+   },
+   "tags": [
+    "possessiv",
+    "genitiv",
+    "apostroph"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_008",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "el": "Δεικτικά: this, that, these, those"
+   },
+   "summary": {
+    "el": "Τα αγγλικά δεικτικά ξεχωρίζουν μόνο κοντά ή μακριά και ενικό ή πληθυντικό, όχι γένος και πτώση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το αυτός, αυτή, αυτό κατά γένος, αριθμό και πτώση: αυτός ο άντρας, αυτή η γυναίκα, αυτό το βιβλίο, αυτού του βιβλίου. Τα αγγλικά δεν έχουν γραμματικό γένος ούτε πτώσεις, άρα τα δεικτικά αλλάζουν μόνο για το κοντά ή μακριά και για τον ενικό ή τον πληθυντικό: this book (αυτό το βιβλίο, κοντά), that book (εκείνο το βιβλίο, μακριά), these books (αυτά τα βιβλία, κοντά), those books (εκείνα τα βιβλία, μακριά). Το ίδιο ισχύει και για ανθρώπους: this man, that woman, χωρίς καμία αλλαγή στο ουσιαστικό. Όταν το δεικτικό είναι μόνο του, χρησιμοποιούμε this ή that για ένα πράγμα και these ή those για πολλά. Έτσι ένας ελληνόφωνος δεν χρειάζεται να ψάχνει γένος, αρκεί να δείξει πόσο μακριά είναι το πράγμα και πόσα είναι.\n\nΤέσσερα δεικτικά για κοντά ή μακριά και για ενικό ή πληθυντικό:\n- this | κοντά | ενικός | this book\n- that | μακριά | ενικός | that book\n- these | κοντά | πληθυντικός | these books\n- those | μακριά | πληθυντικός | those books"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ένα δεικτικό για κοντινό και μακρινό· τα αγγλικά ξεχωρίζουν και αριθμό."
+   },
+   "examples": [
+    {
+     "l1": "Αυτό το βιβλίο είναι καινούριο.",
+     "l2": "This book is new.",
+     "hint": {
+      "el": "κοντά, ενικός: this"
+     }
+    },
+    {
+     "l1": "Εκείνα τα βιβλία είναι παλιά.",
+     "l2": "Those books are old.",
+     "hint": {
+      "el": "μακριά, πληθυντικός: those"
+     }
+    },
+    {
+     "l1": "Αυτά τα μήλα είναι γλυκά.",
+     "l2": "These apples are sweet.",
+     "hint": {
+      "el": "κοντά, πληθυντικός: these"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "t / h / i / s /   / b / o / o / k / s",
+    "correct": "t / h / e / s / e /   / b / o / o / k / s",
+    "why": {
+     "el": "Το this δεν αλλάζει κατά γένος όπως το ελληνικό αυτός, αυτή, αυτό, αλλά αλλάζει στον πληθυντικό, άρα το 'this books' είναι λάθος και θέλει 'these books'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιο δεικτικό χρησιμοποιείς για πολλά βιβλία που είναι μακριά;"
+    },
+    "solution": "those books"
+   },
+   "tags": [
+    "demonstrativ",
+    "this_that"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_009",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "el": "Επίθετα: αναλλοίωτα πριν από το ουσιαστικό"
+   },
+   "summary": {
+    "el": "Το αγγλικό επίθετο δεν αλλάζει κατά γένος, αριθμό ή πτώση και μπαίνει πριν από το ουσιαστικό ή μετά το be."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το επίθετο σε τρία γένη και σε όλες τις πτώσεις: ο καλός άνθρωπος, η καλή γυναίκα, το καλό βιβλίο, τα καλά βιβλία. Τα αγγλικά δεν έχουν γραμματικό γένος και αφήνουν το επίθετο αναλλοίωτο: a good man (ένας καλός άντρας), a good woman (μια καλή γυναίκα), a good book (ένα καλό βιβλίο), good books (καλά βιβλία), the new man (ο καινούριος άντρας), an old house (ένα παλιό σπίτι). Η θέση είναι πάντα πριν από το ουσιαστικό, και όταν έχουμε πολλά επίθετα το μέγεθος μπαίνει πριν από το χρώμα: a big red car (ένα μεγάλο κόκκινο αυτοκίνητο). Μετά το be το επίθετο μένει πάλι ίδιο: The book is new (Το βιβλίο είναι καινούριο), The books are new (Τα βιβλία είναι καινούρια). Έτσι δηλώνουμε και καταστάσεις που τα ελληνικά τις λένε με ρήμα: I am cold (Κρυώνω), I am hungry (Πεινάω), I am thirsty (Διψάω), I am tired (Είμαι κουρασμένος), I am afraid (Φοβάμαι).\n\nΤο ίδιο επίθετο σε άντρα, γυναίκα, πράγμα και πληθυντικό:\n- καλός άνθρωπος | a good man | good men | He is a good man.\n- καλή γυναίκα | a good woman | good women | She is a good woman.\n- καλό βιβλίο | a good book | good books | I have a good book.\n- καινούριος άντρας | the new man | the new men | The new man is here.\n- παλιό σπίτι | an old house | old houses | This is an old house.\n- μέγεθος και χρώμα | a big red car | big red cars | He has a big red car.\n- μετά το be | The book is new. | The books are new. | The books are new."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν το επίθετο συνήθως μετά το ουσιαστικό· τα αγγλικά πάντα πριν, και το επίθετο δεν αλλάζει μορφή."
+   },
+   "examples": [
+    {
+     "l1": "Έχω ένα καλό βιβλίο.",
+     "l2": "I have a good book.",
+     "hint": {
+      "el": "πριν από το ουσιαστικό: good book"
+     }
+    },
+    {
+     "l1": "Τα βιβλία είναι καινούρια.",
+     "l2": "The books are new.",
+     "hint": {
+      "el": "μετά το be: are new"
+     }
+    },
+    {
+     "l1": "Έχει ένα μεγάλο κόκκινο αυτοκίνητο.",
+     "l2": "He has a big red car.",
+     "hint": {
+      "el": "σειρά: big red car"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "a /   / m / a / n /   / g / o / o / d /   / / /   / g / o / o / d / s /   / b / o / o / k / s",
+    "correct": "a /   / g / o / o / d /   / m / a / n /   / / /   / g / o / o / d /   / b / o / o / k / s",
+    "why": {
+     "el": "Το επίθετο δεν παίρνει κατάληξη πληθυντικού και δεν μπαίνει μετά το ουσιαστικό, άρα το 'a man good' και το 'goods books' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πού μπαίνει το επίθετο στα αγγλικά, πριν ή μετά το ουσιαστικό;"
+    },
+    "solution": "πριν από το ουσιαστικό: a new car"
+   },
+   "tags": [
+    "adjektiv",
+    "wortstellung"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_010",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "el": "Σύγκριση επιθέτων"
+   },
+   "summary": {
+    "el": "Τα σύντομα επίθετα παίρνουν -er και -est, τα μακριά more και most, η ανισότητα συνδέεται με than και η ισότητα με as ... as."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά σχηματίζουν τον συγκριτικό με το πιο ή με κατάληξη (μεγαλύτερος, πιο ακριβός) και τον υπερθετικό με άρθρο (ο μεγαλύτερος). Τα αγγλικά ξεχωρίζουν τα σύντομα επίθετα: big, bigger, biggest (μεγάλος), small, smaller, smallest (μικρός), με διπλασιασμό συμφώνου στο big και με y που γίνεται i στο happy, happier, happiest (ευτυχισμένος). Τα μακριά επίθετα παίρνουν more και most: more expensive, the most expensive (ακριβός). Ανώμαλα είναι τα good, better, best (καλός), bad, worse, worst (κακός) και much, more, most (πολύ). Στον υπερθετικό μπαίνει πάντα the: the biggest (το μεγαλύτερο), the smallest (το μικρότερο), the happiest (ο πιο ευτυχισμένος). Η ανισότητα θέλει than (από), όπως το ελληνικό από: Berlin is bigger than Bern (Το Βερολίνο είναι μεγαλύτερο από τη Βέρνη). Η ισότητα θέλει as ... as (τόσο ... όσο): as big as, και η άρνηση not as big as (όχι τόσο μεγάλο όσο).\n\nΣυγκριτικός και υπερθετικός, με -er και -est ή με more και most:\n- big | bigger | biggest\n- small | smaller | smallest\n- new | newer | newest\n- old | older | oldest\n- fast | faster | fastest\n- happy | happier | happiest\n- expensive | more expensive | most expensive\n- interesting | more interesting | most interesting\n- good | better | best\n- bad | worse | worst\n- much | more | most"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «πιο»· τα αγγλικά -er + than για σύντομες λέξεις και more για μακριές."
+   },
+   "examples": [
+    {
+     "l1": "Το Βερολίνο είναι μεγαλύτερο από τη Βέρνη.",
+     "l2": "Berlin is bigger than Bern.",
+     "hint": {
+      "el": "ανισότητα: bigger than"
+     }
+    },
+    {
+     "l1": "Το σπίτι μου είναι τόσο μεγάλο όσο το δικό σου.",
+     "l2": "My house is as big as your house.",
+     "hint": {
+      "el": "ισότητα: as big as"
+     }
+    },
+    {
+     "l1": "Αυτό είναι το πιο ακριβό βιβλίο.",
+     "l2": "This is the most expensive book.",
+     "hint": {
+      "el": "υπερθετικό: the most expensive"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "m / o / r / e /   / b / i / g / g / e / r /   / / /   / t / h / e /   / m / o / s / t /   / b / i / g / g / e / s / t /   / / /   / b / i / g / g / e / r /   / a / s",
+    "correct": "b / i / g / g / e / r /   / / /   / t / h / e /   / b / i / g / g / e / s / t /   / / /   / b / i / g / g / e / r /   / t / h / a / n",
+    "why": {
+     "el": "Η διπλή αύξηση είναι λάθος, άρα το 'more bigger' και το 'the most biggest' δεν στέκουν, και μετά τον συγκριτικό μπαίνει than, όχι as, άρα το 'bigger as' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες ότι το Βερολίνο είναι μεγαλύτερο από τη Βέρνη;"
+    },
+    "solution": "Berlin is bigger than Bern."
+   },
+   "tags": [
+    "komparativ",
+    "than"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "el": "Τόπος: in, on και at"
+   },
+   "summary": {
+    "el": "Το in δηλώνει μέσα σε χώρο, το on πάνω σε επιφάνεια και το at ένα σημείο, ενώ το ελληνικό σε καλύπτει και τα τρία."
+   },
+   "explanation": {
+    "el": "Το ελληνικό σε κάνει όλη τη δουλειά: στο σπίτι, στο τραπέζι, στη στάση, στην Αθήνα. Τα αγγλικά ξεχωρίζουν: in (μέσα σε) για κλειστό χώρο ή πόλη, in the room (στο δωμάτιο), in Athens (στην Αθήνα), on (πάνω σε) για επιφάνεια, on the table (στο τραπέζι), on the wall (στον τοίχο), και at (σε σημείο) για ένα σημείο ή για σταθερές εκφράσεις, at the bus stop (στη στάση), at the door (στην πόρτα), at home (στο σπίτι), at school (στο σχολείο), at work (στη δουλειά). Άλλες λέξεις τόπου είναι πιο συγκεκριμένες: under (κάτω από), next to (δίπλα σε), between (ανάμεσα σε), in front of (μπροστά από), behind (πίσω από), opposite (απέναντι από). Η δυσκολία για έναν ελληνόφωνο είναι ότι πρέπει να διαλέξει πρόθεση εκεί που η μητρική του έχει μόνο μία.\n\nin για χώρο, on για επιφάνεια, at για σημείο, και οι λέξεις τόπου:\n- in | μέσα σε δωμάτιο | in the room\n- in | μέσα σε κουτί | in the box\n- in | πόλη | in Athens\n- in | διαμέρισμα | in the flat\n- in | ψυγείο | in the fridge\n- in | ασανσέρ | in the lift\n- on | επιφάνεια | on the table\n- on | τοίχος | on the wall\n- on | πάτωμα | on the floor\n- on | πεζοδρόμιο | on the pavement\n- at | σημείο | at the bus stop\n- at | πόρτα | at the door\n- at | σταθερή έκφραση | at home\n- at | σταθερή έκφραση | at school\n- at | σταθερή έκφραση | at work\n- at | σταθμός | at the station\n- under | κάτω από | under the table\n- next to | δίπλα σε | next to the bank\n- next to | δίπλα σε | next to the toilet\n- between | ανάμεσα σε | between the bank and the shop\n- in front of | μπροστά από | in front of the house\n- behind | πίσω από | behind the door\n- opposite | απέναντι από | opposite the station"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «σε» για όλα· τα αγγλικά in (μέσα), on (πάνω), at (σημείο/διεύθυνση)."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι στο σπίτι.",
+     "l2": "I am at home.",
+     "hint": {
+      "el": "σημείο: at home"
+     }
+    },
+    {
+     "l1": "Το βιβλίο είναι στο τραπέζι.",
+     "l2": "The book is on the table.",
+     "hint": {
+      "el": "επιφάνεια: on the table"
+     }
+    },
+    {
+     "l1": "Μένω στην Αθήνα.",
+     "l2": "I live in Athens.",
+     "hint": {
+      "el": "πόλη: in Athens"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "i / n /   / h / o / m / e /   / / /   / i / n /   / t / h / e /   / t / a / b / l / e",
+    "correct": "a / t /   / h / o / m / e /   / / /   / o / n /   / t / h / e /   / t / a / b / l / e",
+    "why": {
+     "el": "Το ελληνικό σε καλύπτει τα πάντα, αλλά στα αγγλικά η επιφάνεια θέλει on και το σπίτι at, άρα το 'in home' και το 'in the table' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση χρησιμοποιείς για το σπίτι και ποια για το τραπέζι;"
+    },
+    "solution": "at home, on the table"
+   },
+   "tags": [
+    "praepositionen",
+    "ort",
+    "in_on_at"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "el": "Κατεύθυνση: to, into, out of, from"
+   },
+   "summary": {
+    "el": "Η κίνηση προς κάπου δηλώνεται με to, το μέσα με into και το έξω με out of, αλλά το go home δεν παίρνει πρόθεση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά χρησιμοποιούν το σε και για τον τόπο και για την κατεύθυνση: είμαι στο σπίτι, πάω στο σπίτι, πάω στο σχολείο. Τα αγγλικά αλλάζουν πρόθεση όταν κινούμαστε: to (προς) για προορισμό, to school (στο σχολείο), to Berlin (στο Βερολίνο), to the doctor (στον γιατρό), into (μέσα σε) για είσοδο, into the room (μέσα στο δωμάτιο), out of (έξω από) για έξοδο, out of the house (έξω από το σπίτι), from (από) για αφετηρία, from Athens (από την Αθήνα). Για τη διαδρομή έχουμε through the park (μέσα από το πάρκο), across the street (πέρα από τον δρόμο), along the river (κατά μήκος του ποταμού), up the stairs (πάνω τη σκάλα) και down the stairs (κάτω τη σκάλα). Τρεις λέξεις δεν παίρνουν ποτέ πρόθεση στην κίνηση: home, here, there, άρα λέμε go home (πηγαίνω σπίτι), come here (έλα εδώ), go there (πήγαινε εκεί).\n\nΠροθέσεις κίνησης και οι τρεις λέξεις χωρίς πρόθεση:\n- to | προορισμός | I go to school.\n- to | πόλη | I go to Berlin.\n- to | πρόσωπο | I go to the doctor.\n- into | είσοδος | I go into the room.\n- out of | έξοδος | I go out of the house.\n- from | αφετηρία | I come from Athens.\n- through | μέσα από | We walk through the park.\n- across | διάσχιση | We walk across the street.\n- along | κατά μήκος | We walk along the river.\n- up | πάνω | I go up the stairs.\n- down | κάτω | I go down the stairs.\n- χωρίς πρόθεση | home | I go home.\n- χωρίς πρόθεση | here | Come here.\n- χωρίς πρόθεση | there | I go there tomorrow."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «πηγαίνω σπίτι/στο»· στα αγγλικά to + τόπος, αλλά home χωρίς to."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στο σχολείο.",
+     "l2": "I go to school.",
+     "hint": {
+      "el": "κατεύθυνση: to school"
+     }
+    },
+    {
+     "l1": "Πηγαίνω σπίτι.",
+     "l2": "I go home.",
+     "hint": {
+      "el": "χωρίς to: go home"
+     }
+    },
+    {
+     "l1": "Έρχομαι από την Αθήνα.",
+     "l2": "I come from Athens.",
+     "hint": {
+      "el": "αφετηρία: from Athens"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / g / o /   / t / o /   / h / o / m / e /   / / /   / I /   / g / o /   / a / t /   / h / o / m / e",
+    "correct": "I /   / g / o /   / h / o / m / e /   / / /   / I /   / a / m /   / a / t /   / h / o / m / e",
+    "why": {
+     "el": "Το home δεν παίρνει πρόθεση στην κίνηση, άρα το 'I go to home' και το 'I go at home' είναι λάθος, σωστό είναι 'I go home' για κίνηση και 'I am at home' για τόπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες στα αγγλικά Πηγαίνω σπίτι;"
+    },
+    "solution": "I go home."
+   },
+   "tags": [
+    "praepositionen",
+    "richtung",
+    "to"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "el": "Χρόνος: at, on, in, for, since"
+   },
+   "summary": {
+    "el": "Η ώρα παίρνει at, η μέρα on, ο μήνας και η εποχή in, η διάρκεια for και η αφετηρία since."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά δηλώνουν τον χρόνο με αιτιατική ή με σε: τη Δευτέρα, στις οκτώ, τον Ιανουάριο, το πρωί. Τα αγγλικά διαλέγουν πρόθεση ανάλογα με το μέγεθος του χρόνου: at (στις) για ώρα, at eight o'clock (στις οκτώ), at night (τη νύχτα), at the weekend (το Σαββατοκύριακο, βρετανική έκφραση), on (τη) για μέρα και ημερομηνία, on Monday (τη Δευτέρα), on Monday morning (το πρωί της Δευτέρας), on the third of October (στις τρεις Οκτωβρίου), in (τον) για μήνα, εποχή και τμήμα ημέρας, in January (τον Ιανουάριο), in summer (το καλοκαίρι), in the morning (το πρωί). Για διάρκεια έχουμε for (επί) και για αφετηρία since (από), και τα δύο με παρακείμενο: for two years (εδώ και δύο χρόνια), since Monday (από τη Δευτέρα). Άλλες εκφράσεις είναι from Monday to Friday (από Δευτέρα έως Παρασκευή) και before work (πριν από τη δουλειά).\n\nΠοια πρόθεση ταιριάζει σε κάθε χρονική έκφραση:\n- at eight o'clock | στις οκτώ | ώρα | I get up at eight o'clock.\n- at night | τη νύχτα | σταθερή έκφραση | I sleep at night.\n- at the weekend | το Σαββατοκύριακο | βρετανική έκφραση | I stay at home at the weekend.\n- on Monday | τη Δευτέρα | μέρα | I work on Monday.\n- on Monday morning | το πρωί της Δευτέρας | μέρα με τμήμα | I work on Monday morning.\n- on the third of October | στις τρεις Οκτωβρίου | ημερομηνία | My birthday is on the third of October.\n- in January | τον Ιανουάριο | μήνας | It is cold in January.\n- in summer | το καλοκαίρι | εποχή | We go to the seaside in summer.\n- in autumn | το φθινόπωρο | εποχή | It rains a lot in autumn.\n- in the morning | το πρωί | τμήμα ημέρας | I drink coffee in the morning.\n- for two years | εδώ και δύο χρόνια | διάρκεια με παρακείμενο | I have lived here for two years.\n- since Monday | από τη Δευτέρα | αφετηρία με παρακείμενο | I have known her since Monday.\n- from Monday to Friday | από Δευτέρα έως Παρασκευή | διάστημα | I work from Monday to Friday.\n- before work | πριν από τη δουλειά | πριν | I drink coffee before work.\n- after work | μετά τη δουλειά | μετά | I go home after work.\n- during the holiday | στις διακοπές | διάρκεια | I read a lot during the holiday."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν «τη/τον»· τα αγγλικά at (ώρα), on (ημέρα), in (μήνας/έτος)."
+   },
+   "examples": [
+    {
+     "l1": "Σηκώνομαι στις οκτώ.",
+     "l2": "I get up at eight o'clock.",
+     "hint": {
+      "el": "ώρα: at eight o'clock"
+     }
+    },
+    {
+     "l1": "Τον Ιανουάριο κάνει κρύο.",
+     "l2": "It is cold in January.",
+     "hint": {
+      "el": "μήνας: in January"
+     }
+    },
+    {
+     "l1": "Μένω εδώ από τη Δευτέρα.",
+     "l2": "I have been here since Monday.",
+     "hint": {
+      "el": "αφετηρία: since Monday"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "i / n /   / M / o / n / d / a / y /   / / /   / a / t /   / M / o / n / d / a / y /   / / /   / i / n /   / e / i / g / h / t /   / o / ' / c / l / o / c / k",
+    "correct": "o / n /   / M / o / n / d / a / y /   / / /   / a / t /   / e / i / g / h / t /   / o / ' / c / l / o / c / k",
+    "why": {
+     "el": "Οι μέρες θέλουν on και οι ώρες at, άρα το 'in Monday', το 'at Monday' και το 'in eight o'clock' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση μπαίνει πριν από τη Δευτέρα και ποια πριν από τον Ιανουάριο;"
+    },
+    "solution": "on Monday, in January"
+   },
+   "tags": [
+    "praepositionen",
+    "zeit",
+    "at_on_in"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_004",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 40,
+   "title": {
+    "el": "Σταθερές συνδέσεις με προθέσεις"
+   },
+   "summary": {
+    "el": "Πολλά αγγλικά ρήματα και εκφράσεις θέλουν μια σταθερή πρόθεση, ενώ τα αντίστοιχα ελληνικά δεν έχουν καμία."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε ακούω μουσική και περιμένω το λεωφορείο χωρίς πρόθεση, αλλά τα αγγλικά θέλουν πάντα μία: listen to the music (ακούω μουσική), wait for the bus (περιμένω το λεωφορείο). Το ίδιο ισχύει για look at the picture (κοιτάζω την εικόνα), ask for help (ζητώ βοήθεια) και talk about the weather (μιλώ για τον καιρό). Το μέσο μεταφοράς μπαίνει με by (με): by bus (με το λεωφορείο), by car (με το αυτοκίνητο), by train (με το τρένο), by bike (με το ποδήλατο), αλλά με τα πόδια λέμε on foot. Άλλες σταθερές συνδέσεις είναι with my friend (με τον φίλο μου), without my brother (χωρίς τον αδελφό μου), for my father (για τον πατέρα μου) και about the film (για την ταινία), που στα ελληνικά θέλουν αιτιατική. Αυτές οι προθέσεις μαθαίνονται μαζί με το ρήμα, γιατί δεν μεταφράζονται μηχανικά από το ελληνικό σε.\n\nΣταθερές προθέσεις με ρήματα και εκφράσεις:\n- Μέσο μεταφοράς | by bus | I go to work by bus.\n- Μέσο μεταφοράς | by car | We go by car.\n- Μέσο μεταφοράς | by train | She travels by train.\n- Μέσο μεταφοράς | by bike | I go to school by bike.\n- Με τα πόδια | on foot | I go to school on foot.\n- Τρόπος αποστολής | by post | I send the letter by post.\n- Συντροφιά | with my friend | I go with my friend.\n- Χωρίς | without my brother | I go without my brother.\n- Για κάποιον | for my father | This is for my father.\n- Αναμονή | wait for the bus | I wait for the bus.\n- Ακρόαση | listen to the music | I listen to the music.\n- Παρατήρηση | look at the picture | Look at the picture.\n- Ζήτηση | ask for help | I ask for help.\n- Ζήτηση καυσίμου | ask for petrol | I ask for petrol at the station.\n- Συζήτηση | talk about the weather | We talk about the weather.\n- Θέμα συζήτησης | about the film | We talk about the film."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά έχουν ρήματα χωρίς πρόθεση· τα αγγλικά ζητούν σταθερή πρόθεση μετά το ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στη δουλειά με το λεωφορείο.",
+     "l2": "I go to work by bus.",
+     "hint": {
+      "el": "μέσο: by bus"
+     }
+    },
+    {
+     "l1": "Περιμένω το λεωφορείο.",
+     "l2": "I wait for the bus.",
+     "hint": {
+      "el": "σταθερό: wait for"
+     }
+    },
+    {
+     "l1": "Ακούω μουσική.",
+     "l2": "I listen to the music.",
+     "hint": {
+      "el": "σταθερό: listen to"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / w / a / i / t /   / t / h / e /   / b / u / s /   / / /   / I /   / l / i / s / t / e / n /   / t / h / e /   / m / u / s / i / c",
+    "correct": "I /   / w / a / i / t /   / f / o / r /   / t / h / e /   / b / u / s /   / / /   / I /   / l / i / s / t / e / n /   / t / o /   / t / h / e /   / m / u / s / i / c",
+    "why": {
+     "el": "Το ελληνικό περιμένω το λεωφορείο δεν έχει πρόθεση, αλλά το αγγλικό θέλει for, άρα το 'I wait the bus' και το 'I listen the music' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια πρόθεση ακολουθεί το wait και ποια το listen;"
+    },
+    "solution": "wait for, listen to"
+   },
+   "tags": [
+    "praepositionen",
+    "verbindungen"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_005",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 50,
+   "title": {
+    "el": "Τόποι και χώρες"
+   },
+   "summary": {
+    "el": "Οι χώρες και οι πόλεις μπαίνουν χωρίς the, η κίνηση θέλει to και η παραμονή in ή at."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά βάζουν άρθρο και στις χώρες: στη Γερμανία, στην Ελβετία, στην Ελλάδα. Τα αγγλικά δεν βάζουν the στα ονόματα χωρών και πόλεων: Germany (Γερμανία), Switzerland (Ελβετία), Greece (Ελλάδα), England (Αγγλία), Italy (Ιταλία), Athens (Αθήνα). Άρθρο κρατούν μόνο οι πληθυντικές ονομασίες: the United Kingdom (το Ηνωμένο Βασίλειο), the United States (οι Ηνωμένες Πολιτείες). Η κίνηση θέλει to: go to Germany (πηγαίνω στη Γερμανία), go to Berlin (πηγαίνω στο Βερολίνο), ενώ η παραμονή θέλει in: live in Greece (μένω στην Ελλάδα), και η αφετηρία from: come from Athens (έρχομαι από την Αθήνα). Με το arrive (φτάνω) λέμε arrive in Berlin για πόλη. Το σπίτι ξεχωρίζει: at home για παραμονή αλλά go home χωρίς πρόθεση για κίνηση. Άλλες σταθερές εκφράσεις είναι in the city (στην πόλη), in the mountains (στα βουνά) και at the seaside (στη θάλασσα).\n\nΧώρες χωρίς the, κίνηση με to και παραμονή με in ή at:\n- Germany | to | I go to Germany.\n- Berlin | to | I go to Berlin.\n- Greece | in | I live in Greece.\n- Athens | from | I come from Athens.\n- Berlin | arrive in | I arrive in Berlin.\n- home | at | I am at home.\n- home | χωρίς πρόθεση | I go home.\n- the city | in | I live in the city.\n- the mountains | in | We are in the mountains.\n- the seaside | at | We are at the seaside.\n- the United Kingdom | in | She lives in the United Kingdom.\n- the United States | to | He goes to the United States."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά βάζουν άρθρο σε όλες σχεδόν τις χώρες· τα αγγλικά συνήθως όχι, εκτός από ονόματα σε -s ή ομάδες."
+   },
+   "examples": [
+    {
+     "l1": "Πηγαίνω στη Γερμανία.",
+     "l2": "I go to Germany.",
+     "hint": {
+      "el": "χώρα χωρίς the: to Germany"
+     }
+    },
+    {
+     "l1": "Μένω στην Ελλάδα.",
+     "l2": "I live in Greece.",
+     "hint": {
+      "el": "παραμονή: in Greece"
+     }
+    },
+    {
+     "l1": "Είμαστε στη θάλασσα.",
+     "l2": "We are at the seaside.",
+     "hint": {
+      "el": "σταθερό: at the seaside"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "t / h / e /   / G / e / r / m / a / n / y /   / / /   / t / h / e /   / A / t / h / e / n / s",
+    "correct": "G / e / r / m / a / n / y /   / / /   / A / t / h / e / n / s",
+    "why": {
+     "el": "Το ελληνικό στη Γερμανία έχει άρθρο, αλλά τα αγγλικά δεν βάζουν the στις χώρες, άρα το 'the Germany' είναι λάθος, και το 'the Athens' επίσης."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποιες ονομασίες χωρών παίρνουν the στα αγγλικά;"
+    },
+    "solution": "the USA, the UK"
+   },
+   "tags": [
+    "praepositionen",
+    "laender",
+    "the"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_004",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "el": "Σύνδεσμοι και δευτερεύουσες προτάσεις"
+   },
+   "summary": {
+    "el": "Οι σύνδεσμοι δεν αλλάζουν τη σειρά λέξεων, και μετά από if και when δεν μπαίνει will."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά συνδέουν προτάσεις με και, αλλά, ή, επειδή, οπότε, ότι, αν, όταν και κρατούν κανονική σειρά. Τα αγγλικά κάνουν το ίδιο με and (και), but (αλλά), or (ή), because (επειδή), so (οπότε), that (ότι), if (αν), when (όταν): I learn English and I work in Bern (Μαθαίνω αγγλικά και δουλεύω στη Βέρνη), I know that you are coming (Ξέρω ότι έρχεσαι). Η δευτερεύουσα πρόταση δεν αλλάζει σειρά, άρα δεν μεταφέρεται η ελληνική ελευθερία. Όπως τα ελληνικά δεν βάζουν θα μέσα στην υπόθεση (Αν έχω χρόνο, θα έρθω), έτσι και τα αγγλικά δεν βάζουν will μετά από if και when: If I have time, I will come (Αν έχω χρόνο, θα έρθω), When I get home, I will call you (Όταν φτάσω σπίτι, θα σε πάρω τηλέφωνο). Στα κόμματα: βάζουμε κόμμα πριν από το but, κανένα κόμμα πριν από το that, και κόμμα μετά την υποθετική πρόταση όταν αυτή μπαίνει πρώτη.\n\nΣύνδεσμοι, λειτουργία και παράδειγμα με κανονική σειρά:\n- and | σύνδεση | I learn English and I work in Bern.\n- but | αντίθεση, με κόμμα | I am tired, but I work.\n- or | εναλλακτική | Do you want tea or coffee?\n- because | αιτία | I learn English because I work in Bern.\n- so | αποτέλεσμα | I am tired, so I go to bed.\n- that | ειδική πρόταση, χωρίς κόμμα | I know that you are coming.\n- if | υπόθεση, ενεστώτας | If I have time, I will come.\n- when | χρόνος, ενεστώτας | When I get home, I will call you.\n- if στην αρχή | κόμμα μετά την πρόταση | If it rains, I stay at home."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά χρησιμοποιούν υποτακτική με «να»· στα αγγλικά μετά το if δεν μπαίνει will αλλά ενεστώτας."
+   },
+   "examples": [
+    {
+     "l1": "Μαθαίνω αγγλικά επειδή δουλεύω στη Βέρνη.",
+     "l2": "I learn English because I work in Bern.",
+     "hint": {
+      "el": "αιτία: because"
+     }
+    },
+    {
+     "l1": "Αν έχω χρόνο, θα έρθω.",
+     "l2": "If I have time, I will come.",
+     "hint": {
+      "el": "if: χωρίς will"
+     }
+    },
+    {
+     "l1": "Ξέρω ότι έρχεσαι.",
+     "l2": "I know that you are coming.",
+     "hint": {
+      "el": "that: χωρίς κόμμα"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I / f /   / I /   / w / i / l / l /   / h / a / v / e /   / t / i / m / e /   / / /   / W / h / e / n /   / I /   / w / i / l / l /   / g / e / t /   / h / o / m / e",
+    "correct": "I / f /   / I /   / h / a / v / e /   / t / i / m / e /   / / /   / W / h / e / n /   / I /   / g / e / t /   / h / o / m / e",
+    "why": {
+     "el": "Μετά το if και το when δεν μπαίνει will, άρα το 'If I will have time' και το 'When I will get home' είναι λάθος, και πριν από το that δεν μπαίνει κόμμα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Τι χρόνο χρησιμοποιείς μετά το if όταν η κύρια πρόταση έχει will;"
+    },
+    "solution": "If it rains, I will stay home."
+   },
+   "tags": [
+    "konjunktionen",
+    "if_clause",
+    "nebensatz"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_003",
+   "level": "A1",
+   "category": "sein_haben_werden",
+   "order": 10,
+   "title": {
+    "el": "Το ρήμα be: am, is, are"
+   },
+   "summary": {
+    "el": "Το be σημαίνει είμαι και έχει τρεις μορφές στον ενεστώτα, am για το I, is για το he/she/it και are για τα υπόλοιπα πρόσωπα."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά κλίνουν το είμαι σε έξι τύπους (είμαι, είσαι, είναι, είμαστε, είστε, είναι), ενώ τα αγγλικά έχουν μόνο τρεις: am (είμαι), is (είναι) και are (είναι). Στον λόγο και στη γραφή χρησιμοποιούμε συνήθως τις σύντομες μορφές I'm, you're, he's, she's, it's, we're, they're. Η άρνηση γίνεται με not, όχι με do: I am not, he isn't, they aren't. Προσοχή στο επάγγελμα: τα ελληνικά λένε Είμαι δάσκαλος χωρίς άρθρο, τα αγγλικά όμως θέλουν a: I am a teacher (Είμαι δάσκαλος), She is a doctor (Είναι γιατρός). Το be δηλώνει επίσης τόπο και πράγμα: He is at home (Είναι στο σπίτι), This is a book (Αυτό είναι ένα βιβλίο), It is cold (Κάνει κρύο). Και η ηλικία μπαίνει με be: I am twenty years old (Είμαι είκοσι χρονών), όχι με have.\n\nΟι τρεις μορφές του be, οι σύντομες μορφές και η άρνηση:\n- I | am | I'm | I am not\n- you (ενικός) | are | you're | you aren't\n- he/she/it | is | he's/she's/it's | he/she/it isn't\n- we | are | we're | we aren't\n- you (πληθυντικός) | are | you're | you aren't\n- they | are | they're | they aren't"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά «είμαι» έχουν έναν τύπο ανά πρόσωπο· το αγγλικό be έχει τρεις τύπους (am/is/are) και δεν παραλείπεται ποτέ."
+   },
+   "examples": [
+    {
+     "l1": "Είμαι δάσκαλος.",
+     "l2": "I am a teacher.",
+     "hint": {
+      "el": "επάγγελμα: a teacher"
+     }
+    },
+    {
+     "l1": "Είναι στο σπίτι.",
+     "l2": "He is at home.",
+     "hint": {
+      "el": "τόπος: he is"
+     }
+    },
+    {
+     "l1": "Δεν είναι κουρασμένοι.",
+     "l2": "They aren't tired.",
+     "hint": {
+      "el": "άρνηση: they aren't"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I /   / a / m /   / t / e / a / c / h / e / r /   / / /   / I /   / h / a / v / e /   / t / w / e / n / t / y /   / y / e / a / r / s",
+    "correct": "I /   / a / m /   / a /   / t / e / a / c / h / e / r /   / / /   / I /   / a / m /   / t / w / e / n / t / y /   / y / e / a / r / s /   / o / l / d",
+    "why": {
+     "el": "Το επάγγελμα χωρίς άρθρο δίνει 'I am teacher' αντί για 'I am a teacher', και η ηλικία με have δίνει 'I have twenty years' αντί για 'I am twenty years old'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Ποια μορφή του be ταιριάζει με το we και ποια με το I;"
+    },
+    "solution": "we are, I am"
+   },
+   "tags": [
+    "be",
+    "present_simple",
+    "copula"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_004",
+   "level": "A1",
+   "category": "sein_haben_werden",
+   "order": 20,
+   "title": {
+    "el": "Το have και το have got"
+   },
+   "summary": {
+    "el": "Το have σημαίνει έχω, γίνεται has στο τρίτο ενικό, και μαζί με got δηλώνει κατοχή στην καθημερινή βρετανική γλώσσα."
+   },
+   "explanation": {
+    "el": "Το have (έχω) μοιάζει με το ελληνικό έχω, γιατί και οι δύο γλώσσες βάζουν μετά το ρήμα αυτό που έχουμε: I have a book (Έχω ένα βιβλίο), I have a brother (Έχω έναν αδελφό), We have time (Έχουμε χρόνο). Στο τρίτο ενικό το have γίνεται has (έχει): she has a mobile phone (Έχει ένα κινητό). Στη βρετανική καθημερινή γλώσσα λέμε συχνά have got και has got: I have got a car (Έχω αυτοκίνητο). Η μεγάλη διαφορά είναι στην άρνηση και στην ερώτηση: τα ελληνικά βάζουν δεν ή αλλάζουν μόνο τον επιτονισμό, τα αγγλικά όμως χρειάζονται do: I don't have a car (Δεν έχω αυτοκίνητο), Do you have a pen? (Έχεις ένα στυλό;), They have no children (Δεν έχουν παιδιά). Με το got δεν χρησιμοποιούμε do: I haven't got a car (Δεν έχω αυτοκίνητο), Has she got a bike? (Έχει ποδήλατο;).\n\nhave και have got σε όλα τα πρόσωπα, με τους δύο τρόπους άρνησης:\n- I | have | have got | don't have / haven't got\n- you (ενικός) | have | have got | don't have / haven't got\n- he/she/it | has | has got | doesn't have / hasn't got\n- we | have | have got | don't have / haven't got\n- you (πληθυντικός) | have | have got | don't have / haven't got\n- they | have | have got | don't have / haven't got"
+   },
+   "contrast": {
+    "el": "Στα ελληνικά το «έχω» είναι ένα ρήμα· στα αγγλικά υπάρχουν have (do you have …?) και have got (have you got …?)."
+   },
+   "examples": [
+    {
+     "l1": "Έχω έναν αδελφό και μία αδελφή.",
+     "l2": "I have a brother and a sister.",
+     "hint": {
+      "el": "κατοχή: I have"
+     }
+    },
+    {
+     "l1": "Δεν έχω αυτοκίνητο.",
+     "l2": "I haven't got a car.",
+     "hint": {
+      "el": "άρνηση: haven't got"
+     }
+    },
+    {
+     "l1": "Έχει ποδήλατο;",
+     "l2": "Has she got a bike?",
+     "hint": {
+      "el": "ερώτηση: has she got"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "H / a / v / e /   / y / o / u /   / a /   / p / e / n / ? /   / / /   / I /   / h / a / v / e /   / n / o / t /   / a /   / c / a / r /   / / /   / s / h / e /   / h / a / v / e",
+    "correct": "D / o /   / y / o / u /   / h / a / v / e /   / a /   / p / e / n / ? /   / / /   / I /   / h / a / v / e / n / ' / t /   / g / o / t /   / a /   / c / a / r /   / / /   / s / h / e /   / h / a / s",
+    "why": {
+     "el": "Η ελληνική σύνταξη δίνει 'Have you a pen?' και 'I have not a car' αντί για 'Do you have a pen?' και 'I haven't got a car', και το τρίτο ενικό θέλει has, όχι 'she have'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς ρωτάς αν κάποιος έχει αυτοκίνητο, με have και με have got;"
+    },
+    "solution": "Do you have a car? / Have you got a car?"
+   },
+   "tags": [
+    "have",
+    "have_got",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_012",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "el": "Τροπικά ρήματα: can, must, should"
+   },
+   "summary": {
+    "el": "Τα τροπικά ρήματα δεν παίρνουν -s και ακολουθούνται από γυμνή βασική μορφή χωρίς to."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε μπορώ να πάω με να και υποτακτική, τα αγγλικά όμως βάζουν τροπικό και γυμνή βασική μορφή χωρίς to: I can go (Μπορώ να πάω), I can come today (Μπορώ να έρθω σήμερα), We can go now (Μπορούμε να πάμε τώρα). Τα can, must και should δεν παίρνουν ποτέ -s: he can (μπορεί). Το must (πρέπει) είναι προσωπικό, ενώ το ελληνικό πρέπει είναι απρόσωπο: I must work (Πρέπει να δουλέψω). Το have to αλλάζει σε has to στο τρίτο ενικό: she has to work (Πρέπει να δουλέψει). Η άρνηση αλλάζει νόημα: can't (δεν μπορώ), mustn't (απαγορεύεται), shouldn't (καλό είναι να μην), don't have to (δεν χρειάζεται). Το should δίνει συμβουλή: You should sleep (Καλό είναι να κοιμηθείς). Τα want (θέλω), need (χρειάζομαι) και would like (θα ήθελα) θέλουν to πριν από ρήμα: I want to learn English (Θέλω να μάθω αγγλικά), I need to work (Χρειάζεται να δουλέψω), αλλά με ουσιαστικό λέμε I would like a coffee (Θα ήθελα έναν καφέ).\n\nΤα τροπικά μένουν ίδια, μόνο το have to γίνεται has to:\n- I | can | must | have to | should\n- you (ενικός) | can | must | have to | should\n- he/she/it | can | must | has to | should\n- we | can | must | have to | should\n- you (πληθυντικός) | can | must | have to | should\n- they | can | must | have to | should"
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «πρέπει να»· στα αγγλικά το must δεν παίρνει to, ενώ το have to παίρνει."
+   },
+   "examples": [
+    {
+     "l1": "Μπορώ να έρθω σήμερα.",
+     "l2": "I can come today.",
+     "hint": {
+      "el": "τροπικό: can come"
+     }
+    },
+    {
+     "l1": "Πρέπει να δουλέψω.",
+     "l2": "I must work.",
+     "hint": {
+      "el": "υποχρέωση: must work"
+     }
+    },
+    {
+     "l1": "Θα ήθελα έναν καφέ.",
+     "l2": "I would like a coffee.",
+     "hint": {
+      "el": "ευγενικό: would like"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "h / e /   / c / a / n / s /   / / /   / I /   / c / a / n /   / t / o /   / c / o / m / e /   / / /   / I /   / w / a / n / t /   / g / o",
+    "correct": "h / e /   / c / a / n /   / / /   / I /   / c / a / n /   / c / o / m / e /   / / /   / I /   / w / a / n / t /   / t / o /   / g / o",
+    "why": {
+     "el": "Τα τροπικά δεν παίρνουν -s ούτε to, άρα το 'he cans' και το 'I can to come' είναι λάθος, ενώ το 'I want go' ξεχνά το to του 'I want to go'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες ότι πρέπει να δουλέψεις, με must και με have to;"
+    },
+    "solution": "I must work. / I have to work."
+   },
+   "tags": [
+    "modalverben",
+    "must",
+    "have_to"
+   ]
+  },
+  {
+   "id": "gr_a1_en_dec_012",
+   "level": "A1",
+   "category": "numbers_time",
+   "order": 10,
+   "title": {
+    "el": "Αριθμοί, ώρα και ημερομηνία"
+   },
+   "summary": {
+    "el": "Οι σύνθετοι αριθμοί γράφονται με ενωτικό, η ώρα δηλώνει πόσο πέρασε ή πόσο μένει, και οι μέρες και οι μήνες θέλουν διαφορετική πρόθεση."
+   },
+   "explanation": {
+    "el": "Τα ελληνικά λένε είκοσι δύο με τους δεκάδες πρώτα, όπως και τα αγγλικά twenty-two (είκοσι δύο), αλλά τα αγγλικά βάζουν ενωτικό. Προσοχή στη γραφή: thirty (τριάντα), forty (σαράντα), fifty (πενήντα), hundred (εκατό), thousand (χίλια). Οι τακτικοί αριθμοί θέλουν -th, με εξαιρέσεις: third (τρίτος), fifth (πέμπτος), ninth (ένατος), twelfth (δέκατος δεύτερος), twentieth (εικοστός). Στην ώρα τα αγγλικά μετρούν από την ώρα που πέρασε: eight o'clock (οκτώ ακριβώς), half past eight (οκτώμισι), δηλαδή μισή ώρα μετά τις οκτώ. Λέμε επίσης a quarter past eight (οκτώ και τέταρτο) και a quarter to nine (εννιά παρά τέταρτο). Για τις μέρες χρησιμοποιούμε on: on Monday (τη Δευτέρα), για τους μήνες in: in January (τον Ιανουάριο), για ημερομηνία on the third of October (στις τρεις Οκτωβρίου) και για το Σαββατοκύριακο at the weekend.\n\nΑριθμοί, τακτικοί αριθμοί, ώρα και ημερομηνία:\n- 22 | twenty-two | I have twenty-two books.\n- 25 | twenty-five | She is twenty-five years old.\n- 30 | thirty | There are thirty days in April.\n- 40 | forty | He is forty years old.\n- 50 | fifty | The ticket costs fifty pounds.\n- 100 | hundred | I have a hundred books.\n- 1000 | thousand | A thousand people live here.\n- 3ο | third | on the third of October\n- 5ο | fifth | the fifth of May\n- 9ο | ninth | the ninth of June\n- 12ο | twelfth | the twelfth of July\n- 20ο | twentieth | the twentieth of August\n- 8:00 | eight o'clock | I get up at eight o'clock.\n- 8:30 | half past eight | The train leaves at half past eight.\n- 8:15 | a quarter past eight | I start work at a quarter past eight.\n- 8:45 | a quarter to nine | She comes at a quarter to nine.\n- Δευτέρα | on Monday | I work on Monday.\n- Ιανουάριος | in January | It is cold in January.\n- Σαββατοκύριακο | at the weekend | I stay at home at the weekend."
+   },
+   "contrast": {
+    "el": "Τα ελληνικά λένε «οκτώμισι»· τα αγγλικά half past eight, με ώρες 1–12 και a.m./p.m."
+   },
+   "examples": [
+    {
+     "l1": "Έχω είκοσι δύο βιβλία.",
+     "l2": "I have twenty-two books.",
+     "hint": {
+      "el": "ενωτικό: twenty-two"
+     }
+    },
+    {
+     "l1": "Η ώρα είναι οκτώμισι.",
+     "l2": "It is half past eight.",
+     "hint": {
+      "el": "ώρα: half past eight"
+     }
+    },
+    {
+     "l1": "Τη Δευτέρα δουλεύω.",
+     "l2": "I work on Monday.",
+     "hint": {
+      "el": "μέρα: on Monday"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "h / a / l / f /   / t / o /   / n / i / n / e /   / / /   / h / a / l / f /   / e / i / g / h / t /   / / /   / i / n /   / M / o / n / d / a / y",
+    "correct": "h / a / l / f /   / p / a / s / t /   / e / i / g / h / t /   / / /   / o / n /   / M / o / n / d / a / y",
+    "why": {
+     "el": "Το οκτώμισι είναι half past eight και όχι 'half to nine' ή 'half eight', και οι μέρες θέλουν on, άρα το 'in Monday' είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "el": "Πώς λες στα αγγλικά την ώρα οκτώμισι;"
+    },
+    "solution": "half past eight"
+   },
+   "tags": [
+    "zahlen",
+    "uhrzeit",
+    "datum"
+   ]
+  }
+ ]
+}
